@@ -12,7 +12,6 @@
       "username": "Kakasnann",
       "country": "Nigeria",
       "countryCode": "+234",
-      "passwordHash": "scrypt$9be87897e5e2da68819d6b182993b991$b42f20dca71f7588ebfa71c58c397b9b9fc287f01b80e6163d35cc33c66ffa1030cf0f1fb65f2f6860fd581b43899f9e9af92b2601f3bf56ec50d35ca7469b30",
       "packageId": "creator",
       "amount": 20500,
       "amountKobo": 2050000,
@@ -21,11 +20,11 @@
       "accountNumber": "3688808210",
       "accountName": "JOG DIGITAL CONCEPT",
       "bankName": "Paga",
-      "status": "pending",
+      "status": "approved",
       "statusTokenHash": "b0b3413cd53b00e858abfafb2447e22de9e25701ea3e6be31a3fb0dee8f5b079",
       "activation": true,
       "createdAt": "2026-12-07T16:50:13.728Z",
-      "processedAt": null,
+      "processedAt": "2026-12-07T16:50:51.581Z",
       "activationExpiresAt": "2026-12-07T17:20:13.000Z"
     }
   ]
