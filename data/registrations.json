@@ -75,6 +75,23 @@
       "status": "pending",
       "createdAt": "2026-12-07T18:20:33.015Z",
       "expiresAt": 1796754033015
+    },
+    {
+      "id": "daf325d4-74ec-41e3-bdbe-6ecba650d922",
+      "firstName": "Joyce",
+      "lastName": "Joy",
+      "fullName": "Joyce Joy",
+      "email": "joyce12@gmail.com",
+      "phone": "+23408122334574",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Joyjoy12",
+      "referredBy": "",
+      "passwordHash": "scrypt$4ed465d1e98b35adeb532d0c14ef618e$631ee095b514ee20bf4b062b39e84074b79929cf396f52499f83b776c4ba72f7fc840d6c85de33ffc49f714a21e7bf496524ca01ce8352bfa8d5797e9389d2fb",
+      "registrationTokenHash": "505e36e5a06f7b535cd81ba3474f20d8578e5d3aafb10e0e163a39f7d9ccbebc",
+      "status": "pending",
+      "createdAt": "2026-12-07T18:39:40.240Z",
+      "expiresAt": 1796755180240
     }
   ]
 }
