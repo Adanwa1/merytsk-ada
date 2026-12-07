@@ -20,6 +20,23 @@
       "paymentId": "mt_1796662212714_b5fd69c435915f7e",
       "updatedAt": "2026-12-07T16:50:13.728Z",
       "activatedAt": "2026-12-07T16:50:51.581Z"
+    },
+    {
+      "id": "de2eae08-16e4-473b-8930-155cc98c43e6",
+      "firstName": "Joy",
+      "lastName": "Rockwill",
+      "fullName": "Joy Rockwill",
+      "email": "anitaosueke9@gmail.com",
+      "phone": "+23487052520874",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Joyrock",
+      "referredBy": "",
+      "passwordHash": "scrypt$7a9031f1eeeaa2fd2c37c01bcd7f4db1$b683b6c6b976565e7cab06aa4938fd57135fc264a9633daf8c34169e9ebe2c95b4f489a834e20c1342c4e81918998b5bb03c754603dae7fb9bd99fe93c39ea8a",
+      "registrationTokenHash": "6b5bb17efb52e80dc1121256430786a0a91d707ae23cb49cc0088f854cb5c082",
+      "status": "pending",
+      "createdAt": "2026-12-07T18:06:18.771Z",
+      "expiresAt": 1796753178771
     }
   ]
 }
