@@ -58,6 +58,23 @@
       "paymentId": "mt_1796667278263_b38b6423f6367228",
       "updatedAt": "2026-12-07T18:14:39.070Z",
       "activatedAt": "2026-12-07T18:16:42.425Z"
+    },
+    {
+      "id": "213bbbe1-7bf5-477e-a353-16a491cb3596",
+      "firstName": "Anita",
+      "lastName": "Osuekee",
+      "fullName": "Anita Osuekee",
+      "email": "annieberry249@gmail.com",
+      "phone": "+23480525274135",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Anniebless",
+      "referredBy": "",
+      "passwordHash": "scrypt$1dadbe37c6784ef8cb08d3ada403901d$d7d6f1b3d127d167c867bcace75001429ce27a0a9680af58640c810c1a9d3751dfdb5b4ff931e8d11ec71c85cfdc595eda38a2685e747f38251323d733c091ab",
+      "registrationTokenHash": "6e97a94533e092f78237b0924f3e4bd14b630a65db0c70b55744c016b684f5c2",
+      "status": "pending",
+      "createdAt": "2026-12-07T18:20:33.015Z",
+      "expiresAt": 1796754033015
     }
   ]
 }
