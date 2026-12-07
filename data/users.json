@@ -1,0 +1,24 @@
+{
+  "users": [
+    {
+      "id": "mt_user_1796662251581_87f6b78575d6",
+      "firstName": "Kask",
+      "lastName": "Jsnnsb",
+      "fullName": "Kask Jsnnsb",
+      "name": "Kask Jsnnsb",
+      "email": "ihaha@gmail.com",
+      "phone": "+23408157578764",
+      "username": "Kakasnann",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$9be87897e5e2da68819d6b182993b991$b42f20dca71f7588ebfa71c58c397b9b9fc287f01b80e6163d35cc33c66ffa1030cf0f1fb65f2f6860fd581b43899f9e9af92b2601f3bf56ec50d35ca7469b30",
+      "packageId": "creator",
+      "activationAmount": 20500,
+      "status": "active",
+      "paymentId": "mt_1796662212714_b5fd69c435915f7e",
+      "referredBy": "",
+      "createdAt": "2026-12-07T16:44:31.414Z",
+      "activatedAt": "2026-12-07T16:50:51.581Z"
+    }
+  ]
+}
