@@ -39,7 +39,6 @@
       "username": "blessed12",
       "country": "Nigeria",
       "countryCode": "+234",
-      "passwordHash": "scrypt$59413ab78bf85cdb1f4dcb94411f6798$1dead7ba1b9e1f7583776e6aecb59a854e634613acc3e3d14d754e09bac3b0802c1d9c44c66f38e757f5e5c88086663d7bfe6fbc1a1b64ebe9cde62e5f16e903",
       "packageId": "director",
       "amount": 10500,
       "amountKobo": 1050000,
@@ -48,11 +47,11 @@
       "accountNumber": "2953804689",
       "accountName": "JOG DIGITAL CONCEPT",
       "bankName": "Paga",
-      "status": "pending",
+      "status": "approved",
       "statusTokenHash": "579ef45f73cdb829938166a4fa0cefda8b865bcaec18b8dcb2a13bb594f253cd",
       "activation": true,
       "createdAt": "2026-12-07T18:14:39.070Z",
-      "processedAt": null,
+      "processedAt": "2026-12-07T18:16:42.425Z",
       "activationExpiresAt": "2026-12-07T18:44:39.000Z"
     }
   ]
