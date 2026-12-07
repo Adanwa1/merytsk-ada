@@ -1,6 +1,6 @@
 
 "use strict";
-
+ 
 const handlers = {
   "register": require("../lib/api-handlers/register"),
   "create-account": require("../lib/api-handlers/create-account"),
