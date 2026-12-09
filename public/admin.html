@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -6,7 +7,76 @@
 <meta name="theme-color" content="#FFFFFF">
 <title>Merrytask Admin Dashboard</title>
 <link rel="stylesheet" href="/admin.css">
+
+<style>
+/* PAYMENT PROVIDER ICONS */
+#merrytask-admin .ma-payment-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 46px;
+  height: 46px;
+  flex: 0 0 46px;
+  padding: 8px;
+  overflow: hidden;
+  border-radius: 14px;
+  background: #f3f1ff;
+}
+
+#merrytask-admin .ma-payment-icon svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+
+#merrytask-admin .ma-payment-icon.paga {
+  background: #f0edff;
+}
+
+#merrytask-admin .ma-payment-icon.virtual-paga {
+  background: #edf3ff;
+}
+
+#merrytask-admin .ma-payment-icon.palmpay {
+  background: #eaf8f0;
+}
+
+#merrytask-admin .ma-payment-icon.movantra {
+  background: #fff1e8;
+}
+
+#merrytask-admin.ld-dark .ma-payment-icon {
+  background: #292b3b;
+}
+
+#merrytask-admin.ld-dark .ma-payment-icon.paga {
+  background: #302a48;
+}
+
+#merrytask-admin.ld-dark .ma-payment-icon.virtual-paga {
+  background: #25334b;
+}
+
+#merrytask-admin.ld-dark .ma-payment-icon.palmpay {
+  background: #203a30;
+}
+
+#merrytask-admin.ld-dark .ma-payment-icon.movantra {
+  background: #443024;
+}
+
+@media (max-width: 520px) {
+  #merrytask-admin .ma-payment-icon {
+    width: 42px;
+    height: 42px;
+    flex-basis: 42px;
+    padding: 7px;
+  }
+}
+</style>
 </head>
+
 <body>
 <div id="merrytask-admin">
 
@@ -187,8 +257,15 @@
       </div>
 
       <div class="ma-payment-list">
+
         <article class="ma-payment-card">
-          <div class="ma-payment-icon">₦</div>
+          <div class="ma-payment-icon paga" aria-label="Paga icon">
+            <svg viewBox="0 0 48 48" aria-hidden="true">
+              <path d="M24 4 42 14v20L24 44 6 34V14Z" fill="#5636B8"/>
+              <path d="M16 35V13h11.5a9 9 0 0 1 0 18H23v-6h4.5a3 3 0 0 0 0-6H23v16Z" fill="#FFFFFF"/>
+              <circle cx="34.5" cy="33.5" r="4" fill="#FFB900"/>
+            </svg>
+          </div>
           <div class="ma-payment-info">
             <strong>Dynamic Paga</strong>
             <p>Enable Dynamic Paga accounts</p>
@@ -200,7 +277,15 @@
         </article>
 
         <article class="ma-payment-card">
-          <div class="ma-payment-icon">▣</div>
+          <div class="ma-payment-icon virtual-paga" aria-label="Virtual Paga icon">
+            <svg viewBox="0 0 48 48" aria-hidden="true">
+              <rect x="5" y="8" width="38" height="32" rx="8" fill="#315FCA"/>
+              <path d="M5 17h38" stroke="#FFFFFF" stroke-width="3" opacity=".9"/>
+              <rect x="11" y="25" width="13" height="5" rx="2.5" fill="#FFFFFF"/>
+              <path d="M30 25h7m-7 5h7" stroke="#BBD0FF" stroke-width="2.5" stroke-linecap="round"/>
+              <circle cx="35" cy="12.5" r="2" fill="#FFB900"/>
+            </svg>
+          </div>
           <div class="ma-payment-info">
             <strong>Virtual Paga</strong>
             <p>Enable Virtual Paga accounts</p>
@@ -212,7 +297,16 @@
         </article>
 
         <article class="ma-payment-card">
-          <div class="ma-payment-icon">₦</div>
+          <div class="ma-payment-icon palmpay" aria-label="PalmPay icon">
+            <svg viewBox="0 0 48 48" aria-hidden="true">
+              <rect x="5" y="5" width="38" height="38" rx="11" fill="#00A86B"/>
+              <path d="M24 35V20" stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="round"/>
+              <path d="M24 22c-9 0-12-6-12-11 8 0 12 4 12 11Z" fill="#FFFFFF"/>
+              <path d="M24 22c9 0 12-6 12-11-8 0-12 4-12 11Z" fill="#B9F5D5"/>
+              <path d="M24 18c-2-6 1-11 6-13 3 7 1 12-6 13Z" fill="#D8FFEA"/>
+              <path d="M17 36h14" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round"/>
+            </svg>
+          </div>
           <div class="ma-payment-info">
             <strong>Dynamic Palmpay</strong>
             <p>Enable Dynamic Palmpay accounts</p>
@@ -224,7 +318,14 @@
         </article>
 
         <article class="ma-payment-card">
-          <div class="ma-payment-icon">↗</div>
+          <div class="ma-payment-icon movantra" aria-label="Movantra Checkout icon">
+            <svg viewBox="0 0 48 48" aria-hidden="true">
+              <rect x="5" y="5" width="38" height="38" rx="11" fill="#E87532"/>
+              <path d="M12 17h17a8 8 0 0 1 0 16H17" fill="none" stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="round"/>
+              <path d="m23 25 7 8-7 7" transform="translate(0 -4)" fill="none" stroke="#FFE4D4" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+              <circle cx="15" cy="17" r="3" fill="#FFD09C"/>
+            </svg>
+          </div>
           <div class="ma-payment-info">
             <strong>Movantra Checkout</strong>
             <p>Enable Movantra Checkout payments</p>
@@ -234,6 +335,7 @@
             <span></span>
           </label>
         </article>
+
       </div>
     </div>
   </section>
@@ -274,8 +376,15 @@
       </div>
 
       <div class="ma-payment-list">
+
         <article class="ma-payment-card">
-          <div class="ma-payment-icon">₦</div>
+          <div class="ma-payment-icon paga" aria-label="Paga icon">
+            <svg viewBox="0 0 48 48" aria-hidden="true">
+              <path d="M24 4 42 14v20L24 44 6 34V14Z" fill="#5636B8"/>
+              <path d="M16 35V13h11.5a9 9 0 0 1 0 18H23v-6h4.5a3 3 0 0 0 0-6H23v16Z" fill="#FFFFFF"/>
+              <circle cx="34.5" cy="33.5" r="4" fill="#FFB900"/>
+            </svg>
+          </div>
           <div class="ma-payment-info">
             <strong>Dynamic Paga</strong>
             <p>Enable Dynamic Paga accounts</p>
@@ -287,7 +396,15 @@
         </article>
 
         <article class="ma-payment-card">
-          <div class="ma-payment-icon">▣</div>
+          <div class="ma-payment-icon virtual-paga" aria-label="Virtual Paga icon">
+            <svg viewBox="0 0 48 48" aria-hidden="true">
+              <rect x="5" y="8" width="38" height="32" rx="8" fill="#315FCA"/>
+              <path d="M5 17h38" stroke="#FFFFFF" stroke-width="3" opacity=".9"/>
+              <rect x="11" y="25" width="13" height="5" rx="2.5" fill="#FFFFFF"/>
+              <path d="M30 25h7m-7 5h7" stroke="#BBD0FF" stroke-width="2.5" stroke-linecap="round"/>
+              <circle cx="35" cy="12.5" r="2" fill="#FFB900"/>
+            </svg>
+          </div>
           <div class="ma-payment-info">
             <strong>Virtual Paga</strong>
             <p>Enable Virtual Paga accounts</p>
@@ -299,7 +416,16 @@
         </article>
 
         <article class="ma-payment-card">
-          <div class="ma-payment-icon">₦</div>
+          <div class="ma-payment-icon palmpay" aria-label="PalmPay icon">
+            <svg viewBox="0 0 48 48" aria-hidden="true">
+              <rect x="5" y="5" width="38" height="38" rx="11" fill="#00A86B"/>
+              <path d="M24 35V20" stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="round"/>
+              <path d="M24 22c-9 0-12-6-12-11 8 0 12 4 12 11Z" fill="#FFFFFF"/>
+              <path d="M24 22c9 0 12-6 12-11-8 0-12 4-12 11Z" fill="#B9F5D5"/>
+              <path d="M24 18c-2-6 1-11 6-13 3 7 1 12-6 13Z" fill="#D8FFEA"/>
+              <path d="M17 36h14" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round"/>
+            </svg>
+          </div>
           <div class="ma-payment-info">
             <strong>Dynamic Palmpay</strong>
             <p>Enable Dynamic Palmpay accounts</p>
@@ -311,7 +437,14 @@
         </article>
 
         <article class="ma-payment-card">
-          <div class="ma-payment-icon">↗</div>
+          <div class="ma-payment-icon movantra" aria-label="Movantra Checkout icon">
+            <svg viewBox="0 0 48 48" aria-hidden="true">
+              <rect x="5" y="5" width="38" height="38" rx="11" fill="#E87532"/>
+              <path d="M12 17h17a8 8 0 0 1 0 16H17" fill="none" stroke="#FFFFFF" stroke-width="3.5" stroke-linecap="round"/>
+              <path d="m23 25 7 8-7 7" transform="translate(0 -4)" fill="none" stroke="#FFE4D4" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+              <circle cx="15" cy="17" r="3" fill="#FFD09C"/>
+            </svg>
+          </div>
           <div class="ma-payment-info">
             <strong>Movantra Checkout</strong>
             <p>Enable Movantra Checkout payments</p>
@@ -321,6 +454,7 @@
             <span></span>
           </label>
         </article>
+
       </div>
     </div>
   </section>
