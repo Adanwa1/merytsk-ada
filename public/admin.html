@@ -1,36 +1,35 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#FFFFFF">
-<meta name="description" content="Merrytask Admin Dashboard">
 <title>Merrytask Admin Dashboard</title>
 <link rel="stylesheet" href="/admin.css">
 </head>
 <body>
-
 <div id="merrytask-admin">
 
 <header class="ma-header">
   <button class="ma-menu-btn" id="ma-menu-open" aria-label="Open menu">
-    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-      <rect x="3" y="5" width="18" height="2.5" rx="1.25"/>
-      <rect x="3" y="10.75" width="18" height="2.5" rx="1.25"/>
-      <rect x="3" y="16.5" width="18" height="2.5" rx="1.25"/>
+    <svg viewBox="0 0 24 24" aria-hidden="true">
+      <rect x="3" y="5" width="18" height="2.5" rx="1.25" fill="currentColor"/>
+      <rect x="3" y="10.75" width="18" height="2.5" rx="1.25" fill="currentColor"/>
+      <rect x="3" y="16.5" width="18" height="2.5" rx="1.25" fill="currentColor"/>
     </svg>
   </button>
 
   <h1>Admin Dashboard</h1>
 
   <button class="ma-theme-btn" id="ma-theme-toggle" aria-label="Switch theme">
-    <svg class="ma-sun" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-      <circle cx="12" cy="12" r="4"/>
-      <path d="M11 1h2v3h-2zM11 20h2v3h-2zM1 11h3v2H1zM20 11h3v2h-3zM4.22 2.8l2.12 2.12-1.42 1.42L2.8 4.22zM17.66 17.66l1.42-1.42 2.12 2.12-1.42 1.42zM19.78 2.8l1.42 1.42-2.12 2.12-1.42-1.42zM4.22 19.78l2.12-2.12 1.42 1.42-2.12 2.12z"/>
+    <svg class="ma-sun" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+      <circle cx="12" cy="12" r="4" fill="currentColor"/>
+      <path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"
+        stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
     </svg>
-    <svg class="ma-moon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-      <path d="M20.2 15.4A8.8 8.8 0 0 1 8.6 3.8a9 9 0 1 0 11.6 11.6Z"/>
+    <svg class="ma-moon" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+      <path d="M20.5 15.5A8.5 8.5 0 0 1 8.5 3.5 8.5 8.5 0 1 0 20.5 15.5Z"
+        fill="currentColor"/>
     </svg>
   </button>
 </header>
@@ -41,10 +40,10 @@
   <div class="ma-drawer-head">
     <div class="ma-brand">
       <svg viewBox="0 0 64 64" aria-hidden="true">
-        <path d="M8 12 32 4l24 8v40l-24 8L8 52Z" fill="#F8B91D"/>
-        <path d="M17 43V19l15 16 15-16v24h-7V32l-8 9-8-9v11Z" fill="#FFFBEA"/>
-        <path d="m32 10-6 10h4l-5 8 7-3 7 3-5-8h4Z" fill="#064D38"/>
-        <path d="M30 28h4v4h-4Z" fill="#064D38"/>
+        <path d="M8 12 32 4l24 8v40l-24 8L8 52Z" fill="#FFB900"/>
+        <path d="M17 43V19l15 16 15-16v24h-7V32l-8 9-8-9v11Z" fill="#FFFFFF"/>
+        <path d="m32 10-6 10h4l-5 8 7-3 7 3-5-8h4Z" fill="#11113F"/>
+        <path d="M30 28h4v4h-4Z" fill="#11113F"/>
       </svg>
       <strong>MERRYTASK</strong>
     </div>
@@ -53,77 +52,95 @@
 
   <nav class="ma-drawer-nav">
     <button data-page="home" class="active">
-      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-        <path d="m12 2 10 8.2-1.9 2.3L19 11v10h-5v-6h-4v6H5V11l-1.1 1.5L2 10.2 12 2Z"/>
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-6v-7h-4v7H4a1 1 0 0 1-1-1Z" fill="currentColor"/>
       </svg>
       <span>Dashboard</span>
     </button>
 
     <button data-page="users">
-      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-        <path d="M9 12a4.5 4.5 0 1 0 0-9 4.5 4.5 0 0 0 0 9Zm0 2c-4.1 0-7 2.1-7 5v2h14v-2c0-2.9-2.9-5-7-5Zm8-2.5a3.5 3.5 0 1 0-2.1-6.3 6.4 6.4 0 0 1 0 6.6c.6-.2 1.3-.3 2.1-.3Zm1 2.5c-.7 0-1.3.1-1.9.2 1.2 1 1.9 2.4 1.9 4v2h4v-2c0-2.4-1.6-4.2-4-4.2Z"/>
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <circle cx="9" cy="8" r="3.5" fill="currentColor"/>
+        <path d="M2.5 20v-1.5A5.5 5.5 0 0 1 8 13h2a5.5 5.5 0 0 1 5.5 5.5V20Z" fill="currentColor"/>
+        <path d="M16 4.8a3.5 3.5 0 0 1 0 6.4M17 14h1a4 4 0 0 1 4 4v2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
       </svg>
       <span>Users</span>
     </button>
 
     <button data-page="affiliates">
-      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-        <path d="M9 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8Zm8-1a3 3 0 1 0 0-6 3 3 0 0 0 0 6ZM2 20v-1c0-3.1 2.8-5 7-5s7 1.9 7 5v1H2Zm14-5.5c2.9.1 5 1.6 5 4.5v1h-3v-1c0-1.8-.7-3.3-2-4.5Z"/>
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <circle cx="9" cy="8" r="3" fill="currentColor"/>
+        <circle cx="17" cy="9" r="2.5" fill="currentColor"/>
+        <path d="M2.5 20v-1a6.5 6.5 0 0 1 13 0v1ZM16 14a5 5 0 0 1 5.5 5v1" fill="currentColor"/>
       </svg>
       <span>Active Affiliates</span>
     </button>
 
     <button data-page="accounts">
-      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-        <path d="M4 4h16a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2Zm0 4v10h16V8H4Zm2 3h12v2H6v-2Zm0 4h5v2H6v-2Z"/>
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <rect x="3" y="5" width="18" height="14" rx="2" fill="currentColor"/>
+        <path d="M3 10h18" stroke="#FFFFFF" stroke-width="2"/>
+        <rect x="7" y="14" width="5" height="2" rx="1" fill="#FFFFFF"/>
       </svg>
       <span>Payment Methods</span>
     </button>
 
     <button data-page="fees">
-      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-        <path d="M12 1a1 1 0 0 1 1 1v1.1c3 .4 5 2 5 4.4h-3c0-1.2-1-2-3-2s-3 .8-3 2 1.2 1.7 3.6 2.3C16 10.6 19 11.8 19 15c0 2.6-2.1 4.4-6 4.9V22a1 1 0 0 1-2 0v-2.1C7.8 19.5 5 17.9 5 15h3c0 1.4 1.5 2.2 4 2.2s4-.8 4-2.2-1.3-1.9-4-2.6C8.5 11.7 6 10.4 6 7.7c0-2.4 1.9-4.1 5-4.6V2a1 1 0 0 1 1-1Z"/>
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M12 2.5v19M17 7c0-1.7-2-2.5-5-2.5S7 5.3 7 7s2 2.5 5 3.5 5 2 5 4-2 3.5-5 3.5-5-1-5-2.5"
+          fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
       </svg>
       <span>Activation Fee Settings</span>
     </button>
 
     <button data-page="telegram">
-      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-        <path d="M21.7 3.3a1 1 0 0 0-1-.2L2.8 10a1.5 1.5 0 0 0 .1 2.8l6.2 2.1 2.1 6.2a1.5 1.5 0 0 0 2.8.1l6.9-17.9a1 1 0 0 0-.2-1Zm-9.5 14.9-1.2-3.6 5.7-6.1-7 4.8-3.7-1.2 12.1-4.6-5.9 10.7Z"/>
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path d="m21 3-7 18-4-8-8-4Z" fill="currentColor"/>
+        <path d="m21 3-11 10" fill="none" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round"/>
       </svg>
       <span>Telegram URL</span>
     </button>
 
     <button data-page="raffle">
-      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-        <path d="m12 1 2.7 6.1 6.6.6-5 4.4 1.5 6.5-5.8-3.4-5.8 3.4 1.5-6.5-5-4.4 6.6-.6L12 1Zm0 5.7-1.2 2.7-2.9.3 2.2 1.9-.7 2.9 2.6-1.5 2.6 1.5-.7-2.9 2.2-1.9-2.9-.3L12 6.7Z"/>
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path d="m12 2 9 5v10l-9 5-9-5V7Z" fill="currentColor"/>
+        <path d="m9 9 6 6m0-6-6 6" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/>
       </svg>
       <span>Raffle Draw Controller</span>
     </button>
 
     <button data-page="payouts">
-      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-        <path d="M7 3h13v3H7l3 3-2.1 2.1L1.8 5l6.1-6.1L10 1 7 3Zm10 18H4v-3h13l-3-3 2.1-2.1L22.2 19l-6.1 6.1L14 23l3-2Z"/>
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M7 7h13l-3-3m3 3-3 3M17 17H4l3 3m-3-3 3-3"
+          fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
       </svg>
       <span>Referral Payouts</span>
     </button>
 
     <button data-page="loans">
-      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-        <path d="M5 2h14a2 2 0 0 1 2 2v16a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2Zm1 4v2h12V6H6Zm0 5v2h12v-2H6Zm0 5v2h8v-2H6Z"/>
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <rect x="4" y="3" width="16" height="18" rx="2" fill="currentColor"/>
+        <path d="M8 8h8M8 12h8M8 16h5" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round"/>
       </svg>
       <span>Loan Settings</span>
     </button>
   </nav>
 
-  <button class="ma-contact-btn" id="ma-contact-dev">CONTACT DEV</button>
+  <button
+    type="button"
+    class="ma-contact-btn"
+    id="ma-contact-dev"
+    onclick="window.open('https://wa.me/2349073804974?text=hello+big+biz', '_blank', 'noopener,noreferrer')">
+    CONTACT DEV
+  </button>
 </aside>
 
 <main class="ma-main">
 
   <div class="ma-search-wrap" id="ma-search-wrap">
-    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-      <path d="M10.5 2a8.5 8.5 0 1 0 5.2 15.2l4.5 4.5 1.8-1.8-4.5-4.5A8.5 8.5 0 0 0 10.5 2Zm0 3a5.5 5.5 0 1 1 0 11 5.5 5.5 0 0 1 0-11Z"/>
+    <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+      <circle cx="10.8" cy="10.8" r="6.8" stroke="currentColor" stroke-width="2"/>
+      <path d="m16 16 5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
     </svg>
     <input id="ma-search" type="search" placeholder="Search users by username or email">
   </div>
@@ -170,112 +187,6 @@
       </div>
 
       <div class="ma-payment-list">
-
-        <article class="ma-payment-card">
-          <div class="ma-payment-icon">
-            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-              <path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm1.2 16v1.2h-2.4V18c-2-.3-3.2-1.4-3.3-3.1h2.4c.1.7.7 1.1 2.1 1.1 1.2 0 1.8-.4 1.8-1s-.5-.8-2.1-1.2c-2.3-.5-3.8-1.2-3.8-3.1 0-1.5 1.1-2.6 2.9-2.9V6.6h2.4v1.2c1.8.3 2.8 1.3 2.9 2.9h-2.4c-.1-.6-.6-.9-1.7-.9-1 0-1.5.3-1.5.9s.5.8 2 1.1c2.4.5 3.9 1.3 3.9 3.2 0 1.6-1.2 2.7-3.2 3Z"/>
-            </svg>
-          </div>
-          <div class="ma-payment-info">
-            <strong>Dynamic Paga</strong>
-            <p>Enable Dynamic Paga accounts</p>
-          </div>
-          <label class="ma-switch">
-            <input type="checkbox" data-payment="dynamicPaga">
-            <span></span>
-          </label>
-        </article>
-
-        <article class="ma-payment-card">
-          <div class="ma-payment-icon">
-            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-              <path d="M4 3h16a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2Zm1 4v10h14V7H5Zm2 2h10v2H7V9Zm0 4h6v2H7v-2Z"/>
-            </svg>
-          </div>
-          <div class="ma-payment-info">
-            <strong>Virtual Paga</strong>
-            <p>Enable Virtual Paga accounts</p>
-          </div>
-          <label class="ma-switch">
-            <input type="checkbox" data-payment="virtualPaga">
-            <span></span>
-          </label>
-        </article>
-
-        <article class="ma-payment-card">
-          <div class="ma-payment-icon">
-            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-              <path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20Zm1.2 16v1.2h-2.4V18c-2-.3-3.2-1.4-3.3-3.1h2.4c.1.7.7 1.1 2.1 1.1 1.2 0 1.8-.4 1.8-1s-.5-.8-2.1-1.2c-2.3-.5-3.8-1.2-3.8-3.1 0-1.5 1.1-2.6 2.9-2.9V6.6h2.4v1.2c1.8.3 2.8 1.3 2.9 2.9h-2.4c-.1-.6-.6-.9-1.7-.9-1 0-1.5.3-1.5.9s.5.8 2 1.1c2.4.5 3.9 1.3 3.9 3.2 0 1.6-1.2 2.7-3.2 3Z"/>
-            </svg>
-          </div>
-          <div class="ma-payment-info">
-            <strong>Dynamic Palmpay</strong>
-            <p>Enable Dynamic Palmpay accounts</p>
-          </div>
-          <label class="ma-switch">
-            <input type="checkbox" data-payment="dynamicPalmpay">
-            <span></span>
-          </label>
-        </article>
-
-        <article class="ma-payment-card">
-          <div class="ma-payment-icon">
-            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-              <path d="M13 3h8v8h-3V8.1l-7.9 7.9-2.1-2.1L16 6h-3V3ZM5 5h5v3H6v10h10v-4h3v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2Z"/>
-            </svg>
-          </div>
-          <div class="ma-payment-info">
-            <strong>Movantra Checkout</strong>
-            <p>Enable Movantra Checkout payments</p>
-          </div>
-          <label class="ma-switch">
-            <input type="checkbox" data-payment="movantraCheckout">
-            <span></span>
-          </label>
-        </article>
-
-      </div>
-    </div>
-  </section>
-
-  <section class="ma-page" id="ma-page-users">
-    <div class="ma-heading">
-      <h2>Users</h2>
-      <p>Manage activated Merrytask accounts</p>
-    </div>
-    <div id="ma-users-list" class="ma-data-list">
-      <p class="ma-loading">Loading users...</p>
-    </div>
-  </section>
-
-  <section class="ma-page" id="ma-page-affiliates">
-    <div class="ma-heading">
-      <h2>Active Affiliates</h2>
-      <p>Users who have successfully referred activated accounts</p>
-    </div>
-    <div id="ma-affiliates-list" class="ma-data-list">
-      <p class="ma-loading">Loading affiliates...</p>
-    </div>
-  </section>
-
-  <section class="ma-page" id="ma-page-accounts">
-    <div class="ma-heading">
-      <h2>Payment Methods</h2>
-      <p>Manage the payment methods available on your platform. Only one method can be active at a time.</p>
-    </div>
-
-    <div class="ma-section">
-      <div class="ma-section-title">
-        <div>
-          <h3>Payment Method Control</h3>
-          <p>Changes are shared with the dashboard home</p>
-        </div>
-        <span class="ma-live-indicator">CONTROL</span>
-      </div>
-
-      <div class="ma-payment-list">
-
         <article class="ma-payment-card">
           <div class="ma-payment-icon">₦</div>
           <div class="ma-payment-info">
@@ -323,7 +234,93 @@
             <span></span>
           </label>
         </article>
+      </div>
+    </div>
+  </section>
 
+  <section class="ma-page" id="ma-page-users">
+    <div class="ma-heading">
+      <h2>Users</h2>
+      <p>Manage activated Merrytask accounts</p>
+    </div>
+    <div id="ma-users-list" class="ma-data-list">
+      <p class="ma-loading">Loading users...</p>
+    </div>
+  </section>
+
+  <section class="ma-page" id="ma-page-affiliates">
+    <div class="ma-heading">
+      <h2>Active Affiliates</h2>
+      <p>Users who have successfully referred activated accounts</p>
+    </div>
+    <div id="ma-affiliates-list" class="ma-data-list">
+      <p class="ma-loading">Loading affiliates...</p>
+    </div>
+  </section>
+
+  <section class="ma-page" id="ma-page-accounts">
+    <div class="ma-heading">
+      <h2>Payment Methods</h2>
+      <p>Manage the payment methods available on your platform. Only one method can be active at a time.</p>
+    </div>
+
+    <div class="ma-section">
+      <div class="ma-section-title">
+        <div>
+          <h3>Payment Method Control</h3>
+          <p>Changes are shared with the dashboard home</p>
+        </div>
+        <span class="ma-live-indicator">CONTROL</span>
+      </div>
+
+      <div class="ma-payment-list">
+        <article class="ma-payment-card">
+          <div class="ma-payment-icon">₦</div>
+          <div class="ma-payment-info">
+            <strong>Dynamic Paga</strong>
+            <p>Enable Dynamic Paga accounts</p>
+          </div>
+          <label class="ma-switch">
+            <input type="checkbox" data-payment="dynamicPaga">
+            <span></span>
+          </label>
+        </article>
+
+        <article class="ma-payment-card">
+          <div class="ma-payment-icon">▣</div>
+          <div class="ma-payment-info">
+            <strong>Virtual Paga</strong>
+            <p>Enable Virtual Paga accounts</p>
+          </div>
+          <label class="ma-switch">
+            <input type="checkbox" data-payment="virtualPaga">
+            <span></span>
+          </label>
+        </article>
+
+        <article class="ma-payment-card">
+          <div class="ma-payment-icon">₦</div>
+          <div class="ma-payment-info">
+            <strong>Dynamic Palmpay</strong>
+            <p>Enable Dynamic Palmpay accounts</p>
+          </div>
+          <label class="ma-switch">
+            <input type="checkbox" data-payment="dynamicPalmpay">
+            <span></span>
+          </label>
+        </article>
+
+        <article class="ma-payment-card">
+          <div class="ma-payment-icon">↗</div>
+          <div class="ma-payment-info">
+            <strong>Movantra Checkout</strong>
+            <p>Enable Movantra Checkout payments</p>
+          </div>
+          <label class="ma-switch">
+            <input type="checkbox" data-payment="movantraCheckout">
+            <span></span>
+          </label>
+        </article>
       </div>
     </div>
   </section>
@@ -428,29 +425,33 @@
 
 <footer class="ma-footer">
   <button data-page="home" class="active">
-    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-      <path d="m12 2 10 8.2-1.9 2.3L19 11v10h-5v-6h-4v6H5V11l-1.1 1.5L2 10.2 12 2Z"/>
+    <svg viewBox="0 0 24 24" aria-hidden="true">
+      <path d="m3 10 9-7 9 7v10h-6v-7h-6v7H3Z" fill="currentColor"/>
     </svg>
     <small>Home</small>
   </button>
 
   <button data-page="users">
-    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-      <path d="M9 12a4.5 4.5 0 1 0 0-9 4.5 4.5 0 0 0 0 9Zm0 2c-4.1 0-7 2.1-7 5v2h14v-2c0-2.9-2.9-5-7-5Z"/>
+    <svg viewBox="0 0 24 24" aria-hidden="true">
+      <circle cx="9" cy="8" r="3.5" fill="currentColor"/>
+      <path d="M2.5 20v-1.5A5.5 5.5 0 0 1 8 13h2a5.5 5.5 0 0 1 5.5 5.5V20Z" fill="currentColor"/>
     </svg>
     <small>Users</small>
   </button>
 
   <button data-page="fees">
-    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-      <path d="M12 1a1 1 0 0 1 1 1v1.1c3 .4 5 2 5 4.4h-3c0-1.2-1-2-3-2s-3 .8-3 2 1.2 1.7 3.6 2.3C16 10.6 19 11.8 19 15c0 2.6-2.1 4.4-6 4.9V22a1 1 0 0 1-2 0v-2.1C7.8 19.5 5 17.9 5 15h3c0 1.4 1.5 2.2 4 2.2s4-.8 4-2.2-1.3-1.9-4-2.6C8.5 11.7 6 10.4 6 7.7c0-2.4 1.9-4.1 5-4.6V2a1 1 0 0 1 1-1Z"/>
+    <svg viewBox="0 0 24 24" aria-hidden="true">
+      <path d="M12 2.5v19M17 7c0-1.7-2-2.5-5-2.5S7 5.3 7 7s2 2.5 5 3.5 5 2 5 4-2 3.5-5 3.5-5-1-5-2.5"
+        fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/>
     </svg>
     <small>Fee Settings</small>
   </button>
 
   <button data-page="affiliates">
-    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-      <path d="M9 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8Zm8-1a3 3 0 1 0 0-6 3 3 0 0 0 0 6ZM2 20v-1c0-3.1 2.8-5 7-5s7 1.9 7 5v1H2Zm14-5.5c2.9.1 5 1.6 5 4.5v1h-3v-1c0-1.8-.7-3.3-2-4.5Z"/>
+    <svg viewBox="0 0 24 24" aria-hidden="true">
+      <circle cx="9" cy="8" r="3" fill="currentColor"/>
+      <circle cx="17" cy="9" r="2.5" fill="currentColor"/>
+      <path d="M2.5 20v-1a6.5 6.5 0 0 1 13 0v1ZM16 14a5 5 0 0 1 5.5 5v1" fill="currentColor"/>
     </svg>
     <small>Affiliates</small>
   </button>
