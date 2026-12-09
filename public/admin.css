@@ -1306,27 +1306,63 @@ textarea:focus-visible {
     transition-duration: 0.01ms !important;
   }
 }
-/* FIX MENU BUTTON CLICKABILITY */
+/* MERRYTASK MENU - FIXED OPEN/CLOSE STATE */
 
-#merrytask-admin .ma-header {
+#merrytask-admin {
   position: relative;
-  z-index: 10002;
+  isolation: isolate;
 }
 
+/* Keep header clickable before menu opens */
+#merrytask-admin .ma-header {
+  position: sticky;
+  top: 0;
+  z-index: 30;
+}
+
+/* Overlay */
+#merrytask-admin .ma-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 39;
+  visibility: hidden;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.25s ease, visibility 0.25s ease;
+}
+
+/* Drawer */
+#merrytask-admin .ma-drawer {
+  position: fixed;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  z-index: 40;
+  transform: translateX(-105%);
+  visibility: visible;
+  pointer-events: none;
+  transition: transform 0.28s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+/* Actual JavaScript menu state */
+#merrytask-admin.ma-menu-open .ma-overlay {
+  visibility: visible;
+  opacity: 1;
+  pointer-events: auto;
+}
+
+#merrytask-admin.ma-menu-open .ma-drawer {
+  transform: translateX(0);
+  pointer-events: auto;
+}
+
+/* Menu button */
 #merrytask-admin .ma-menu-btn {
   position: relative;
-  z-index: 10003;
+  z-index: 31;
   pointer-events: auto;
-  cursor: pointer;
   touch-action: manipulation;
-}
-
-#merrytask-admin .ma-overlay {
-  z-index: 10000;
-}
-
-#merrytask-admin .ma-drawer {
-  z-index: 10001;
+  cursor: pointer;
 }
 
 #merrytask-admin .ma-menu-btn svg {
