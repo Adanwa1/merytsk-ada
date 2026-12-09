@@ -1306,3 +1306,29 @@ textarea:focus-visible {
     transition-duration: 0.01ms !important;
   }
 }
+/* FIX MENU BUTTON CLICKABILITY */
+
+#merrytask-admin .ma-header {
+  position: relative;
+  z-index: 10002;
+}
+
+#merrytask-admin .ma-menu-btn {
+  position: relative;
+  z-index: 10003;
+  pointer-events: auto;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+
+#merrytask-admin .ma-overlay {
+  z-index: 10000;
+}
+
+#merrytask-admin .ma-drawer {
+  z-index: 10001;
+}
+
+#merrytask-admin .ma-menu-btn svg {
+  pointer-events: none;
+}
