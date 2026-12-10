@@ -79,6 +79,26 @@
       "referredBy": "",
       "createdAt": "2026-12-10T20:15:11.055Z",
       "activatedAt": "2026-12-10T20:18:05.760Z"
+    },
+    {
+      "id": "mt_user_1796934748904_86cc8b45a6dd",
+      "firstName": "Mark",
+      "lastName": "Mabel",
+      "fullName": "Mark Mabel",
+      "name": "Mark Mabel",
+      "email": "annieberry249@gmail.com",
+      "phone": "+23408052520746",
+      "username": "Mabelci",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$62075afbc89e2276c7f4a74c66e3a90a$4922de9042bf9a2e4bfeef8f59a0d648879662c1cf2e11ece97d51428f0d44da9315889eef9ca0acea1826a29bc104471b5b9a36c4cbf1d60eac4f4c6de551f1",
+      "packageId": "trial",
+      "activationAmount": 3500,
+      "status": "active",
+      "paymentId": "mt_1796934623777_f3711205d2f422f0",
+      "referredBy": "Anniebless",
+      "createdAt": "2026-12-10T20:30:18.000Z",
+      "activatedAt": "2026-12-10T20:32:28.904Z"
     }
   ]
 }
