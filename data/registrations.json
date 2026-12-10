@@ -159,6 +159,23 @@
       "paymentId": "mt_1796933509817_32901d244c65938a",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-10T20:11:51.190Z"
+    },
+    {
+      "id": "bc7be1e0-b3aa-4ab2-80f8-3a0a14a85b94",
+      "firstName": "Osueke",
+      "lastName": "Ada",
+      "fullName": "Osueke Ada",
+      "email": "anitaosueke9@gmail.com",
+      "phone": "+23408145836441",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Anniebless",
+      "referredBy": "",
+      "passwordHash": "scrypt$9c24a32ef549f456e13631d7874e6bd9$0d26292275334f0c3a95a0367813a7e093f0acbeb52934a27f5f3d8145562ffd97e55d197972f8f48c3c010be70459b9523a226e1a1f8c91a4d804d0bb301c99",
+      "registrationTokenHash": "bb3528a4ae94395eaeb726b72ce5e00e0f1dc327804bb42c6d6d078e3e1f97a1",
+      "status": "pending",
+      "createdAt": "2026-12-10T20:15:11.055Z",
+      "expiresAt": 1797020111055
     }
   ]
 }
