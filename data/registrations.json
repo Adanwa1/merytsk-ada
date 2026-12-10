@@ -173,13 +173,14 @@
       "referredBy": "",
       "passwordHash": "scrypt$9c24a32ef549f456e13631d7874e6bd9$0d26292275334f0c3a95a0367813a7e093f0acbeb52934a27f5f3d8145562ffd97e55d197972f8f48c3c010be70459b9523a226e1a1f8c91a4d804d0bb301c99",
       "registrationTokenHash": "bb3528a4ae94395eaeb726b72ce5e00e0f1dc327804bb42c6d6d078e3e1f97a1",
-      "status": "checkout_created",
+      "status": "activated",
       "createdAt": "2026-12-10T20:15:11.055Z",
       "expiresAt": 1797020111055,
       "selectedPackage": "trial",
       "paymentId": "mt_1796933726200_58227b668bec7677",
       "paymentMethod": "dynamic_paga",
-      "updatedAt": "2026-12-10T20:15:27.614Z"
+      "updatedAt": "2026-12-10T20:15:27.614Z",
+      "activatedAt": "2026-12-10T20:18:05.760Z"
     }
   ]
 }
