@@ -4096,6 +4096,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T22:08:16.674Z",
       "expiresAt": 1797113296674
+    },
+    {
+      "id": "a21e73a8-d243-43b6-9d7e-3e1dcc613f20",
+      "firstName": "Ola",
+      "lastName": "Oye",
+      "fullName": "Ola Oye",
+      "email": "olaoyey217@gmail.com",
+      "phone": "+23408035466907",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Olako",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$1232441572238acdc3e8d70d2c7b4806$6d5da1ebd2d73f7d1243d2bf3f4a1c697ae460fdd4e0a581922286f8b61fbd0cd1da35f33ecf11941e8c4a0c6050ce810c3d6866f065640ad4d9ff27da898167",
+      "registrationTokenHash": "6bc7b76c8495d2118817639780d4c0d2ea449515226553fb01ae778a5041a3d6",
+      "status": "pending",
+      "createdAt": "2026-12-11T22:10:13.225Z",
+      "expiresAt": 1797113413225
     }
   ]
 }
