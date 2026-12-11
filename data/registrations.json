@@ -3868,6 +3868,23 @@
       "paymentId": "mt_1797021349306_3f3c330203dd1a72",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T20:35:50.197Z"
+    },
+    {
+      "id": "7b363e6d-8382-4bec-8ea5-a6f50a126d0e",
+      "firstName": "Awolola",
+      "lastName": "Adam",
+      "fullName": "Awolola Adam",
+      "email": "awololaadam717@gmail.com",
+      "phone": "+23408127361668",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "amaras",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$84456c3cbe57194b69493e304afbfcec$b421cfdef0d2d8e0e7a8c40f208b76f790cc6c1e06ef34e2c663202a7708976c74c586857661494b440d25a71ccac6b4e02d7d5889a61aab2707bc904bcd84c4",
+      "registrationTokenHash": "4a49ce473933f1609ca34328ef2a59dc0810f9b293b8ff38b49630d6b9d83b0a",
+      "status": "pending",
+      "createdAt": "2026-12-11T20:40:37.984Z",
+      "expiresAt": 1797108037984
     }
   ]
 }
