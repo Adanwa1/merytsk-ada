@@ -392,6 +392,36 @@
       "createdAt": "2026-12-11T10:21:09.751Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-11T10:51:09.000Z"
+    },
+    {
+      "id": "mt_1796984542878_8dd9331da1cdb7a2",
+      "registrationId": "cbdef002-e95f-47cc-940c-f7ce96498793",
+      "reference": "mt_1796984542878_391c548e1f",
+      "customerName": "Osilama Glory",
+      "firstName": "Osilama",
+      "lastName": "Glory",
+      "email": "osilamaglory@gmail.com",
+      "phone": "+23408153231795",
+      "username": "Ochuwa",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$9f6ba9d87dccdb6ab92d26af3854b13c$c835d10eb926a4f14b5bdbf544ebec24beb7854db7f5c948fb134e08aba827219555a066a7bad418a12fc90e62b26f21b4b94ae90eb1e5798a6730f771a2b297",
+      "packageId": "trial",
+      "amount": 3500,
+      "amountKobo": 350000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "0854335699",
+      "accountName": "MERRY PLC",
+      "bankName": "Paga",
+      "feeKobo": 7000,
+      "netKobo": 343000,
+      "status": "pending",
+      "statusTokenHash": "dc7f5bbc086f38d49f62475ce6f3229c8cb8dac08b7e175631ad9d866dce48fc",
+      "activation": true,
+      "createdAt": "2026-12-11T10:22:24.199Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-11T10:52:24.000Z"
     }
   ]
 }
