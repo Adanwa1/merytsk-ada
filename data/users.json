@@ -219,6 +219,26 @@
       "referredBy": "Anniebless",
       "createdAt": "2026-12-11T15:19:31.371Z",
       "activatedAt": "2026-12-11T15:21:01.360Z"
+    },
+    {
+      "id": "mt_user_1797004513954_324111328663",
+      "firstName": "CoachCici",
+      "lastName": "Digitelle",
+      "fullName": "CoachCici Digitelle",
+      "name": "CoachCici Digitelle",
+      "email": "coachcicidigitelle19@gmail.com",
+      "phone": "+23409061291960",
+      "username": "Cicitelle",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$73891ce8c46cd02da3c79ce74c076d5e$2e15a416e4ba5b0b5f814c9b8ed5cf0348a24413a79409aa7d3905d4b181d8a13579fcc0f64812da231837c231d6661fd093cbcf991163b7efa3ce29f2b6e313",
+      "packageId": "trial",
+      "activationAmount": 3500,
+      "status": "active",
+      "paymentId": "mt_1797004363908_9679522eaa139d60",
+      "referredBy": "Anniebless",
+      "createdAt": "2026-12-11T15:52:16.741Z",
+      "activatedAt": "2026-12-11T15:55:13.954Z"
     }
   ]
 }
