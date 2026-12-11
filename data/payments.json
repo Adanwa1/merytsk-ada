@@ -4175,12 +4175,13 @@
       "bankName": "Paga",
       "feeKobo": 40000,
       "netKobo": 2010000,
-      "status": "pending",
+      "status": "superseded",
       "statusTokenHash": "591c4345186603e0f6a3a504d7565ebee4c423d337afa8eb5d3f1e4e90f60bae",
       "activation": true,
       "createdAt": "2026-12-11T18:17:56.949Z",
       "processedAt": null,
-      "activationExpiresAt": "2026-12-11T18:47:56.000Z"
+      "activationExpiresAt": "2026-12-11T18:47:56.000Z",
+      "supersededAt": "2026-12-11T20:16:13.276Z"
     },
     {
       "id": "mt_1797015631767_5c987144b21f62fe",
@@ -4576,6 +4577,36 @@
       "createdAt": "2026-12-11T20:03:50.578Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-11T20:33:50.000Z"
+    },
+    {
+      "id": "mt_1797020171953_9af42c0f84c07584",
+      "registrationId": "ee770d30-3104-4929-8317-c04c17666dad",
+      "reference": "mt_1797020171953_e8c3353d33",
+      "customerName": "Kenneth Sunday",
+      "firstName": "Kenneth",
+      "lastName": "Sunday",
+      "email": "morganwallen2580305257@gmail.com",
+      "phone": "+23408129564534",
+      "username": "Kenneth200",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$7826632b60ae06636177ddf324528353$54f926766c1d6f99d58553346a18b41984185cfa9ce078ef9047f0f262ac9d209b243d1c05ede5a2a33b33239b549aa1c96734515a023a03c41f5b8059a9c28b",
+      "packageId": "trial",
+      "amount": 3500,
+      "amountKobo": 350000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "2027729599",
+      "accountName": "MERRY PLC",
+      "bankName": "Paga",
+      "feeKobo": 7000,
+      "netKobo": 343000,
+      "status": "pending",
+      "statusTokenHash": "62f5e5c0b6ce19aca614aec1b73f7a8927781c3510ce1415e60ffe3caac6da84",
+      "activation": true,
+      "createdAt": "2026-12-11T20:16:13.276Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-11T20:46:13.000Z"
     }
   ]
 }
