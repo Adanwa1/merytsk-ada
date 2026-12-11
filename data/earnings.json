@@ -273,6 +273,20 @@
       ],
       "total": 1090,
       "updatedAt": "2026-12-11T20:33:04.029Z"
+    },
+    "mt_user_1797030682079_a1046687298a": {
+      "transactions": [
+        {
+          "id": "earn_upload_1797030834757_ao4ieik30p",
+          "reference": "upload_2026-12-12_1",
+          "title": "Upload & Earn",
+          "type": "upload",
+          "amount": 1090,
+          "createdAt": "2026-12-11T23:13:58.091Z"
+        }
+      ],
+      "total": 1090,
+      "updatedAt": "2026-12-11T23:13:58.091Z"
     }
   }
 }
