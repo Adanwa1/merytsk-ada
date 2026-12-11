@@ -4215,6 +4215,23 @@
       "paymentId": "mt_1797028748439_f369d380f00637bd",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T22:39:10.829Z"
+    },
+    {
+      "id": "f51b5c29-b96d-4a40-86c4-8d70f9b489c3",
+      "firstName": "Chinasa",
+      "lastName": "Precious",
+      "fullName": "Chinasa Precious",
+      "email": "chizzymira05@gmail.com",
+      "phone": "+23408036358239",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Ani",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$2bac1f877f920e71872ce133dd1e643b$6e0d1c42ee8fcd86714014d9760b915c767d8709c7901d9ce9a8dcb6c0e6fe1586cf685a29e627e48961c02b1c7b4e5e27f4a5b7b2546eb2eda76e462c8eeae2",
+      "registrationTokenHash": "bd55b01f99ed44dd2a4fe7502b01273a022934a1a9193a3ceceb7b61fb1709cb",
+      "status": "pending",
+      "createdAt": "2026-12-11T23:00:30.861Z",
+      "expiresAt": 1797116430861
     }
   ]
 }
