@@ -1059,6 +1059,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T11:16:18.348Z",
       "expiresAt": 1797074178348
+    },
+    {
+      "id": "b647cb00-aab1-4745-bdf6-be699b3b58d3",
+      "firstName": "Aminat",
+      "lastName": "Olamide",
+      "fullName": "Aminat Olamide",
+      "email": "olamideaminat624@gmail.com",
+      "phone": "+23409078509386",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Olami0991",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$3b27d937e2ec056c93b71504a7bf49be$0e00654a312084781e2222e477952187bde32f1b700b3cf9dee84488da28777984f3ea79cafbaa2c2c9d92709b7260cbc979fd7ab9e4119f6e2949e697c8c71a",
+      "registrationTokenHash": "876f80558b0469fe8211c08dfbbfc86abc41338eefcfeac506dcc92dea35155b",
+      "status": "pending",
+      "createdAt": "2026-12-11T11:17:37.170Z",
+      "expiresAt": 1797074257170
     }
   ]
 }
