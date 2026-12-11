@@ -3347,6 +3347,23 @@
       "paymentId": "mt_1797012076032_83d2969ddb8e5295",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T18:01:16.988Z"
+    },
+    {
+      "id": "11f8bf4e-d47e-4e53-8a88-173d2dbf846b",
+      "firstName": "Princess",
+      "lastName": "Ruth",
+      "fullName": "Princess Ruth",
+      "email": "pe657855@gmail.com",
+      "phone": "+23408136822552",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "princess",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$e0100e8015a7067279b676839b4d067c$85a1f734c5b17a78baccb26ffec59de7979065a7e58f61267e6738767913616cee5f2b01c581d50bf3cc70060dccf7f3b1a18966d5dfdba2dca0beb2d985a2f3",
+      "registrationTokenHash": "c905bf34bd0fa964b30de8ead930edb5bea3d60b3e9d92cf3e6f547abd85c30b",
+      "status": "pending",
+      "createdAt": "2026-12-11T18:09:32.794Z",
+      "expiresAt": 1797098972794
     }
   ]
 }
