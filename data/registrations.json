@@ -1076,6 +1076,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T11:17:37.170Z",
       "expiresAt": 1797074257170
+    },
+    {
+      "id": "83a8b99c-c11a-4e45-ad0c-9abcebf92f1e",
+      "firstName": "Helen",
+      "lastName": "Ottah",
+      "fullName": "Helen Ottah",
+      "email": "dp1675166@gmail.com",
+      "phone": "+23408131468056",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Pearl",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$e2025ac80d243c9580cebfabb2cdc293$1892394fca333db7633e547869428638ac821ce7aa9ca18002e7af4ee903fcf11e70f2d2247290f7cd9d0f895d45ac3867c5e55088e9e42c34453ad4feaed0d4",
+      "registrationTokenHash": "7514541c832d60213a8b14853f9544dc8ca7e514dfbc74c4ee94b1b1f3951486",
+      "status": "pending",
+      "createdAt": "2026-12-11T11:17:58.021Z",
+      "expiresAt": 1797074278021
     }
   ]
 }
