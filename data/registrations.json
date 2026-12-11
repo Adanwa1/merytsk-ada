@@ -1664,6 +1664,23 @@
       "paymentId": "mt_1796993656030_dc1ef2e8a3aba15f",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T12:54:17.550Z"
+    },
+    {
+      "id": "29599bbd-fb9c-4478-ae14-573a1c2be26b",
+      "firstName": "Olatidoye",
+      "lastName": "Mary",
+      "fullName": "Olatidoye Mary",
+      "email": "maryolatidoye@gmail.com",
+      "phone": "+23407073146357",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Mary",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$fb220d59e70af45742a3aab175c18f37$a620b3ae6d3b9187b161e7af3900aa1628e1f728780caf851b0e2af6b554b8d35c63cf486fcc76c56e28c07fc9ebb7e09ca5bc1dc7f34b9d469c6d5b6883039a",
+      "registrationTokenHash": "b7f1f3402b22c47ee43f422a0780272847ca40034f1d4b93e2fadcb1a52f1e30",
+      "status": "pending",
+      "createdAt": "2026-12-11T12:54:55.024Z",
+      "expiresAt": 1797080095024
     }
   ]
 }
