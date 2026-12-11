@@ -3385,6 +3385,23 @@
       "paymentId": "mt_1797013020592_2cf9b89c631c3bb7",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T18:17:01.686Z"
+    },
+    {
+      "id": "153d0d8a-82c7-40c9-beda-b9ea2229bab5",
+      "firstName": "Victory",
+      "lastName": "Emeng",
+      "fullName": "Victory Emeng",
+      "email": "victoryemeng947@gmail.com",
+      "phone": "+23408121546682",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Successful",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$97cb1ce40f159680f80ddf15a8d400de$c9d64f844dfc4bcac1254b88dc42f5160932c424f133f9cb5dc28ec772046649252a949d0126f2beee81ff545bff168ba2508b852bc42b3d75366f22508bcf30",
+      "registrationTokenHash": "bb5645e1fd2acad41c5a77f478b5f95446747f213cb2896213b178e72dac69f1",
+      "status": "pending",
+      "createdAt": "2026-12-11T18:53:28.401Z",
+      "expiresAt": 1797101608401
     }
   ]
 }
