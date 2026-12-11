@@ -1782,6 +1782,23 @@
       "paymentId": "mt_1796994040134_20509aa4afa6eefa",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T13:00:41.221Z"
+    },
+    {
+      "id": "126ff793-61d0-4622-a4b5-f64adc86ecbc",
+      "firstName": "Praise",
+      "lastName": "Chukwunwike",
+      "fullName": "Praise Chukwunwike",
+      "email": "chukselvis309@gmail.com",
+      "phone": "+23409021408170",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "praisey",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$8836029ad10d415deac6e3bfbadcc971$65993773423a5c2b829b5de7559af74efbc8c9840c1809fd7a89be99e01f5061a45f4d542446fcc66781ba473962cf8f05ac3a8df8912b1aaf888e462c7eae4c",
+      "registrationTokenHash": "02b5a404611a079625e7eb081b63abe02c768fc1e9453266be2a9870851f8806",
+      "status": "pending",
+      "createdAt": "2026-12-11T13:01:41.314Z",
+      "expiresAt": 1797080501314
     }
   ]
 }
