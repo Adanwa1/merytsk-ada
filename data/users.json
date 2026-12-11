@@ -239,6 +239,26 @@
       "referredBy": "Anniebless",
       "createdAt": "2026-12-11T15:52:16.741Z",
       "activatedAt": "2026-12-11T15:55:13.954Z"
+    },
+    {
+      "id": "mt_user_1797020284264_1cc6a420025f",
+      "firstName": "Kenneth",
+      "lastName": "Sunday",
+      "fullName": "Kenneth Sunday",
+      "name": "Kenneth Sunday",
+      "email": "morganwallen2580305257@gmail.com",
+      "phone": "+23408129564534",
+      "username": "Kenneth200",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$7826632b60ae06636177ddf324528353$54f926766c1d6f99d58553346a18b41984185cfa9ce078ef9047f0f262ac9d209b243d1c05ede5a2a33b33239b549aa1c96734515a023a03c41f5b8059a9c28b",
+      "packageId": "trial",
+      "activationAmount": 3500,
+      "status": "active",
+      "paymentId": "mt_1797020171953_9af42c0f84c07584",
+      "referredBy": "Anniebless",
+      "createdAt": "2026-12-11T20:15:57.564Z",
+      "activatedAt": "2026-12-11T20:18:04.264Z"
     }
   ]
 }
