@@ -3550,6 +3550,23 @@
       "paymentId": "mt_1797016536612_940d990cdceafdbd",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T19:15:38.129Z"
+    },
+    {
+      "id": "98f0b7a6-f049-4283-be3d-8cda190d1d05",
+      "firstName": "Dorcas",
+      "lastName": "Peya",
+      "fullName": "Dorcas Peya",
+      "email": "peyadorcas21@gmail.com",
+      "phone": "+23408165968699",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "peyadorcas",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$4e523a1fd688093c1c2e7733300b021e$67b92ca84d95881c8a94d2c4cd950d0a936b9155fde3454fe532965c9ad43e5172aba3af0cdc906bd800c1707547cd5d9c2f1419468e3df851f8ead0f125ccda",
+      "registrationTokenHash": "b8d7895b715fa689474068119bc5a944fe7c3408360fac54882cb83cdac0c06e",
+      "status": "pending",
+      "createdAt": "2026-12-11T19:27:11.057Z",
+      "expiresAt": 1797103631057
     }
   ]
 }
