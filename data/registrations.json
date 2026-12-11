@@ -3685,6 +3685,23 @@
       "paymentId": "mt_1797019171405_38ef2c52f1a34509",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T19:59:32.501Z"
+    },
+    {
+      "id": "15559298-8aad-4258-8dd6-a0eb0c57529f",
+      "firstName": "Ilo",
+      "lastName": "Vera",
+      "fullName": "Ilo Vera",
+      "email": "ilokamsi300@gmail.com",
+      "phone": "+23407068400683",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "ilokamsi30",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$9cd4c5f554f1b74ae6a181800c4cb817$8b33ee20bc77118809a185a26f06c20efa2a75fc8c177ed896163e3e5bdd07bfd3f47d70206d4de0b72cce094c41c68bedbb8b8518e1db74265734d91c82558d",
+      "registrationTokenHash": "bde75014c8fb1816cd0801a1485a6207dbaebc5636181f5fc3a9673d1f3c0279",
+      "status": "pending",
+      "createdAt": "2026-12-11T20:01:35.109Z",
+      "expiresAt": 1797105695109
     }
   ]
 }
