@@ -779,6 +779,23 @@
       "paymentId": "mt_1796986319537_197d8595683bc5e0",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T10:52:01.163Z"
+    },
+    {
+      "id": "37c439c1-a3ef-4735-a661-61751be5acb8",
+      "firstName": "Amina",
+      "lastName": "Abdulwahab",
+      "fullName": "Amina Abdulwahab",
+      "email": "abdulwahabamina266@gmail.com",
+      "phone": "+23407073212624",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Amna",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$f180e0b8c15b19d922b4235bca2651b4$439051e7becfee117985bad483cc2476b8b60f6e52c3412d09d1ae1f7880aaaf291bd1a97bed9e47e69add2b81dff319815780a6a49f942604339f8d9be79965",
+      "registrationTokenHash": "92f8810d2d34eb52ecd5edfbe2c9253f37bb26300bee167a868159283afda9f7",
+      "status": "pending",
+      "createdAt": "2026-12-11T10:53:04.929Z",
+      "expiresAt": 1797072784929
     }
   ]
 }
