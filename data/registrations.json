@@ -1008,6 +1008,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T11:14:44.236Z",
       "expiresAt": 1797074084236
+    },
+    {
+      "id": "93def91e-36b9-4e7e-ac6b-e97652191446",
+      "firstName": "Ohenewaa",
+      "lastName": "Barns",
+      "fullName": "Ohenewaa Barns",
+      "email": "ohenewaabarns1923@gmail.com",
+      "phone": "+2330246154225",
+      "country": "Ghana",
+      "countryCode": "+233",
+      "username": "Ohenewaa20",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$b8f58e8245a38639e6b68ab03ce65bd3$af085ea1282143d43493158f2ab6bf3284e3b4af25b5b73a5cf688706cfc530b5efce1794aaee2dccd9b826f365c67c8939a805cf727c8ae89dbe07bf484e4e2",
+      "registrationTokenHash": "00ddc10de50fb42a0fcbe005865a0f4299864bd134ba80993f2265793f274ab4",
+      "status": "pending",
+      "createdAt": "2026-12-11T11:15:03.334Z",
+      "expiresAt": 1797074103334
     }
   ]
 }
