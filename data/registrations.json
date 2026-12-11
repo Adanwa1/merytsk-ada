@@ -4194,6 +4194,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T22:32:48.911Z",
       "expiresAt": 1797114768911
+    },
+    {
+      "id": "3df8eb19-d0c7-4c92-a6e3-e10823104eca",
+      "firstName": "Deborah",
+      "lastName": "Palmer",
+      "fullName": "Deborah Palmer",
+      "email": "debbinice50@gmail.com",
+      "phone": "+23407025171595",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Debinice",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$78f6b66ce9849463d282dbb39823c961$1e64522af0e4eda01bc64b9a65b13011a079a106a972b5114b3b4bdeb077ffed7f4f284cb015751ba2b73a48ab99aac10a4c8e9b9c8bcacba42a9f25827d3101",
+      "registrationTokenHash": "6c72a37d5e82ed53856cdbdc532f1f3466c5254063aa99a671d271f72ad027ac",
+      "status": "pending",
+      "createdAt": "2026-12-11T22:38:53.522Z",
+      "expiresAt": 1797115133522
     }
   ]
 }
