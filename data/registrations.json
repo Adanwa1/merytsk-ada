@@ -1520,6 +1520,23 @@
       "paymentId": "mt_1796991574010_5b23a06b0c51c263",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T12:19:35.207Z"
+    },
+    {
+      "id": "14cf8928-1a1a-4b68-9293-e2b332f731f5",
+      "firstName": "Person",
+      "lastName": "Freedom",
+      "fullName": "Person Freedom",
+      "email": "freedomp363@gmail.com",
+      "phone": "+23409167789393",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "peace",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$710cdd1cd2b939004428a33561a42ba3$0f72e4243076a8d7afa9a9a4e46f2e201d33892aeb72db31b6333f6e51f8d144a9f3be5f5449de7d3f520fbc37d495b27dbd48223f5a6b7bb20c4804629af71a",
+      "registrationTokenHash": "6d28da1a7741169ecc68a47aca3facc8b21574fd5d547c3b869e23ec63ca9b88",
+      "status": "pending",
+      "createdAt": "2026-12-11T12:19:38.146Z",
+      "expiresAt": 1797077978146
     }
   ]
 }
