@@ -3419,6 +3419,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T18:53:58.585Z",
       "expiresAt": 1797101638585
+    },
+    {
+      "id": "ab0791a5-c71e-4a3b-bce5-79e1df9f49bf",
+      "firstName": "Samuel",
+      "lastName": "Abraham",
+      "fullName": "Samuel Abraham",
+      "email": "samuelisioma35@gmail.com",
+      "phone": "+23409037234536",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Abraham",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$0cfe01bc0d4af0223a0938d738eb94a8$1de3e557e89ee2af5a7803c18ab1c99e341aa74eacf2d043741fcc16b9b76b3ae505272d2dd5688f53a09cd3b11259219107c9ccd4d0167f3c70f6972002d4e1",
+      "registrationTokenHash": "ab246f18146e4588101eb09522b74c650d4f4773a54741828f15aa1e40a1ba9c",
+      "status": "pending",
+      "createdAt": "2026-12-11T19:00:12.802Z",
+      "expiresAt": 1797102012802
     }
   ]
 }
