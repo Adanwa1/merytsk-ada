@@ -3647,6 +3647,23 @@
       "paymentId": "mt_1797018426458_cc2f08e052d797bd",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T19:47:07.680Z"
+    },
+    {
+      "id": "bcf0d364-d18b-4a51-af3c-276be946790f",
+      "firstName": "Abidakun",
+      "lastName": "Loveth",
+      "fullName": "Abidakun Loveth",
+      "email": "iremideboss8@gmail.com",
+      "phone": "+23409162602160",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Lily",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$2e07bb303c386e5cb57be4eac7928bc5$c07c63074cc6cdfeb732918ff7111b89fd01e1f091ac430323ab3f70a2d1e89fb53c846bb81cb5621e732a4e4eb180d970fd3313c44554fb190674cc920c7f32",
+      "registrationTokenHash": "ad901e774ad0afaa5c6c93fe9443d39dcb334e407a9e0ab330b416aa6665c16d",
+      "status": "pending",
+      "createdAt": "2026-12-11T19:48:44.155Z",
+      "expiresAt": 1797104924155
     }
   ]
 }
