@@ -2187,6 +2187,23 @@
       "paymentId": "mt_1796998454296_65e1a9d488290e1c",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T14:14:15.601Z"
+    },
+    {
+      "id": "a984962e-0f1c-4a51-a937-d249c513483c",
+      "firstName": "Benita",
+      "lastName": "Brian",
+      "fullName": "Benita Brian",
+      "email": "benitaokorie93@gmail.com",
+      "phone": "+23409113662104",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Gold",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$2bbdea7a29236692317ad304e49a16b0$46e028acba11ea760a23a407767438bab4edf34de3a6c1d9837ac4c000f05ac55136ffa2cc84cff53da4f3dee17a72fc4a349e356595c06d092fc3d21f9dabab",
+      "registrationTokenHash": "da0aed7ef5a2afc9323205ea1b1dee982ae242c5249ec030cb4a50e45c479cd6",
+      "status": "pending",
+      "createdAt": "2026-12-11T14:14:59.596Z",
+      "expiresAt": 1797084899596
     }
   ]
 }
