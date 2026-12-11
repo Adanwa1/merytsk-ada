@@ -940,6 +940,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T11:11:43.501Z",
       "expiresAt": 1797073903501
+    },
+    {
+      "id": "aa9d02f1-3bb9-4d24-8984-dc0416130d5f",
+      "firstName": "Beatrice",
+      "lastName": "Kaboloobari",
+      "fullName": "Beatrice Kaboloobari",
+      "email": "goodluckbeatrice22@gmail.com",
+      "phone": "+23408157851188",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "RMBl3S9l",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$2bcf303fb7ec90d1f14d89d79d93f1e9$314bcc7f6b5fb00de091992a8ca61912634e33788b702711b5d22b62281e149003758e53ceada346863fcf8a150fd5d2c7addeed5ce62bae2ed9381045f8fb17",
+      "registrationTokenHash": "0c746e2e71af4f9047d217f605eda34b53a2946d387341480471cde900a082ee",
+      "status": "pending",
+      "createdAt": "2026-12-11T11:12:09.848Z",
+      "expiresAt": 1797073929848
     }
   ]
 }
