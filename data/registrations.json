@@ -906,6 +906,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T11:08:56.284Z",
       "expiresAt": 1797073736284
+    },
+    {
+      "id": "40490604-d4ec-4262-9f7f-e2d2f8a886d5",
+      "firstName": "Emuze",
+      "lastName": "Taiwo",
+      "fullName": "Emuze Taiwo",
+      "email": "damilolaemuze773@gmail.com",
+      "phone": "+23407010212390",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Dami",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$8d4b5962b20266a20b9312fe00e31542$01a445f3c3091602c54671e8d05856d88468a987aab0e82b0e12d8933dd31ffbc673fe7778ae4568076d4dbc9cf6aa53b8bd85ee5dd3eb08c3088a7734bca774",
+      "registrationTokenHash": "6d82dd086c11e32b74690e4d61571a4338993cff741bcc9e34d33fa812133312",
+      "status": "pending",
+      "createdAt": "2026-12-11T11:09:15.587Z",
+      "expiresAt": 1797073755587
     }
   ]
 }
