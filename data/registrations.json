@@ -2006,6 +2006,23 @@
       "paymentId": "mt_1796996079125_4915581294666dd0",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T13:34:40.765Z"
+    },
+    {
+      "id": "da52010c-f077-4a9f-b7cd-f12961057c18",
+      "firstName": "Avril",
+      "lastName": "Diamond",
+      "fullName": "Avril Diamond",
+      "email": "avrilborias19@gmail.com",
+      "phone": "+270676419986",
+      "country": "South Africa",
+      "countryCode": "+27",
+      "username": "Avril123",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$f6f8055fd89f11df5a2648437d604b23$6d4737c2153918c2a255132e0f9a51cc0ee1ebad6ebc1126b3c1a91ed96fe6c44fc905e833ffee397fe53b2d8fc760b2a9cdaa5a7ef2c127e89ccef9c469af1f",
+      "registrationTokenHash": "63952810ec8c9c0bf64d0d0650fc0041058dfbe8389b40d7db53cbbd0df928e5",
+      "status": "pending",
+      "createdAt": "2026-12-11T13:35:10.935Z",
+      "expiresAt": 1797082510935
     }
   ]
 }
