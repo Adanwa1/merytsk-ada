@@ -1225,6 +1225,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T11:33:08.089Z",
       "expiresAt": 1797075188089
+    },
+    {
+      "id": "af4bbf99-cfbc-4886-848a-94c3c712e6ef",
+      "firstName": "Catherine",
+      "lastName": "Stephen",
+      "fullName": "Catherine Stephen",
+      "email": "princesscathie02@gmail.com",
+      "phone": "+23408100254956",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Solang",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$e4a3ca555dcbbae2694eaa6ecc78fc00$c4c1c84bc81db21a58f6085e82cc5d042cb997a9926d100c51f4c45b6d411b0347699f5724dfd0203aae0ba9bc01d7818dfc36a52a374cbd9cfafd37218df6ab",
+      "registrationTokenHash": "3f3c01735268fe1b1ea867cc97e9347aebe4638f8e77f775ed35ae482f02bd3f",
+      "status": "pending",
+      "createdAt": "2026-12-11T11:33:21.160Z",
+      "expiresAt": 1797075201160
     }
   ]
 }
