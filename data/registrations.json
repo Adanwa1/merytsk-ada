@@ -262,6 +262,23 @@
       "paymentId": "mt_1796983781972_dbe05de4167d8de8",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T10:09:43.040Z"
+    },
+    {
+      "id": "11de5ac5-ca44-44e8-ab5e-b0b80b411473",
+      "firstName": "Gospel",
+      "lastName": "Charles",
+      "fullName": "Gospel Charles",
+      "email": "gospelc062@gmail.com",
+      "phone": "+23423490344272",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Treasure",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$efdf23bf23de151447a34e291a7fd8a7$d9cd7d4db103fd7573ad8d5221572040627c6f141821b891433e9a581474b5d019565f07d8751995cd62c5d9c32e578be68458704f6f54f59106dbbd3de9e725",
+      "registrationTokenHash": "7a022966188ba8c5e4f5f25b02a206bfdaab7dc526d40c288e8394ffdf1d6675",
+      "status": "pending",
+      "createdAt": "2026-12-11T10:17:11.006Z",
+      "expiresAt": 1797070631006
     }
   ]
 }
