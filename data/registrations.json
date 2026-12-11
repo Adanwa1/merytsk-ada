@@ -1025,6 +1025,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T11:15:03.334Z",
       "expiresAt": 1797074103334
+    },
+    {
+      "id": "2fd61fc6-afcf-425a-9b4c-ed659b16bc25",
+      "firstName": "Chase",
+      "lastName": "OP",
+      "fullName": "Chase OP",
+      "email": "chaseop7@gmail.com",
+      "phone": "+23408080842625",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Chase",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$ae260082e166599ecb87659db59582eb$8657690dfb7a0ef6001416c7a568681f1d40f24a6b1c4d406a6155ff7659925877829fead010a7c34457381c32e3df7c98df1a902e363bd225393a2f6d63c6e6",
+      "registrationTokenHash": "311853df88572f9a607abe3cec77709759a7a8ac6129178fdca54b6d3c95b8aa",
+      "status": "pending",
+      "createdAt": "2026-12-11T11:15:46.479Z",
+      "expiresAt": 1797074146479
     }
   ]
 }
