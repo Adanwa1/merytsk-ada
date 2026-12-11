@@ -1173,6 +1173,23 @@
       "paymentId": "mt_1796988346575_32d6ad524842ce8c",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T11:25:47.758Z"
+    },
+    {
+      "id": "865f9774-408e-4f0a-afc8-0e9c8d0d4881",
+      "firstName": "Franca",
+      "lastName": "Chinelo",
+      "fullName": "Franca Chinelo",
+      "email": "francaabiola@gmail.com",
+      "phone": "+23409061889967",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "chilove",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$e7ee49f6f1ab611f56910dea2830b066$842b044293769acea9e6f5fef79bc7ad959aee26af4cbc4ffa95ab94d57504f4e1f7bd00279fc08e327b42a8f64afa29c6e9df62a6701275374e5850dea3d206",
+      "registrationTokenHash": "9075fa3be087abdc9f67ce79e21e2296d64c5dcfaa0e04160b191fdf80fe5e2d",
+      "status": "pending",
+      "createdAt": "2026-12-11T11:31:22.882Z",
+      "expiresAt": 1797075082882
     }
   ]
 }
