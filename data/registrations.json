@@ -851,6 +851,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T10:57:21.502Z",
       "expiresAt": 1797073041502
+    },
+    {
+      "id": "5f619a89-2143-45f9-8100-a6b82d904e60",
+      "firstName": "Emmanuel",
+      "lastName": "Abiodun",
+      "fullName": "Emmanuel Abiodun",
+      "email": "abiodunbamidele77@gmail.com",
+      "phone": "+23407088089647",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Abiodun07",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$45e3ff245c9692c4e6927b94d2d9e2f6$d0c242099d662ee2b12e1993718ad47fdafdea7789222ced547637bbe8752890dd49faad5e801d732b5a06fc2313470ef0fcf2b90b4d1c8e641a7d55a10cd225",
+      "registrationTokenHash": "ab7a97559f15bbef7646566e1d64daceda5d07140fa1cfb0f559d59f7a57c5a3",
+      "status": "pending",
+      "createdAt": "2026-12-11T10:59:07.805Z",
+      "expiresAt": 1797073147805
     }
   ]
 }
