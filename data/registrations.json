@@ -3078,6 +3078,23 @@
       "paymentId": "mt_1797010136674_eff5017d1b261a06",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T17:28:57.923Z"
+    },
+    {
+      "id": "217be765-e68c-4721-9974-24edaa3e8d8a",
+      "firstName": "Opuwari",
+      "lastName": "Amachree",
+      "fullName": "Opuwari Amachree",
+      "email": "samsonlawson3015@gmail.com",
+      "phone": "+23408136829311",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "samkid",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$b1b79039884a3f0e3f927251cdc73d91$5e44e91ccc25e1fbde3dd1d6e5b5a851e780dee3694eed892b60e2d08fde8afdeb11b103f502f339c1c1d7399387a13e390c90b5baefc7173a91d3ec8fe68c46",
+      "registrationTokenHash": "9be3f29ba665f282a635e3ad8adfcdb6a6d9a5c68c8e29ee289079abc3bd8c8b",
+      "status": "pending",
+      "createdAt": "2026-12-11T17:29:14.621Z",
+      "expiresAt": 1797096554621
     }
   ]
 }
