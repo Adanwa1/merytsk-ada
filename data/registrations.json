@@ -585,6 +585,23 @@
       "paymentId": "mt_1796985700583_965c5dd0712a9733",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T10:41:41.949Z"
+    },
+    {
+      "id": "5f1ee150-32ee-4952-8865-7b2b86321dff",
+      "firstName": "olatunji",
+      "lastName": "Oluwatobiloba",
+      "fullName": "olatunji Oluwatobiloba",
+      "email": "oluwatobilobaolatunji474@gmail.com",
+      "phone": "+23408127525021",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "olapizzu",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$8ad47a100d1202d52f52e07b671bca99$dd724f05d6cc69a0da0fb406258dc8f34e672e5994455b44d15ec7fab0b2cb76aee78471b0b0ec388b915125daa0cad329e95c34744afaabad8df5492670b8cd",
+      "registrationTokenHash": "fa7ceac6de1588d28bf330a556205b358c9cd7407dff9461fe3e488060e8657b",
+      "status": "pending",
+      "createdAt": "2026-12-11T10:42:03.379Z",
+      "expiresAt": 1797072123379
     }
   ]
 }
