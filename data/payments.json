@@ -638,12 +638,13 @@
       "bankName": "Paga",
       "feeKobo": 7000,
       "netKobo": 343000,
-      "status": "pending",
+      "status": "superseded",
       "statusTokenHash": "d291066ae64d545a922e4df824aab918c4bb624cf7f4f87bb3e7b50ad7a9c04d",
       "activation": true,
       "createdAt": "2026-12-11T10:41:41.949Z",
       "processedAt": null,
-      "activationExpiresAt": "2026-12-11T11:11:41.000Z"
+      "activationExpiresAt": "2026-12-11T11:11:41.000Z",
+      "supersededAt": "2026-12-11T10:45:13.680Z"
     },
     {
       "id": "mt_1796985734805_bfa258a0e28275ca",
@@ -674,6 +675,36 @@
       "createdAt": "2026-12-11T10:42:16.844Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-11T11:12:15.000Z"
+    },
+    {
+      "id": "mt_1796985912015_18a4413f5905ea68",
+      "registrationId": "6d6f88e3-72e8-47e6-931d-f09b830cd8b0",
+      "reference": "mt_1796985912015_39ecbb49ad",
+      "customerName": "Daniel Kevwe",
+      "firstName": "Daniel",
+      "lastName": "Kevwe",
+      "email": "richmondgift52@gmail.com",
+      "phone": "+23408119077620",
+      "username": "Richmond",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$a23293e01bd82295443aacddfbd61976$bd817f2798815390de581234928bedf254ad59d2f473eea7951cd90b4d94946c1956b9138d7acad60393b795bd09f19efad04d2faa007d573df4210b005472cf",
+      "packageId": "trial",
+      "amount": 3500,
+      "amountKobo": 350000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "0247828278",
+      "accountName": "MERRY PLC",
+      "bankName": "Paga",
+      "feeKobo": 7000,
+      "netKobo": 343000,
+      "status": "pending",
+      "statusTokenHash": "6c101807e3c483f2ad10bfd5a7c40661357a0f8f7038c97aca1837aff2ec243f",
+      "activation": true,
+      "createdAt": "2026-12-11T10:45:13.680Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-11T11:15:12.000Z"
     }
   ]
 }
