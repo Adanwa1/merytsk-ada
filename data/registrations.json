@@ -1339,6 +1339,23 @@
       "paymentId": "mt_1796989618537_378215fe9b303bf5",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T11:46:59.947Z"
+    },
+    {
+      "id": "e4c0bd85-8e24-4630-bd65-acee9002e50e",
+      "firstName": "Michelle",
+      "lastName": "Uzoamaka",
+      "fullName": "Michelle Uzoamaka",
+      "email": "michelleuzoamaka7@gmail.com",
+      "phone": "+23408160732326",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Michelle",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$5de78ba4e361c717d8051193158fb9d5$ad49bd6d279a723cfbee12d4f9b4908e6419205ab193512c63f79dd0eceec5c558faaf1c20270ef0b3bfb89871f27ad081c73e45b51af78647f6d772340b1f74",
+      "registrationTokenHash": "01d777a3f8ce11339bfa76af43938c40535be6b7f7374c28ff8efc2b958ad38e",
+      "status": "pending",
+      "createdAt": "2026-12-11T11:47:32.838Z",
+      "expiresAt": 1797076052838
     }
   ]
 }
