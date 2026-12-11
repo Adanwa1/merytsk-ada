@@ -957,6 +957,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T11:12:09.848Z",
       "expiresAt": 1797073929848
+    },
+    {
+      "id": "629af818-dce5-4de6-baf8-ac0639a1b101",
+      "firstName": "Kehinde",
+      "lastName": "Diya",
+      "fullName": "Kehinde Diya",
+      "email": "iyiolaeniola64@gmail.com",
+      "phone": "+23409072361989",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "kehinde123",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$57fe5ae1989995ad7b5dd2cfa8dff455$55c827b2ea24be147abd5b79cd82f5e1511aa9fc47083be297ad9afe6a9fad4ce15d4712bd6e80d92fbd86d1f208e93a621a0c58691c83263bb91f1b495fc52b",
+      "registrationTokenHash": "916bcca3af3a9bc9018b6bfc78aef13da73b02c5dd8b2411d9bf22fa9849a931",
+      "status": "pending",
+      "createdAt": "2026-12-11T11:12:17.585Z",
+      "expiresAt": 1797073937585
     }
   ]
 }
