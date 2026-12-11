@@ -3322,10 +3322,10 @@
       "status": "checkout_created",
       "createdAt": "2026-12-11T17:56:48.746Z",
       "expiresAt": 1797098208746,
-      "selectedPackage": "master",
-      "paymentId": "mt_1797011825483_ffd00dc08e3c3bad",
+      "selectedPackage": "creator",
+      "paymentId": "mt_1797011862306_59793b5174754166",
       "paymentMethod": "dynamic_paga",
-      "updatedAt": "2026-12-11T17:57:06.651Z"
+      "updatedAt": "2026-12-11T17:57:43.370Z"
     }
   ]
 }
