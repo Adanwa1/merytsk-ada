@@ -1816,6 +1816,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T13:03:18.768Z",
       "expiresAt": 1797080598768
+    },
+    {
+      "id": "8d185133-082f-465f-9b20-f9c163ff566f",
+      "firstName": "Beauty",
+      "lastName": "Monday",
+      "fullName": "Beauty Monday",
+      "email": "abigailmonday881@gmail.com",
+      "phone": "+23408146705238",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "merit",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$f00c1c9b92da5e5736830a255b6cf64f$8c3ba175074b76f76d445cd466c7624b82855069f944e2948719e7986cca9d8dc975f7aa48c10c04cb38e7678804ea74634e23ff72416a0dc6e01c2bf6490900",
+      "registrationTokenHash": "a9648ba50053ac244a00c09724e898d5a822f1ee24f622736e8b5048e43195cd",
+      "status": "pending",
+      "createdAt": "2026-12-11T13:08:51.313Z",
+      "expiresAt": 1797080931313
     }
   ]
 }
