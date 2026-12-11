@@ -3695,6 +3695,36 @@
       "createdAt": "2026-12-11T17:30:16.481Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-11T18:00:16.000Z"
+    },
+    {
+      "id": "mt_1797010418518_05a725682f9afc4a",
+      "registrationId": "2aaccef3-4cf7-48fb-9675-bb63c6dab7c4",
+      "reference": "mt_1797010418518_268f60884f",
+      "customerName": "Abubakar Bolaje",
+      "firstName": "Abubakar",
+      "lastName": "Bolaje",
+      "email": "abubakarbolaje@gmail.com",
+      "phone": "+23409163180036",
+      "username": "bolaje",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$5ddcccf6a0d1261f4687ab4ae1bfc592$2c5d3816f7ded9378ced393800b179990d201b39a3fa394d8e76d31ab995597a4d4be95238c7f5997a760852ef6e0d5d280fab800938381708171d4429749b8b",
+      "packageId": "creator",
+      "amount": 20500,
+      "amountKobo": 2050000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "2425778801",
+      "accountName": "MERRY PLC",
+      "bankName": "Paga",
+      "feeKobo": 40000,
+      "netKobo": 2010000,
+      "status": "pending",
+      "statusTokenHash": "e1c39ffac453157f5995efeb366f054f2aa36b2fbb14daba9639604f7539d599",
+      "activation": true,
+      "createdAt": "2026-12-11T17:33:39.769Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-11T18:03:39.000Z"
     }
   ]
 }
