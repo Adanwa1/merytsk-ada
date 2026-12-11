@@ -1297,6 +1297,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T11:41:11.228Z",
       "expiresAt": 1797075671228
+    },
+    {
+      "id": "088da168-8012-425b-b7ce-13a135f5b0a0",
+      "firstName": "Peniel",
+      "lastName": "Ocheido",
+      "fullName": "Peniel Ocheido",
+      "email": "penielocheido26@gmail.com",
+      "phone": "+23409165083733",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "nothim",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$3a9e9d644bf21a521d765ab2b9e14352$e67b41e68184b3615f732d1839e3ca2c694972f36a2fd76a53831dfb13cf48a5315a5586882bce6c924b12c509f9af3b9d7a09cf02662f7120e6c4c968df3cfe",
+      "registrationTokenHash": "8be659f5d5ae2bbc998caddb6c7b3a69d1eac847fbc41278cc578c794052f638",
+      "status": "pending",
+      "createdAt": "2026-12-11T11:42:28.437Z",
+      "expiresAt": 1797075748437
     }
   ]
 }
