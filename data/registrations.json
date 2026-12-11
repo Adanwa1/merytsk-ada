@@ -1922,6 +1922,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T13:20:19.001Z",
       "expiresAt": 1797081619001
+    },
+    {
+      "id": "1f1901f4-08d0-4375-86d0-d50b25f34ad6",
+      "firstName": "Ebube",
+      "lastName": "Joel",
+      "fullName": "Ebube Joel",
+      "email": "anthonydestiny979@gmail.com",
+      "phone": "+23407071421010",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "ebubejoel1",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$f436f7479f1d427d68a412bd690114b2$8c044bbf5e24beeb0cca2fec6bf02867bc6845d91bf6eaf024e3b4751ed3ea1b3879ce9dad915177f9b26b20f87f02d2dc8ae582168fcff0d857ceb3a40a7ad7",
+      "registrationTokenHash": "2af8ee97218dd2c4531aaea9b24d749d240465c00995cd1cbd51b3ec5018d6af",
+      "status": "pending",
+      "createdAt": "2026-12-11T13:23:48.852Z",
+      "expiresAt": 1797081828852
     }
   ]
 }
