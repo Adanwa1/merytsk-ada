@@ -1719,6 +1719,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T12:56:02.512Z",
       "expiresAt": 1797080162512
+    },
+    {
+      "id": "30329956-8270-4cff-9b93-e74540145fe0",
+      "firstName": "Oyema",
+      "lastName": "Blessing",
+      "fullName": "Oyema Blessing",
+      "email": "oyemaprecious25@icloud.com",
+      "phone": "+23408053837244",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Baby",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$855159cfe85b5c096a07ed49191f0a5d$ba0a2311ec09c7ce86078408d0082935908723665da1bb5238d19facb278d01048a8244f3c22bdcb7e264be781707ae9ae811bb2819462280baf80900e85b6f7",
+      "registrationTokenHash": "1a186953ca83389a041dd657f57301b4913305f9969288cd33ecff9e045cdb05",
+      "status": "pending",
+      "createdAt": "2026-12-11T12:58:33.222Z",
+      "expiresAt": 1797080313222
     }
   ]
 }
