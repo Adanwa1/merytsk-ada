@@ -3187,6 +3187,23 @@
       "paymentId": "mt_1797010706690_d18c36a6259d0c42",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T17:38:27.801Z"
+    },
+    {
+      "id": "b8e85aba-7a62-4229-915d-8986f2aae388",
+      "firstName": "Micheal",
+      "lastName": "Nkechi",
+      "fullName": "Micheal Nkechi",
+      "email": "michealnkechi188@gmail.com",
+      "phone": "+23408135287391",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "NkechiM",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$f4e5a79d68fe74cd33c3d4c8a6c8fdc7$4f0e7afda33b4fecfda54e3eb7b20e2073649b99c61a03fa737f0181fc978334a0fe87780a88d428a9d12944a019a7f7df038809970036c07d83bbdee60fb7f2",
+      "registrationTokenHash": "61fa390309a07fedbf1a894ec7fdc3ca45662cb718533f447c9c0d82768455dd",
+      "status": "pending",
+      "createdAt": "2026-12-11T17:40:39.868Z",
+      "expiresAt": 1797097239868
     }
   ]
 }
