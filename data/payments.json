@@ -1530,6 +1530,36 @@
       "createdAt": "2026-12-11T12:10:16.842Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-11T12:40:15.000Z"
+    },
+    {
+      "id": "mt_1796991498100_01cd80120ced8c93",
+      "registrationId": "cf0fdf43-8ca9-4565-b36d-54f709ab50b1",
+      "reference": "mt_1796991498100_ca08f1a936",
+      "customerName": "Christopher Light",
+      "firstName": "Christopher",
+      "lastName": "Light",
+      "email": "stanadhert@gmail.com",
+      "phone": "+23408132135161",
+      "username": "Mercy246",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$dea0fa48df4e2410f5f83703939f3c29$0a0d446e6e50d2b16624def95256fba9fb5d1774cd655074fa9769c687f00f53574a9564bd36f08f4467c92047eeab124d49c6ec53681fd2d00cd82475b71896",
+      "packageId": "trial",
+      "amount": 3500,
+      "amountKobo": 350000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "0245367445",
+      "accountName": "MERRY PLC",
+      "bankName": "Paga",
+      "feeKobo": 7000,
+      "netKobo": 343000,
+      "status": "pending",
+      "statusTokenHash": "f4094e1665735ad8c920c7aa3110249bf0def5c207826baf5bdd00660193110d",
+      "activation": true,
+      "createdAt": "2026-12-11T12:18:19.526Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-11T12:48:18.000Z"
     }
   ]
 }
