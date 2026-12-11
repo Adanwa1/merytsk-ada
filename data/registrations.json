@@ -3702,6 +3702,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T20:01:35.109Z",
       "expiresAt": 1797105695109
+    },
+    {
+      "id": "24e3ac41-d24e-468e-9750-5197d39a8184",
+      "firstName": "John",
+      "lastName": "Mic",
+      "fullName": "John Mic",
+      "email": "ola451754@gmail.com",
+      "phone": "+23409116186595",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "olamide234",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$a259c94ec9d8823fd2ce92d6b7f7221c$d589339f99a5b7cd026d7b92ef16ba17a5606e2c41085d3c9769a1e785be404cbc2c049bfbd06e12971d18d5db1e65ded5442a9c4fa9796f11b529f4eaa8d685",
+      "registrationTokenHash": "da6cf2f1e2eb54bc77288b0d56e09788e3d5ae751fa43788b9b3d35e082f3e08",
+      "status": "pending",
+      "createdAt": "2026-12-11T20:02:30.207Z",
+      "expiresAt": 1797105750207
     }
   ]
 }
