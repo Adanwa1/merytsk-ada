@@ -3183,10 +3183,10 @@
       "status": "checkout_created",
       "createdAt": "2026-12-11T17:37:44.448Z",
       "expiresAt": 1797097064448,
-      "selectedPackage": "trial",
-      "paymentId": "mt_1797010697843_adab45730ffb990a",
+      "selectedPackage": "master",
+      "paymentId": "mt_1797010706690_d18c36a6259d0c42",
       "paymentMethod": "dynamic_paga",
-      "updatedAt": "2026-12-11T17:38:19.161Z"
+      "updatedAt": "2026-12-11T17:38:27.801Z"
     }
   ]
 }
