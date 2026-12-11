@@ -547,6 +547,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T10:38:32.556Z",
       "expiresAt": 1797071912556
+    },
+    {
+      "id": "0e766834-96b2-4725-81e0-a13bf2572861",
+      "firstName": "Nwankwo",
+      "lastName": "Chukwu",
+      "fullName": "Nwankwo Chukwu",
+      "email": "nwankwomakuochukwu359@gmail.com",
+      "phone": "+23407034629178",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Buggysmart",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$02e6a5a3a49b11cee4a9bfde1e76fa22$439a0ad0703584bc4daeba7e179007dd44998fb6696ee4e6aca44cdde90ecf5338aaa606296b1eb5bfbda1920a6afc37fe9b3ec4a76710d5ef7c2754969bcb79",
+      "registrationTokenHash": "16f3d2299b98921798d92e070211ad4b4d1c89db7226fbd123632f69654b3800",
+      "status": "pending",
+      "createdAt": "2026-12-11T10:40:54.346Z",
+      "expiresAt": 1797072054346
     }
   ]
 }
