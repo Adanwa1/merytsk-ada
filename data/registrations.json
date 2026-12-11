@@ -2549,6 +2549,23 @@
       "paymentId": "mt_1797001695848_4378a8bf38bfa663",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T15:08:16.897Z"
+    },
+    {
+      "id": "08637fbc-6425-4d0c-951b-4b1e2c15265c",
+      "firstName": "Gift",
+      "lastName": "Bright",
+      "fullName": "Gift Bright",
+      "email": "osa42446@gmail.com",
+      "phone": "+23409034121015",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "gifttt",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$049010b105135ecd6fe3500536e3ccd2$01c392cd78ffb1467371da6edea76871f195e49e78af249690f3f89cd597375e0f90325dc47456981739b1afccb665dc771d36bbbd3fd865a4cbd75b13801d8d",
+      "registrationTokenHash": "656fe65385f44512f7426e1dc11cd5e7b0045bbde32435c3483bf402b674985c",
+      "status": "pending",
+      "createdAt": "2026-12-11T15:09:44.445Z",
+      "expiresAt": 1797088184445
     }
   ]
 }
