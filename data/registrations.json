@@ -2689,6 +2689,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T15:24:41.457Z",
       "expiresAt": 1797089081457
+    },
+    {
+      "id": "e76634a3-0850-488c-bd5f-19bf9cd0c62b",
+      "firstName": "Senoumie",
+      "lastName": "Akande",
+      "fullName": "Senoumie Akande",
+      "email": "baerosy4@gmail.com",
+      "phone": "+23491673221840",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "rosy",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$8de32d96abb48082c875b3903a74d83b$e7d1c7bc447599a71542c4c5397b2db643971e6eb8b7ee3acbab71fd33fa760b0231ce4720ff004cac226f91d4c46d826baf06d67917326568d37dbbdb80756c",
+      "registrationTokenHash": "c87207a4c55f4d232453e194b835ec50210ae939f79cab788fffda414d743a43",
+      "status": "pending",
+      "createdAt": "2026-12-11T15:32:54.997Z",
+      "expiresAt": 1797089574997
     }
   ]
 }
