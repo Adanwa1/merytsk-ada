@@ -1318,6 +1318,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T11:42:28.437Z",
       "expiresAt": 1797075748437
+    },
+    {
+      "id": "e02fec2a-dfc5-4565-b0a5-e385636a2495",
+      "firstName": "Favour",
+      "lastName": "Augustine",
+      "fullName": "Favour Augustine",
+      "email": "chiamakaaugustine28@gmail.com",
+      "phone": "+23407077989585",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "606060",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$49e96603c882211288ca7a657b822d2d$491585b0b9386b63559955120df5bcf4e5fe80b40652971323fefcf1f688d319cc8752d1dab02d976a0b1e5fe88641129847f6bdd0a31af3ede432650408bdb7",
+      "registrationTokenHash": "eb10eff0f9217cf90668639a0dd8625e848883de8359d7f8860ea4a35a9c9a31",
+      "status": "pending",
+      "createdAt": "2026-12-11T11:46:39.579Z",
+      "expiresAt": 1797075999579
     }
   ]
 }
