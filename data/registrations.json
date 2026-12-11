@@ -1101,6 +1101,23 @@
       "paymentId": "mt_1796987905816_c123ee071e919e6b",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T11:18:27.644Z"
+    },
+    {
+      "id": "bedbfe0e-42ad-46d3-b149-cf5aa7cef704",
+      "firstName": "Nengi",
+      "lastName": "Tarifanyo",
+      "fullName": "Nengi Tarifanyo",
+      "email": "tarifanyonengi@gmail.com",
+      "phone": "+23407042873306",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "tari23",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$c8a4e88990ff62eee4c04b58788f1cd1$6f7e7ff15becb60e0f7865032af2d0683b69bb983db722a1ce92365ed95cba8e2b339e64ed7277e714240e9a0dac9a78670578b6648827ba61ef5ba5f6021471",
+      "registrationTokenHash": "233e3eef2954295efb3d2b569c5fd99e896f25f614dfdb0e8820a4c50485e9cf",
+      "status": "pending",
+      "createdAt": "2026-12-11T11:20:49.007Z",
+      "expiresAt": 1797074449007
     }
   ]
 }
