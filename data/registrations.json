@@ -1042,6 +1042,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T11:15:46.479Z",
       "expiresAt": 1797074146479
+    },
+    {
+      "id": "b54c971e-10c2-4a9a-85e8-5c8c9f85fb31",
+      "firstName": "Kamsi",
+      "lastName": "Ezekwe",
+      "fullName": "Kamsi Ezekwe",
+      "email": "kamsiezekwe962@gmail.com",
+      "phone": "+23409076040114",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Kamsi",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$bfeb01bc46010b83251a7ae1244d4353$2f3d63bd7ab806b3d05262b84a20590f86ad93c4821da8d67c4b19501855e16e2f29ef88e058d4bd812741eb7941bf64fb5e52efccb6b1f0648dbc73dae85b05",
+      "registrationTokenHash": "75908656fe3877c84e03348e9f199ec99932f635152a6794509d50dcf7278b69",
+      "status": "pending",
+      "createdAt": "2026-12-11T11:16:18.348Z",
+      "expiresAt": 1797074178348
     }
   ]
 }
