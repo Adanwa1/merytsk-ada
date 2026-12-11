@@ -2288,6 +2288,23 @@
       "paymentId": "mt_1796999959924_4c6063677f3550d8",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T14:39:21.574Z"
+    },
+    {
+      "id": "9dc285ba-2429-49a8-95cb-e392dafb8cb1",
+      "firstName": "Abdulsalam",
+      "lastName": "Raadiyyat Oyinkansola",
+      "fullName": "Abdulsalam Raadiyyat Oyinkansola",
+      "email": "raadiyyatoyaleke@gmail.com",
+      "phone": "+23408107731450",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Deeyahxx",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$b1cfa2e49091441be3666191d6349e21$5acf7c5e88d39915e66067248b0a621cf9b40bd1397da6679eefb8dccfef53c0f4c85df46f6b016ad3905037fbff29e501f9a717301c236b6f388477686bdbab",
+      "registrationTokenHash": "67349074c29f6169542087ec77fd9a9c18833f2392b391099b62337e28d3235a",
+      "status": "pending",
+      "createdAt": "2026-12-11T14:39:49.350Z",
+      "expiresAt": 1797086389350
     }
   ]
 }
