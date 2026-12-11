@@ -3567,6 +3567,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T19:27:11.057Z",
       "expiresAt": 1797103631057
+    },
+    {
+      "id": "db1618ce-ed2d-4b09-9043-af6b6df225f9",
+      "firstName": "Esther",
+      "lastName": "Ebube",
+      "fullName": "Esther Ebube",
+      "email": "estherebube82@gmail.com",
+      "phone": "+23408074611789",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Esther",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$898d86391b799cc08dd8c3e927bcfc6e$d4023eca0427cedbebf4bd921c74cb898cc01951cc2c9198fa9282e6c3a61f91b7f1560c7bc30d5c82861eb57b494b47d13155d8dd139a0ddc808cdba8efd0df",
+      "registrationTokenHash": "4bf35d69527155653f806fcc93fcb5059da4c781780dab77dc7e1468a3d45c7a",
+      "status": "pending",
+      "createdAt": "2026-12-11T19:30:30.541Z",
+      "expiresAt": 1797103830541
     }
   ]
 }
