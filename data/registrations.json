@@ -471,6 +471,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T10:36:12.440Z",
       "expiresAt": 1797071772440
+    },
+    {
+      "id": "959a9e09-0a6c-4ce9-a85f-87ad1d5c2547",
+      "firstName": "Saviour",
+      "lastName": "Okon",
+      "fullName": "Saviour Okon",
+      "email": "okonsaviour801@gmail.com",
+      "phone": "+23409065017814",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "son",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$7f3687169046d2a2ba3a160d9d1b7b65$9c2c5436a9e7d8f2ae5e421eef345fc2bf33b780f21a3ef372336c253a72e42715dc37fc9294d86b0dedce21efeaddc514c9d78653c3cfe1a160c4e1318b0bdb",
+      "registrationTokenHash": "7e016ae08f829550ec30bfd295a470d541153cfdf0b9f68b0951a9efbadf12ae",
+      "status": "pending",
+      "createdAt": "2026-12-11T10:37:30.664Z",
+      "expiresAt": 1797071850664
     }
   ]
 }
