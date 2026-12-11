@@ -1457,6 +1457,23 @@
       "paymentId": "mt_1796990648808_e80f4928b0c4fe4a",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T12:04:10.209Z"
+    },
+    {
+      "id": "cf0fdf43-8ca9-4565-b36d-54f709ab50b1",
+      "firstName": "Christopher",
+      "lastName": "Light",
+      "fullName": "Christopher Light",
+      "email": "stanadhert@gmail.com",
+      "phone": "+23408132135161",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Mercy246",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$dea0fa48df4e2410f5f83703939f3c29$0a0d446e6e50d2b16624def95256fba9fb5d1774cd655074fa9769c687f00f53574a9564bd36f08f4467c92047eeab124d49c6ec53681fd2d00cd82475b71896",
+      "registrationTokenHash": "b01c89c7a30e31139440743674964a23f7ac8f08098fc84bcfb6e44a937f9d98",
+      "status": "pending",
+      "createdAt": "2026-12-11T12:18:01.502Z",
+      "expiresAt": 1797077881502
     }
   ]
 }
