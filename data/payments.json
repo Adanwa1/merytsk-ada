@@ -2923,12 +2923,13 @@
       "bankName": "Paga",
       "feeKobo": 40000,
       "netKobo": 2010000,
-      "status": "pending",
+      "status": "superseded",
       "statusTokenHash": "06ab6f5dfc6dbac2ebbf70f985b4b0c35895d4ffb0a59edced8c38efe783c1a3",
       "activation": true,
       "createdAt": "2026-12-11T15:08:16.897Z",
       "processedAt": null,
-      "activationExpiresAt": "2026-12-11T15:38:16.000Z"
+      "activationExpiresAt": "2026-12-11T15:38:16.000Z",
+      "supersededAt": "2026-12-11T15:15:11.237Z"
     },
     {
       "id": "mt_1797001804114_1de2459107b87937",
@@ -2984,12 +2985,13 @@
       "bankName": "Paga",
       "feeKobo": 40000,
       "netKobo": 1510000,
-      "status": "pending",
+      "status": "superseded",
       "statusTokenHash": "6654d95987109efc99ce631e957b069df81e7824a4c3924e6a832df07ba82983",
       "activation": true,
       "createdAt": "2026-12-11T15:10:48.503Z",
       "processedAt": null,
-      "activationExpiresAt": "2026-12-11T15:40:48.000Z"
+      "activationExpiresAt": "2026-12-11T15:40:48.000Z",
+      "supersededAt": "2026-12-11T15:15:11.237Z"
     },
     {
       "id": "mt_1797002031948_99e8f493c99c54c1",
@@ -3050,6 +3052,36 @@
       "createdAt": "2026-12-11T15:14:54.704Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-11T15:44:54.000Z"
+    },
+    {
+      "id": "mt_1797002109210_e8ec9f60fa81e010",
+      "registrationId": "cd8f11f6-b7f6-4e55-82f1-a5b3157bf370",
+      "reference": "mt_1797002109210_a4a322d31b",
+      "customerName": "Christabel Sunday",
+      "firstName": "Christabel",
+      "lastName": "Sunday",
+      "email": "mhiztra@gmail.com",
+      "phone": "+23409127262546",
+      "username": "bella01",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$6693c593d69d2eca8f6662203c09b298$7433abb70062dff13c89bd6dab8073cbd4b08aa9a7c9f41a5505131efd6a347cbfd220b7b85dd32860349fbef19b2da6d01fc90202de215c30391a0489e8a646",
+      "packageId": "master",
+      "amount": 15500,
+      "amountKobo": 1550000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "3443732781",
+      "accountName": "MERRY PLC",
+      "bankName": "Paga",
+      "feeKobo": 40000,
+      "netKobo": 1510000,
+      "status": "pending",
+      "statusTokenHash": "61eb0b5284d364770c515befefb942b2fb03a93833401704f242448644b5dac5",
+      "activation": true,
+      "createdAt": "2026-12-11T15:15:11.237Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-11T15:45:09.000Z"
     }
   ]
 }
