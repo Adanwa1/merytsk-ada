@@ -530,6 +530,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T10:38:15.502Z",
       "expiresAt": 1797071895502
+    },
+    {
+      "id": "c7d643f9-4d5f-4392-8118-f57bcc1a6f49",
+      "firstName": "Favour",
+      "lastName": "Chinechererm",
+      "fullName": "Favour Chinechererm",
+      "email": "chinechererm001@gmail.com",
+      "phone": "+23409169602487",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "favour",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$fd8ed2227f969fb891a9d046920c0720$48e03246e3ae290da14a9cec24cee46194d56d353b3f0ffacf08aae978b1bd3ef7d7e67238da0a53a340e3a1f00c1c353c0d4aeaf46429078676a34eaf106b10",
+      "registrationTokenHash": "e6354c334b302c54d106a844ff4db968af64cf157833c744ab0e6bfe9d1c91fa",
+      "status": "pending",
+      "createdAt": "2026-12-11T10:38:32.556Z",
+      "expiresAt": 1797071912556
     }
   ]
 }
