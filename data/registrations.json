@@ -4237,6 +4237,23 @@
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T23:10:03.635Z",
       "activatedAt": "2026-12-11T23:11:22.079Z"
+    },
+    {
+      "id": "714f3319-f11b-4d25-9b31-93a752540dd6",
+      "firstName": "Praise",
+      "lastName": "Chukwunwike",
+      "fullName": "Praise Chukwunwike",
+      "email": "cherishfumnay@gmail.com",
+      "phone": "+23409021408170",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "praise15",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$008ad7951125a553e45537c50ecc8c3e$fc32415dfa2ef243514f6046f1d0f7d33ed9395bb3ddac6ec5bbec99523aa3b146cf0ac0b65c10fc4343c31d66d5c8dd3cd19385a72680c442375253fcf13a4e",
+      "registrationTokenHash": "b88a5b6e06a11c1c8c14ae78e2ed8cb63f51ba90e4e4cf06952fd00dc8e41af3",
+      "status": "pending",
+      "createdAt": "2026-12-11T23:34:49.793Z",
+      "expiresAt": 1797118489793
     }
   ]
 }
