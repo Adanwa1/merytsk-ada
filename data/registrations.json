@@ -1871,6 +1871,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T13:17:25.809Z",
       "expiresAt": 1797081445809
+    },
+    {
+      "id": "d474368b-8f6f-4c09-84d3-1737e91546be",
+      "firstName": "Chizitara",
+      "lastName": "Ugwuanyi",
+      "fullName": "Chizitara Ugwuanyi",
+      "email": "chizzyzitillon@gmail.com",
+      "phone": "+23423481673115",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Zitillon",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$ac53ad7ef5fffacbb39fcdd2ac1d227c$8fb5355bee84ffe4ce1eb5e0f1ce5301b473c9837f7cce8ec341317a446e4834cacbf7e0384a4e013c68edf8e2932a60524177ae3c82e3957a2eb0055cc2ab8c",
+      "registrationTokenHash": "d334ede3bd25a494b0f325fb140abc1409d49ba8cc31c4d03a96cdbd5a9f9b15",
+      "status": "pending",
+      "createdAt": "2026-12-11T13:18:57.035Z",
+      "expiresAt": 1797081537035
     }
   ]
 }
