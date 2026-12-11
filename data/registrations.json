@@ -2360,6 +2360,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T14:54:58.496Z",
       "expiresAt": 1797087298496
+    },
+    {
+      "id": "6cc4003b-1685-4caf-8181-84dd4dca9d30",
+      "firstName": "Christabel",
+      "lastName": "Sunday",
+      "fullName": "Christabel Sunday",
+      "email": "mhiztranzquilit@gmail.com",
+      "phone": "+23409127269213",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "bella01",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$79075758e4714c459e02549b62b6c7f8$e29ccc3ca4152a988c6e7d9f5f34c890a3589a77157cacf4a662c6699ad37f4c37ec12d82cae3e5b3ba3e9c2eb5f563d3dedd856adb214a2b02e833486552be8",
+      "registrationTokenHash": "9c74ab236fefd1444a3950e01a7bbf10208c4188826f274c4a40798a3e06013d",
+      "status": "pending",
+      "createdAt": "2026-12-11T14:57:56.521Z",
+      "expiresAt": 1797087476521
     }
   ]
 }
