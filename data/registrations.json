@@ -2048,6 +2048,23 @@
       "paymentId": "mt_1796996514083_ff19db3a5297a424",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T13:41:56.182Z"
+    },
+    {
+      "id": "76be7c13-c46a-47b6-bba6-13005b8c12bd",
+      "firstName": "Kolade",
+      "lastName": "Mayowa",
+      "fullName": "Kolade Mayowa",
+      "email": "kolademayowacomfort@gmail.com",
+      "phone": "+23407040593426",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Mayowa",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$aa8191bc68ad6e386a4bd378ee8f154f$a3c42421746b94876de0abeaaa6d9956e3f9cfb616308821a9d6ba1c53b64df90a3d2a23cfe35388c3fee8984aceb9ff502886e7309fb76e23dee7acd7bc2b2a",
+      "registrationTokenHash": "e3f8e0064b8ae959c85c9fce1eb38b31cea95ddb13b2d5505e9cac578f81979b",
+      "status": "pending",
+      "createdAt": "2026-12-11T13:44:55.668Z",
+      "expiresAt": 1797083095668
     }
   ]
 }
