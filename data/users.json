@@ -139,6 +139,26 @@
       "referredBy": "Anniebless",
       "createdAt": "2026-12-11T10:21:56.636Z",
       "activatedAt": "2026-12-11T10:25:35.483Z"
+    },
+    {
+      "id": "mt_user_1796988323641_426ba2638f07",
+      "firstName": "Airende",
+      "lastName": "Samuel",
+      "fullName": "Airende Samuel",
+      "name": "Airende Samuel",
+      "email": "samuelairende489@gmail.com",
+      "phone": "+23408067361286",
+      "username": "Samuel",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$0a547d4298eb2bcb3f55361d9a2768c6$b6fb741226344606d3c624404dce2a62638c474da3063011123d3cfe5b7fe4fea832bbb92df993c604f7f97660afd62b82df1eecf430602721f6ee75f657f83a",
+      "packageId": "trial",
+      "activationAmount": 3500,
+      "status": "active",
+      "paymentId": "mt_1796988210785_4ad857b9e62340ac",
+      "referredBy": "Anniebless",
+      "createdAt": "2026-12-11T11:23:21.337Z",
+      "activatedAt": "2026-12-11T11:25:23.641Z"
     }
   ]
 }
