@@ -1394,6 +1394,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T11:50:47.642Z",
       "expiresAt": 1797076247642
+    },
+    {
+      "id": "39518d23-afae-42bb-9a90-76989eebb1d4",
+      "firstName": "Success",
+      "lastName": "Onyekachi",
+      "fullName": "Success Onyekachi",
+      "email": "success364@icloud.com",
+      "phone": "+23407040420405",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Ezemoney",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$b03d2d880561639abb173d48ced1323f$55d54327a187990a8e6ba4f5db55132fd2c77dea2113f54113cd3979601b5024cad64fb37e2acc04bafb6ae308d6ce810057be0dd44eda61f3467517d5c21adb",
+      "registrationTokenHash": "62ea4bf77c30649caa3d025c2c2581637e1adbcd5d20899a479b930f58620e0a",
+      "status": "pending",
+      "createdAt": "2026-12-11T12:00:13.281Z",
+      "expiresAt": 1797076813281
     }
   ]
 }
