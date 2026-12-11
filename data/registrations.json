@@ -3757,6 +3757,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T20:09:57.023Z",
       "expiresAt": 1797106197023
+    },
+    {
+      "id": "ee770d30-3104-4929-8317-c04c17666dad",
+      "firstName": "Kenneth",
+      "lastName": "Sunday",
+      "fullName": "Kenneth Sunday",
+      "email": "morganwallen2580305257@gmail.com",
+      "phone": "+23408129564534",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Kenneth200",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$7826632b60ae06636177ddf324528353$54f926766c1d6f99d58553346a18b41984185cfa9ce078ef9047f0f262ac9d209b243d1c05ede5a2a33b33239b549aa1c96734515a023a03c41f5b8059a9c28b",
+      "registrationTokenHash": "a6f0bb10b7918d5c7099339f39092d285ffc71ce240571e7695a55b048c84173",
+      "status": "pending",
+      "createdAt": "2026-12-11T20:15:57.564Z",
+      "expiresAt": 1797106557564
     }
   ]
 }
