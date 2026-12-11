@@ -1888,6 +1888,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T13:18:57.035Z",
       "expiresAt": 1797081537035
+    },
+    {
+      "id": "1cc711ee-8d59-4beb-8559-7982b4625209",
+      "firstName": "Yetunde",
+      "lastName": "Musa",
+      "fullName": "Yetunde Musa",
+      "email": "musayetunde1@gmail.com",
+      "phone": "+23408029113361",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Mirah",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$1b6415e2e13fae504c3d0e3455c632c5$8e6d8ab7de3bbc4480d0ba7fdd7dc3294f69e2b4ada811ae7317e1ab7855ad12e04dcac70ab1a542e48f2276abe37c04e78a787cee10441eb5ddc8825a6418a6",
+      "registrationTokenHash": "4e19c3eb240f0477fc50f8cdb0c778845c6e52501cb8988128da965fd363abf1",
+      "status": "pending",
+      "createdAt": "2026-12-11T13:19:19.228Z",
+      "expiresAt": 1797081559228
     }
   ]
 }
