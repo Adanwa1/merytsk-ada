@@ -454,6 +454,23 @@
       "paymentId": "mt_1796985135836_00b06167abae0147",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T10:32:17.263Z"
+    },
+    {
+      "id": "a094c739-2e19-4149-ba04-7c0bb5e5c2de",
+      "firstName": "GIMOH",
+      "lastName": "Osigbemhe",
+      "fullName": "GIMOH Osigbemhe",
+      "email": "osigbemhegimoh@gmail.com",
+      "phone": "+23423490331007",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "osigbemheg",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$9aab15309764519f62f662f45d5b76fe$9bfaddd02a4f34365ee0cb5d3f6eb0793347e802fe39ef899888905753b0710eb99419c507eda7029b740e0243daca94d1be5f02c5f9f810163dbd4e852df548",
+      "registrationTokenHash": "123f165f0f51eee491778859a5298950adeb6e5ace83ca9a2526de035408b312",
+      "status": "pending",
+      "createdAt": "2026-12-11T10:36:12.440Z",
+      "expiresAt": 1797071772440
     }
   ]
 }
