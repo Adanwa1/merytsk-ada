@@ -4172,6 +4172,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T22:32:37.048Z",
       "expiresAt": 1797114757048
+    },
+    {
+      "id": "0fe8aaf3-ecce-4409-a887-1be254a47a2e",
+      "firstName": "Lion",
+      "lastName": "Son",
+      "fullName": "Lion Son",
+      "email": "ekpeutibeabasi1@gmail.com",
+      "phone": "+23407043432039",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Lionson",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$459b3fd1d55f4b11f4f3e112b6ceb367$9776b26dc4777aec3d3d7437f7f5b9912e1a704df9179c5bfc32da240342d0c091cd1c45a66302bf7cf9ca66748f205cb40ac9065543daf6a53d36bef75a8003",
+      "registrationTokenHash": "248b368eabc93616896b2e86867c48832a447729092d851da87a6711debd5dc4",
+      "status": "pending",
+      "createdAt": "2026-12-11T22:32:48.911Z",
+      "expiresAt": 1797114768911
     }
   ]
 }
