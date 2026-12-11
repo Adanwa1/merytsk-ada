@@ -3664,6 +3664,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T19:48:44.155Z",
       "expiresAt": 1797104924155
+    },
+    {
+      "id": "a2ab0484-33eb-4da6-ac3e-266c8bce95ad",
+      "firstName": "Adeyanju",
+      "lastName": "ella",
+      "fullName": "Adeyanju ella",
+      "email": "adebolaellaadeyanju@gmail.com",
+      "phone": "+23409065581318",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "mafialord",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$0d8df9f46213110dd3591ec9231e224e$94122efe1a79581879143755ba3b0a2e36e4e8cdca73d047b45edf14a6c9b30fc19801c1aeab27f2e219df1e779b164d1078ad3f4ffea194cc1b4260c707c11b",
+      "registrationTokenHash": "6c2163ad5337453eb1151badda0f6d857f531360a4dc751c31eaccede8853cad",
+      "status": "pending",
+      "createdAt": "2026-12-11T19:59:15.377Z",
+      "expiresAt": 1797105555377
     }
   ]
 }
