@@ -2465,6 +2465,23 @@
       "paymentId": "mt_1797001492995_6c80233a5de99945",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T15:04:54.004Z"
+    },
+    {
+      "id": "d5239db9-e7d7-4609-b28a-aee3789774d9",
+      "firstName": "Bright",
+      "lastName": "Ali",
+      "fullName": "Bright Ali",
+      "email": "brightali450@gmail.com",
+      "phone": "+23409034121015",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "bright11",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$4ca2db63df03c58925f1dcf0fcce0f29$97b551bc48a9ebfe1859a8d6a04661c1614de01bd94f14d802ac9a720d24daac6b522411d247a3f460e23d6033eebe9fe667c48752609a9880becfb859642eae",
+      "registrationTokenHash": "c4388ac7d1cf787df587e5958b49d5c27edd7133416bbfa96f9065ec5cbcdda6",
+      "status": "pending",
+      "createdAt": "2026-12-11T15:05:02.443Z",
+      "expiresAt": 1797087902443
     }
   ]
 }
