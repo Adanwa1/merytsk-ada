@@ -974,6 +974,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T11:12:17.585Z",
       "expiresAt": 1797073937585
+    },
+    {
+      "id": "c256e4bc-89a0-456a-945f-201015f1d7a2",
+      "firstName": "Hassan",
+      "lastName": "Bright Jinang",
+      "fullName": "Hassan Bright Jinang",
+      "email": "hassanbrightj@gmail.com",
+      "phone": "+23407079169299",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Bright001",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$0bc772a3cd9e18ff3614a003c24ecf9d$99594b0695db3abccd7513c5ed8577d11bb83b2930258598d24134ef3a0e75d200eff6589a3ae864ede0d974eb251ac9212c2f9d4c270258c157e4adeeb6e7fa",
+      "registrationTokenHash": "d765d151d58a0ec2b9e2075217f51e5d7c475a3aefce010d2f92e7bff0665dce",
+      "status": "pending",
+      "createdAt": "2026-12-11T11:13:06.711Z",
+      "expiresAt": 1797073986711
     }
   ]
 }
