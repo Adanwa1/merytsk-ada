@@ -3927,6 +3927,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T20:49:03.836Z",
       "expiresAt": 1797108543836
+    },
+    {
+      "id": "8316d9b2-c8bc-4f1a-99b6-8a130f81a2bb",
+      "firstName": "Fyne",
+      "lastName": "Fred",
+      "fullName": "Fyne Fred",
+      "email": "fynefred490@gmail.com",
+      "phone": "+23409045803929",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Pretty",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$ad022e2fb4070b4130dd1319de8c9604$7a4cc1dc819aeefc7c62fd055e827c0c310815a3068358946c115041af1d872eea47e7e2cf1227f8906734ffac6b58bd665cca1d2d1f274059d8d7284718385f",
+      "registrationTokenHash": "fe1542a7fe0f113a0b7d62f91fe8189d4c56f2b54003485396eb217cff5cce38",
+      "status": "pending",
+      "createdAt": "2026-12-11T20:49:30.911Z",
+      "expiresAt": 1797108570911
     }
   ]
 }
