@@ -3015,6 +3015,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T17:26:24.552Z",
       "expiresAt": 1797096384552
+    },
+    {
+      "id": "9912afc7-c5ee-428e-9a71-dea4953c7a27",
+      "firstName": "Oghenetega",
+      "lastName": "Henry",
+      "fullName": "Oghenetega Henry",
+      "email": "otegahenry9@gmail.com",
+      "phone": "+23409074510057",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Hestegzy",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$b4fe4c5a0f224717e9e98485800f006e$d7856e0122def83d7262adb4516e7040ad735e22ebed9178d1ceb153c5539af6c90de2cd496df0136e0ca9400594f65c44da617b621154555b978adbc51d60f4",
+      "registrationTokenHash": "b3a9ba5375ee7b7e2044d41b73c037cb8136da597d77184d94dc89d57507b376",
+      "status": "pending",
+      "createdAt": "2026-12-11T17:27:42.089Z",
+      "expiresAt": 1797096462089
     }
   ]
 }
