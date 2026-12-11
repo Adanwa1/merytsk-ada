@@ -1799,6 +1799,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T13:01:41.314Z",
       "expiresAt": 1797080501314
+    },
+    {
+      "id": "80ce142c-50a0-4f72-96a5-afba826c24b1",
+      "firstName": "Aminu",
+      "lastName": "Alfa",
+      "fullName": "Aminu Alfa",
+      "email": "aminualfa1234@gmail.com",
+      "phone": "+23409075677523",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "aminualfa",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$f86608f5a509aea9eb63114cc24df074$5375c9c9f995012e5acba32ceb15a2462262e7a4d2a8a42a2e7de18138d382368867df3c893053fa75f462b99a9e25686f842b65dc5ff7c6d82ea2fa5b9724f9",
+      "registrationTokenHash": "c5cf0471f53bff1590888b065d670b07fce35e586264d827051314eb9303efa0",
+      "status": "pending",
+      "createdAt": "2026-12-11T13:03:18.768Z",
+      "expiresAt": 1797080598768
     }
   ]
 }
