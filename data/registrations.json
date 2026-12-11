@@ -3619,9 +3619,13 @@
       "referredBy": "Cicitelle",
       "passwordHash": "scrypt$f43b04352f5623615f92cc46c523918b$14e3b25eb2eced3c56fc39bc1df29eafcc5f4add3d6b70d85290cc8690ab9cfc3899d1a425ff9d80bbf58044f45b9f0f914acabea3742418a1aa53cc2658f6dd",
       "registrationTokenHash": "685bd0aff8c9f8e8579219f0384c1fdd916d0690483d9f7fabd550e450e98d0d",
-      "status": "pending",
+      "status": "checkout_created",
       "createdAt": "2026-12-11T19:46:16.842Z",
-      "expiresAt": 1797104776842
+      "expiresAt": 1797104776842,
+      "selectedPackage": "novice",
+      "paymentId": "mt_1797018395023_8bb45e9ed209a2c9",
+      "paymentMethod": "dynamic_paga",
+      "updatedAt": "2026-12-11T19:46:36.297Z"
     },
     {
       "id": "3b9a9cd3-a0bf-4d81-902b-9ef36cf0e3fd",
