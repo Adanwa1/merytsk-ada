@@ -3719,6 +3719,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T20:02:30.207Z",
       "expiresAt": 1797105750207
+    },
+    {
+      "id": "a3b20ae5-853d-4164-bcf3-227e1ab90506",
+      "firstName": "heney",
+      "lastName": "ese",
+      "fullName": "heney ese",
+      "email": "henryese273@gmail.com",
+      "phone": "+23407043661836",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Henryo",
+      "referredBy": "Cicitelle",
+      "passwordHash": "scrypt$d85084f088d87435ce50841d298c10f3$3b22d8b2159e9696d55ca85360a04999dcb3da458194ad571174d6c902b388f3aa556316bc05d088effac4485429dd67c76b091e080050a94c8c51da5823f544",
+      "registrationTokenHash": "46539991ffcb3132974a108cb283a1538bddefcaead458cc1846c130cd2df12c",
+      "status": "pending",
+      "createdAt": "2026-12-11T20:03:01.452Z",
+      "expiresAt": 1797105781452
     }
   ]
 }
