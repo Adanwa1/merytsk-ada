@@ -3622,6 +3622,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T19:46:16.842Z",
       "expiresAt": 1797104776842
+    },
+    {
+      "id": "3b9a9cd3-a0bf-4d81-902b-9ef36cf0e3fd",
+      "firstName": "JUBILEE",
+      "lastName": "SANGITER",
+      "fullName": "JUBILEE SANGITER",
+      "email": "jubileesangiter@gmail.com",
+      "phone": "+23407076914154",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Kassandra",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$ac09425cfc39f9065d73c396d3389007$21a986a1a89eada214696c37844980b8fdff83d05d9e811f97a6846d05002ba9732f2429df1e13cdbb1eaa7b4ebeab12ba61bc1fc0c348840c772986d47cf0c7",
+      "registrationTokenHash": "bffa3bb5808a27fb00aa964c92a289a70b590a18218a9794a0137615fcc097d2",
+      "status": "pending",
+      "createdAt": "2026-12-11T19:46:23.055Z",
+      "expiresAt": 1797104783055
     }
   ]
 }
