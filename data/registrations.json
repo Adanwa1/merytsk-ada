@@ -4259,6 +4259,23 @@
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T23:34:57.161Z",
       "activatedAt": "2026-12-11T23:39:17.889Z"
+    },
+    {
+      "id": "38a4b433-efa0-44c3-ae68-b7a72be7f3c8",
+      "firstName": "Ogundepo",
+      "lastName": "John",
+      "fullName": "Ogundepo John",
+      "email": "johnogundepo030@gmail.com",
+      "phone": "+23408067244946",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Oluwaseun",
+      "referredBy": "Cicitelle",
+      "passwordHash": "scrypt$945a91b5eb0909a112c9df371d304857$83126e93a4326cea5e125dc1ec58e67630f893fa668f1a0ff3b656494e1a2190d66485d64c50aa7f2d9ffb28a25aa1618b4f310f5f9db5a9b5789eef19ae53d1",
+      "registrationTokenHash": "311258d956fd8b5c84f535e88a5e2524dedb145e9b06105b0c422dda8836acde",
+      "status": "pending",
+      "createdAt": "2026-12-11T23:45:34.716Z",
+      "expiresAt": 1797119134716
     }
   ]
 }
