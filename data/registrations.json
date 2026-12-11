@@ -1905,6 +1905,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T13:19:19.228Z",
       "expiresAt": 1797081559228
+    },
+    {
+      "id": "8c6b5eb3-e9f4-4d8c-a0c9-e8e897f0907b",
+      "firstName": "Michael",
+      "lastName": "Matthew",
+      "fullName": "Michael Matthew",
+      "email": "matmike765@gmail.com",
+      "phone": "+23408036529969",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "MatMike",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$311c0b1b661dcf7b707bd416793c63f6$d05429a814306aa699f34cb16e804af8ed55a057268dffb77c3f07e0f2ac4c41a71b826d1a644d6e278527c1482a87c56d7594dcaf1a918958dc06b2b76c8a52",
+      "registrationTokenHash": "281f9d579a6244090dd89a75cdd4d0c9bc53bf0e846b6a7889a62694df218e53",
+      "status": "pending",
+      "createdAt": "2026-12-11T13:20:19.001Z",
+      "expiresAt": 1797081619001
     }
   ]
 }
