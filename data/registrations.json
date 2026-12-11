@@ -3204,6 +3204,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T17:40:39.868Z",
       "expiresAt": 1797097239868
+    },
+    {
+      "id": "225c26de-4ef2-421a-a12e-f06df4a304c4",
+      "firstName": "David",
+      "lastName": "Awoke",
+      "fullName": "David Awoke",
+      "email": "davidawoke87@gmail.com",
+      "phone": "+23408087653259",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "daviduc",
+      "referredBy": "Cicitelle",
+      "passwordHash": "scrypt$728f3bf79bcddf9976a1d262d83769e3$ac7902a1b85d32d8bb8110500a103a257acb68a0e6f1e4c6230dc5e3de74d403862d467c1c93dd67c3f5505388d324555754b6a3001d881642e8bba55d8532d4",
+      "registrationTokenHash": "c02b8069ddd24ac62351dc2fda51d254439fd3b9c3ab3f9c4945964f96eebfc8",
+      "status": "pending",
+      "createdAt": "2026-12-11T17:40:48.974Z",
+      "expiresAt": 1797097248974
     }
   ]
 }
