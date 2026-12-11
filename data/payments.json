@@ -2075,6 +2075,36 @@
       "createdAt": "2026-12-11T13:34:40.765Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-11T14:04:40.000Z"
+    },
+    {
+      "id": "mt_1796996121792_38d4df67ab237ff1",
+      "registrationId": "da52010c-f077-4a9f-b7cd-f12961057c18",
+      "reference": "mt_1796996121792_110cbb39d8",
+      "customerName": "Avril Diamond",
+      "firstName": "Avril",
+      "lastName": "Diamond",
+      "email": "avrilborias19@gmail.com",
+      "phone": "+270676419986",
+      "username": "Avril123",
+      "country": "South Africa",
+      "countryCode": "+27",
+      "passwordHash": "scrypt$f6f8055fd89f11df5a2648437d604b23$6d4737c2153918c2a255132e0f9a51cc0ee1ebad6ebc1126b3c1a91ed96fe6c44fc905e833ffee397fe53b2d8fc760b2a9cdaa5a7ef2c127e89ccef9c469af1f",
+      "packageId": "creator",
+      "amount": 20500,
+      "amountKobo": 2050000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "2215112435",
+      "accountName": "MERRY PLC",
+      "bankName": "Paga",
+      "feeKobo": 40000,
+      "netKobo": 2010000,
+      "status": "pending",
+      "statusTokenHash": "4d909e74783579e0af39aa6429874d3f017a21137ad196a4df50c5fdba32142d",
+      "activation": true,
+      "createdAt": "2026-12-11T13:35:23.279Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-11T14:05:22.000Z"
     }
   ]
 }
