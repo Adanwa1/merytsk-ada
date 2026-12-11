@@ -2804,10 +2804,10 @@
       "status": "checkout_created",
       "createdAt": "2026-12-11T16:03:13.479Z",
       "expiresAt": 1797091393479,
-      "selectedPackage": "novice",
-      "paymentId": "mt_1797005022354_83e17bb4bece0c15",
+      "selectedPackage": "trial",
+      "paymentId": "mt_1797005030918_621c1e39ddde3080",
       "paymentMethod": "dynamic_paga",
-      "updatedAt": "2026-12-11T16:03:43.591Z"
+      "updatedAt": "2026-12-11T16:03:51.888Z"
     }
   ]
 }
