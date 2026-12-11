@@ -699,6 +699,23 @@
       "paymentId": "mt_1796985945605_cc809cb1cf8e2873",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T10:45:47.911Z"
+    },
+    {
+      "id": "3e13bd6b-70bf-4a47-944e-525222b05491",
+      "firstName": "Daniel",
+      "lastName": "Danzie",
+      "fullName": "Daniel Danzie",
+      "email": "danzie210@gmail.com",
+      "phone": "+23408038920021",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Danzie",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$9dfab83a45cfaa365999f4cbbbd922f5$bc78be3b511ae80ba375a0de551621267d08152c219e626be551e8932495bf1bf7952147a81d4616078e452db5306960f6a9ccfb9a31c486d4cc50b175b9476a",
+      "registrationTokenHash": "645a4347006e31db3ad7be524fde2c3a666bc201d1a704ecd082780b8b760fdf",
+      "status": "pending",
+      "createdAt": "2026-12-11T10:46:34.007Z",
+      "expiresAt": 1797072394007
     }
   ]
 }
