@@ -2069,6 +2069,23 @@
       "paymentId": "mt_1796996716057_9ead856a82cfa6eb",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T13:45:18.075Z"
+    },
+    {
+      "id": "b868ad52-ee3a-4c56-bc53-19d01d0f4793",
+      "firstName": "Louis",
+      "lastName": "Victory",
+      "fullName": "Louis Victory",
+      "email": "louismiracle009@gmail.com",
+      "phone": "+23408021069431",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Louis",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$8264b1691c89eeeb1a17ca28f3f7a9f8$79c0d0793a730af06f2749e416b9f8fcdde422a279ddc2c0c4a7ad50ef54f3421fa80d2f4e8a20629a7da1db247003f27b0ed921c6cdc6acff65c129087da788",
+      "registrationTokenHash": "bac1f97ebec703be66981925d64991184c69a22834c0094457c32230c907f3a3",
+      "status": "pending",
+      "createdAt": "2026-12-11T13:48:02.490Z",
+      "expiresAt": 1797083282490
     }
   ]
 }
