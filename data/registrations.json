@@ -4045,6 +4045,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T21:56:43.959Z",
       "expiresAt": 1797112603959
+    },
+    {
+      "id": "6bd15ef4-8cb1-4606-88c1-47bda4351e70",
+      "firstName": "Okeola",
+      "lastName": "Kehinde",
+      "fullName": "Okeola Kehinde",
+      "email": "okeolakhenny3@gmail.com",
+      "phone": "+23409133458574",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "shola",
+      "referredBy": "Cicitelle",
+      "passwordHash": "scrypt$1f6680c308d18285756c48d78b5dba7d$bc67a64c5b95bc05418205e81e3f433f7d9482ebc75fc9c2e9f646c97e7c6304cd3794f510ad8e1315bf834a740e524e381a8cb0d61cb807a8d1e7ca1a4e9912",
+      "registrationTokenHash": "1972e0bbaac01587f8efb517225ae792c98b309f37c6c4f8a7d6a7de480906d9",
+      "status": "pending",
+      "createdAt": "2026-12-11T21:59:25.692Z",
+      "expiresAt": 1797112765692
     }
   ]
 }
