@@ -3910,6 +3910,23 @@
       "paymentId": "mt_1797021888166_198074dd653e9941",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T20:44:49.431Z"
+    },
+    {
+      "id": "0fdcf3e7-f336-47c0-81c9-b04aced07e36",
+      "firstName": "Nwachukwu",
+      "lastName": "Gift",
+      "fullName": "Nwachukwu Gift",
+      "email": "ndubisigift40@gmail.com",
+      "phone": "+23407074011126",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Shantel",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$6b99d8183ea98652139f1f0e729d427a$ad43e99d708444f2b14add497bc5ce75bcdade419991467401a149c41447f7eeb1f04fa5d8f66fb62c99a0f1c1325aac3fa560dd1e3553a6399c551d63c0eb6b",
+      "registrationTokenHash": "706c9eb39d4dee5d715d71da5da4a9edd20e2e38dc00197c4244dd8b4aef27aa",
+      "status": "pending",
+      "createdAt": "2026-12-11T20:49:03.836Z",
+      "expiresAt": 1797108543836
     }
   ]
 }
