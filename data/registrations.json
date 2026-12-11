@@ -3495,6 +3495,23 @@
       "paymentId": "mt_1797015861013_40c446bb830611b2",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T19:04:22.158Z"
+    },
+    {
+      "id": "25119fb0-dc93-4003-814b-c88505ec195a",
+      "firstName": "Purity",
+      "lastName": "Winner",
+      "fullName": "Purity Winner",
+      "email": "puritywinner1@gmail.com",
+      "phone": "+23408022039667",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "luck123",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$0e33a721ca136e3327d24803ac011d4d$d5cb1913c4d872f7d212f5cbccdd7a89277b0735181d704c970e898e053dbc363ebe6258fc2796fa75fe5b2fc51dec26cb06bb10472c013fe93fe1f8c2abe666",
+      "registrationTokenHash": "2143bbf9aa7fdfbe15ee431d9f4fe3d724684e67d7e5007652ea95d0e8c89c10",
+      "status": "pending",
+      "createdAt": "2026-12-11T19:10:35.411Z",
+      "expiresAt": 1797102635411
     }
   ]
 }
