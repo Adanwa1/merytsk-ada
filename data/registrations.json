@@ -3512,6 +3512,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T19:10:35.411Z",
       "expiresAt": 1797102635411
+    },
+    {
+      "id": "57046510-de52-4ca5-82ab-0e14b385bdf7",
+      "firstName": "Evelyn",
+      "lastName": "Ibekwe",
+      "fullName": "Evelyn Ibekwe",
+      "email": "ibekwechiamaka925@gmail.com",
+      "phone": "+23409033045624",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Chybaby98",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$81516bca9a7b36d4c1f8a995b29ccde2$5e4ff160808ea405c40a980b7e41a1faa96b1bbe602e9666e496693777d4f271be5e2d924fa6b12b7e2be3e849a0965427aecb7bbbc63c5e60ca4b6074092d41",
+      "registrationTokenHash": "3f91cbe63a2b7b1d054fd92b035f2c31d5073a7a86fededa87b87e6f397e6b88",
+      "status": "pending",
+      "createdAt": "2026-12-11T19:10:52.274Z",
+      "expiresAt": 1797102652274
     }
   ]
 }
