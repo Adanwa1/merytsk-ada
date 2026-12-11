@@ -3584,6 +3584,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T19:30:30.541Z",
       "expiresAt": 1797103830541
+    },
+    {
+      "id": "27f51062-7363-4fb0-bb4c-0beb55b2abdf",
+      "firstName": "Omowumi",
+      "lastName": "Nafisat",
+      "fullName": "Omowumi Nafisat",
+      "email": "ajoke7910@gmail.com",
+      "phone": "+23408104249885",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Adewumi",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$a36402920ee9b0390904edb72945180c$b52fa2f42712d8b10c65838c25e9c1b9838cd20ff21de419f4e49a0aca9a34b9a1bb15c7f5a47c4f8fe3e171178f6981c94ab3d802ea696e455aacb2571b55ee",
+      "registrationTokenHash": "cc27922f9bb25f40c1e6a23391301de6d8bb3ef3ab8b9e6cb09f45d8a6dbdf4c",
+      "status": "pending",
+      "createdAt": "2026-12-11T19:36:51.245Z",
+      "expiresAt": 1797104211245
     }
   ]
 }
