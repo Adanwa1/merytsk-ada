@@ -1925,6 +1925,36 @@
       "createdAt": "2026-12-11T13:00:41.221Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-11T13:30:40.000Z"
+    },
+    {
+      "id": "mt_1796994740520_3b1f1eb012afe433",
+      "registrationId": "8d185133-082f-465f-9b20-f9c163ff566f",
+      "reference": "mt_1796994740520_66c7102c1d",
+      "customerName": "Beauty Monday",
+      "firstName": "Beauty",
+      "lastName": "Monday",
+      "email": "abigailmonday881@gmail.com",
+      "phone": "+23408146705238",
+      "username": "merit",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$f00c1c9b92da5e5736830a255b6cf64f$8c3ba175074b76f76d445cd466c7624b82855069f944e2948719e7986cca9d8dc975f7aa48c10c04cb38e7678804ea74634e23ff72416a0dc6e01c2bf6490900",
+      "packageId": "trial",
+      "amount": 3500,
+      "amountKobo": 350000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "3727712979",
+      "accountName": "MERRY PLC",
+      "bankName": "Paga",
+      "feeKobo": 7000,
+      "netKobo": 343000,
+      "status": "pending",
+      "statusTokenHash": "91c63da2cc632d65d61fcbbc2bc1faed712adad16cc08e03ae5f0019312e3104",
+      "activation": true,
+      "createdAt": "2026-12-11T13:12:22.432Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-11T13:42:21.000Z"
     }
   ]
 }
