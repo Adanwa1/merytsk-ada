@@ -356,6 +356,23 @@
       "paymentId": "mt_1796984542878_8dd9331da1cdb7a2",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T10:22:24.199Z"
+    },
+    {
+      "id": "a0d1eed2-12ec-4e0a-a04d-01b9f653d028",
+      "firstName": "Amira",
+      "lastName": "Shaibu",
+      "fullName": "Amira Shaibu",
+      "email": "nexoraweb880@gmail.com",
+      "phone": "+23409134126125",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "amzzy",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$9907b7a467dfdd081b56a8dec5319e47$4733203fc8cd0fb606df85c1930dc657807e2ffcc419822bf48f86ccb45d4a4f62e8e8dd43e9384c99af19557eebad8c2a7e4528cd8334762c22c4682b381df1",
+      "registrationTokenHash": "83c14c45a303d2e7a28961c943871b2340057c68eeca2b4f8214f4972c12ce52",
+      "status": "pending",
+      "createdAt": "2026-12-11T10:25:26.945Z",
+      "expiresAt": 1797071126945
     }
   ]
 }
