@@ -564,6 +564,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T10:40:54.346Z",
       "expiresAt": 1797072054346
+    },
+    {
+      "id": "6d6f88e3-72e8-47e6-931d-f09b830cd8b0",
+      "firstName": "Daniel",
+      "lastName": "Kevwe",
+      "fullName": "Daniel Kevwe",
+      "email": "richmondgift52@gmail.com",
+      "phone": "+23408119077620",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Richmond",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$a23293e01bd82295443aacddfbd61976$bd817f2798815390de581234928bedf254ad59d2f473eea7951cd90b4d94946c1956b9138d7acad60393b795bd09f19efad04d2faa007d573df4210b005472cf",
+      "registrationTokenHash": "73461b052922a56641b826f54fb736b670d2e7282856b1be97a8779b3ded789a",
+      "status": "pending",
+      "createdAt": "2026-12-11T10:41:18.942Z",
+      "expiresAt": 1797072078942
     }
   ]
 }
