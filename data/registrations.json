@@ -2402,6 +2402,23 @@
       "paymentId": "mt_1797001183478_bceb9eb60b50fa5f",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T14:59:45.012Z"
+    },
+    {
+      "id": "2c616b98-39a0-4577-8f0c-be2d05bc17da",
+      "firstName": "Onyinye",
+      "lastName": "Martha",
+      "fullName": "Onyinye Martha",
+      "email": "okatamartha431@gmail.com",
+      "phone": "+23408152158277",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Marthaclas",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$18065673c0f4e7aad8a95778d3e9b1cd$7f24fc9ff685fe4df306cc50a12bfd7dfdd013281c6d5f725d04e76c4e51685a3009e34a446a42bd96700082b369c1cdca75224b27331515210decddfab9c092",
+      "registrationTokenHash": "2132a982e0b5fa1798c88f14f443bb9d03e26456c6d06e0c14bed38e78c15034",
+      "status": "pending",
+      "createdAt": "2026-12-11T15:00:09.389Z",
+      "expiresAt": 1797087609389
     }
   ]
 }
