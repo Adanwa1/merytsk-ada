@@ -2846,6 +2846,23 @@
       "paymentId": "mt_1797005273957_6958ef1f7ac3db01",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T16:07:55.749Z"
+    },
+    {
+      "id": "379169cf-4b29-4b24-be06-34b69e46f622",
+      "firstName": "AHMAD",
+      "lastName": "YAHAYA",
+      "fullName": "AHMAD YAHAYA",
+      "email": "marmoushalejandro@gmail.com",
+      "phone": "+23409026492731",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "marmoush",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$509a2b524fba4303f8c37f20b7cf5f9f$fd878f3920ddd1e77cee62c8a109c8b5f5b4185088c40469aae2a7e1016dd8d8f78cb76f09a09c12edb9d5ece5c867ce7927dc69c10fb977e638e0554c226bbb",
+      "registrationTokenHash": "fb3746c8a053961bdec36f0addd3db910ab10a2e40371a38cf3c4d01cc88c13e",
+      "status": "pending",
+      "createdAt": "2026-12-11T16:15:12.846Z",
+      "expiresAt": 1797092112846
     }
   ]
 }
