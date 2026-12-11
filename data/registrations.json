@@ -1698,6 +1698,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T12:55:58.160Z",
       "expiresAt": 1797080158160
+    },
+    {
+      "id": "1ff3c4aa-8d3a-4d8f-a7ed-88485df70c30",
+      "firstName": "Dimlong",
+      "lastName": "Stanley",
+      "fullName": "Dimlong Stanley",
+      "email": "dimlongstanley@gmail.com",
+      "phone": "+23409079640332",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "stainz",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$17827229914feb5a07d2052ef09d6e09$32fe99f5f9cbbd3a73e72fcb0a63e3cc3af4d533b007014973ab4bbcb48c6655ad14c936f8e3ca540f8974b67f33790a2fdb1a2a8f4567035eca8c9313e9bd09",
+      "registrationTokenHash": "1ed7a623cf559ada1efeebd8d001afc1f2031ab28fa29f957c4a938794a20c34",
+      "status": "pending",
+      "createdAt": "2026-12-11T12:56:02.512Z",
+      "expiresAt": 1797080162512
     }
   ]
 }
