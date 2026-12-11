@@ -1263,6 +1263,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T11:37:46.069Z",
       "expiresAt": 1797075466069
+    },
+    {
+      "id": "5a0743ec-fa40-492d-8a32-eabbf0f0a4ef",
+      "firstName": "Odigie",
+      "lastName": "Miracle",
+      "fullName": "Odigie Miracle",
+      "email": "miracleodigie70@mail.com",
+      "phone": "+23409032768767",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Mimiking",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$11b7d94caa77ad9c1b6b0f0dbdc861ae$3bab862598f294205a0a5d07bb9e82a9878dc226c0f8d611a110b10f0eaaff645c3a93a4313bf314ad4498906ed4c171d758994c0205a9b052885631da1aac05",
+      "registrationTokenHash": "3e997fb51e87059695a43a8a2eb31d2c8e6d3642bd1688b3dd5da10508500e5b",
+      "status": "pending",
+      "createdAt": "2026-12-11T11:37:57.120Z",
+      "expiresAt": 1797075477120
     }
   ]
 }
