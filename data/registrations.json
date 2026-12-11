@@ -4028,6 +4028,23 @@
       "paymentId": "mt_1797025933250_b67bd4565d23ab03",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T21:52:14.510Z"
+    },
+    {
+      "id": "3206c64b-b037-491b-8abd-80a55236cc85",
+      "firstName": "Christianah",
+      "lastName": "Adelabu",
+      "fullName": "Christianah Adelabu",
+      "email": "boluchristianah1408@gmail.com",
+      "phone": "+23470301159977",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "TianaB",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$c3c7099f785c1edb57eb06847d8abfe1$0f369395783a8a43f3e6f2297b3e5ea60bcc9e8b65bafe3a015e3d0eb3316cd420e410f366956978b123e99798964c3e8b557f2b78099093b892c2b2e7a79263",
+      "registrationTokenHash": "0f9a8c7a8522cdf5d210cbad980c996ad9f983c58e085346ed5e2ce86f9fa498",
+      "status": "pending",
+      "createdAt": "2026-12-11T21:56:43.959Z",
+      "expiresAt": 1797112603959
     }
   ]
 }
