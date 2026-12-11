@@ -553,6 +553,36 @@
       "createdAt": "2026-12-11T10:37:50.580Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-11T11:07:50.000Z"
+    },
+    {
+      "id": "mt_1796985480870_e32a056dcea40add",
+      "registrationId": "babd65f7-6bed-42a0-a934-a1fc6d0d0a0f",
+      "reference": "mt_1796985480870_b6d6bce55c",
+      "customerName": "Charity Nenye",
+      "firstName": "Charity",
+      "lastName": "Nenye",
+      "email": "ezekamcharity2020@gmail.com",
+      "phone": "+23409033621480",
+      "username": "Nenye",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$9a5819caf350b11ec048fbc8bda7c779$8873c44ee4d8ec12191355f69212263c1e6aa2fd3f18ad9efc2f718da5696aeb3ea32105f6eed9b6466fb8ab4e0e932e2243133a6ebe4eb0cc607ef34cec40bd",
+      "packageId": "trial",
+      "amount": 3500,
+      "amountKobo": 350000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "3745832426",
+      "accountName": "MERRY PLC",
+      "bankName": "Paga",
+      "feeKobo": 7000,
+      "netKobo": 343000,
+      "status": "pending",
+      "statusTokenHash": "269258d3794bf683034936aaf5b8abf0028527207838cea01bce9e2b0c327897",
+      "activation": true,
+      "createdAt": "2026-12-11T10:38:03.397Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-11T11:08:02.000Z"
     }
   ]
 }
