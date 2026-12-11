@@ -2956,6 +2956,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T17:17:14.258Z",
       "expiresAt": 1797095834258
+    },
+    {
+      "id": "b1baa84f-65f2-432f-9382-4e465bc6f22a",
+      "firstName": "Christian",
+      "lastName": "Opara",
+      "fullName": "Christian Opara",
+      "email": "opara5766@gmail.com",
+      "phone": "+23409160323766",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Jay",
+      "referredBy": "Cicitelle",
+      "passwordHash": "scrypt$7046701c37078d72c06985aa7833b752$2930c5df00efbe1f2461a16e12ea9bea20e35de049ba8e2827a17d2b563dcde831468dd0993aae50dbcf18e499a5e30cf9e076c35a66ca84888478be6b06369a",
+      "registrationTokenHash": "07adc06eb51696d20ea8c7123609d65e432bd1e9c2664ffc44363d92c7c94198",
+      "status": "pending",
+      "createdAt": "2026-12-11T17:19:23.614Z",
+      "expiresAt": 1797095963614
     }
   ]
 }
