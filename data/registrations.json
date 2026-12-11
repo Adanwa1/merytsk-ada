@@ -2939,6 +2939,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T16:57:15.398Z",
       "expiresAt": 1797094635398
+    },
+    {
+      "id": "ea29a41f-839d-4e7d-8559-e0af19304576",
+      "firstName": "Peace",
+      "lastName": "Omoyemwen",
+      "fullName": "Peace Omoyemwen",
+      "email": "peacebliss018@gmail.com",
+      "phone": "+23408117744537",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "peace",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$52de5f70123afccb33ad6bc03430209e$d942155036a744078c053d285a8d519cc09d4d467b99b7212260bc0580d5280e181d51244488bdfd84770b53b6c6c1592d98388ad9f2d7bf87e8a6724cde64ee",
+      "registrationTokenHash": "20eaa90b4172a5d624d1296bd8e0c6baa974b84d60cf946c92c7117951771262",
+      "status": "pending",
+      "createdAt": "2026-12-11T17:17:14.258Z",
+      "expiresAt": 1797095834258
     }
   ]
 }
