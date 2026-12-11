@@ -3740,6 +3740,23 @@
       "paymentId": "mt_1797019429493_735ff7f00544bd2b",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T20:03:50.578Z"
+    },
+    {
+      "id": "fc12fdab-f1f5-423f-8c99-246a5111a427",
+      "firstName": "Lateefah",
+      "lastName": "Abdulghaniyy",
+      "fullName": "Lateefah Abdulghaniyy",
+      "email": "lateefahadewumi09@gmail.com",
+      "phone": "+23407032280620",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Queen",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$55df81b6a18b4771daadd6dc3c8899e7$0a028dfe9f6371d0c89427c7d41b01aa92b6a383bf66dcc039b51a6774ad4cee4af1ac9709849694259a112c6e4a5017838c8fc08d2055cce59fbe27e744e12c",
+      "registrationTokenHash": "60cfed1cc9fdd59b75ee0af73545932f201e2009c19bb22e2b0a8f2a63d47dba",
+      "status": "pending",
+      "createdAt": "2026-12-11T20:09:57.023Z",
+      "expiresAt": 1797106197023
     }
   ]
 }
