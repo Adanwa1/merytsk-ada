@@ -299,6 +299,26 @@
       "referredBy": "Anniebless",
       "createdAt": "2026-12-11T22:29:01.530Z",
       "activatedAt": "2026-12-11T22:33:47.770Z"
+    },
+    {
+      "id": "mt_user_1797030682079_a1046687298a",
+      "firstName": "Chinasa",
+      "lastName": "Precious",
+      "fullName": "Chinasa Precious",
+      "name": "Chinasa Precious",
+      "email": "chizzymira05@gmail.com",
+      "phone": "+23408036358239",
+      "username": "Ani",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$2bac1f877f920e71872ce133dd1e643b$6e0d1c42ee8fcd86714014d9760b915c767d8709c7901d9ce9a8dcb6c0e6fe1586cf685a29e627e48961c02b1c7b4e5e27f4a5b7b2546eb2eda76e462c8eeae2",
+      "packageId": "trial",
+      "activationAmount": 3500,
+      "status": "active",
+      "paymentId": "mt_1797030601168_8b52490a3200c7bd",
+      "referredBy": "Anniebless",
+      "createdAt": "2026-12-11T23:00:30.861Z",
+      "activatedAt": "2026-12-11T23:11:22.079Z"
     }
   ]
 }
