@@ -1144,6 +1144,23 @@
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T11:23:32.382Z",
       "activatedAt": "2026-12-11T11:25:23.641Z"
+    },
+    {
+      "id": "11a8f160-89cc-40a2-a329-ed1c1954df86",
+      "firstName": "NANA",
+      "lastName": "Juliet",
+      "fullName": "NANA Juliet",
+      "email": "julietnana2007@gmail.com",
+      "phone": "+23409164918932",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Rukky",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$bbc56f6d1cd5fcc4b4fe24063457b97e$2b7bcf946542f387c6ea143ab6f87b57af384dbaa9eafc1fe6c3ef9cede8bd0d6e5b46125fd88779ffb6bc98023c9285009130271ade4aa0e07d48fa4af7c520",
+      "registrationTokenHash": "d7c2b4fb5b36ed5ffa5580ac31e4ffea4618d3c5fe9684074caa5c049ddc9938",
+      "status": "pending",
+      "createdAt": "2026-12-11T11:25:31.329Z",
+      "expiresAt": 1797074731329
     }
   ]
 }
