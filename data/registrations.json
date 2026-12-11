@@ -3457,6 +3457,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T19:00:26.120Z",
       "expiresAt": 1797102026120
+    },
+    {
+      "id": "c88eeaf1-4c6c-4d2b-81a8-d9f4a0cafbbd",
+      "firstName": "fatiha",
+      "lastName": "Rasaq",
+      "fullName": "fatiha Rasaq",
+      "email": "rasaqfatiha2005@gmail.com",
+      "phone": "+23409025424367",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "feyikemi",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$b5ccd30140d798f2f04795c892edc595$4d7bff92da67e0be2a691fb4cb52b0e542cc3f75573b622f66f3f32a1becaaf43e133fbefdf96832488ce49ffcb1ae05d8510ce7e7cdb1faf4694d0d9ae2ad7f",
+      "registrationTokenHash": "a62aa2b6e6f43b8851ea668249880ed5331e251a3dbae78dcf36b9dfaf80b38f",
+      "status": "pending",
+      "createdAt": "2026-12-11T19:01:01.400Z",
+      "expiresAt": 1797102061400
     }
   ]
 }
