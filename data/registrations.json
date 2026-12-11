@@ -3948,6 +3948,23 @@
       "paymentId": "mt_1797022203965_84bf5aaedc674319",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T20:50:05.380Z"
+    },
+    {
+      "id": "ea524790-abec-4b5b-921a-b8ec08a507e3",
+      "firstName": "Akinwunmi",
+      "lastName": "Rukayat",
+      "fullName": "Akinwunmi Rukayat",
+      "email": "akinwunmirukayat25@gmail.com",
+      "phone": "+23408027399606",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Adebimpe",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$e0741c4e75559d1154d687dc0c94d900$bd5f98965b5cc9a77f7eed408455861cb33f7175b174386873c84bd147c0ffbd63fb654e8b73d5404245770020b62675e4f5d586f4910c3a05b09ac3684f638d",
+      "registrationTokenHash": "4c61558f60c03bc8b48d0d6600cd4a018d7b9150ee3a69d0daf37f8f5d76edbc",
+      "status": "pending",
+      "createdAt": "2026-12-11T21:40:11.074Z",
+      "expiresAt": 1797111611074
     }
   ]
 }
