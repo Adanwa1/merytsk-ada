@@ -2727,6 +2727,23 @@
       "paymentId": "mt_1797004074830_25c6336e597cd586",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T15:47:56.229Z"
+    },
+    {
+      "id": "e48325d4-2343-4710-a617-2f30cb65f067",
+      "firstName": "Eva",
+      "lastName": "Miracle",
+      "fullName": "Eva Miracle",
+      "email": "evamiracle043@gmail.com",
+      "phone": "+23409076633985",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "eva",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$1077556c7557746513c217fbb350b136$cfd76bf2fe9b5172bd431b41344bdfe16bd65cbb8eb26550a1e4a05f51afa01564b935b3e97a1e4bfeabdd42c3b86171242affe0fc79a9fd11c4d32380c4ba6b",
+      "registrationTokenHash": "71976f2a9bfff6ff70876cc8958e4a3fdc970dc6e8f4c024e166776517494e77",
+      "status": "pending",
+      "createdAt": "2026-12-11T15:49:09.612Z",
+      "expiresAt": 1797090549612
     }
   ]
 }
