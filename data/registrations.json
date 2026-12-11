@@ -758,6 +758,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T10:51:17.024Z",
       "expiresAt": 1797072677024
+    },
+    {
+      "id": "cbca97e2-1f56-4dca-88d8-848f4e3ab64b",
+      "firstName": "Charity",
+      "lastName": "Edenneji",
+      "fullName": "Charity Edenneji",
+      "email": "edennejicharity63@gmail.com",
+      "phone": "+23409151265090",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "edecharity",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$dfc0421fdc06474bbc7cd571202fab01$e2ad10c93a3bccbb3e8b08b6c66b58d96e2b1f98fa3073e2fc8a2f16110a87aac74efdd13916548ae7e64924ecc9a73c96754e50994912f4ea3e1e044bad4240",
+      "registrationTokenHash": "667a3d85fa5899aba0571e79feca5139186724443f88bb35463c28ce89b0d4f1",
+      "status": "pending",
+      "createdAt": "2026-12-11T10:51:45.390Z",
+      "expiresAt": 1797072705390
     }
   ]
 }
