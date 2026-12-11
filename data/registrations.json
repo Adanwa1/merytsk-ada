@@ -4155,6 +4155,23 @@
       "paymentId": "mt_1797028146548_fc33b10eab766feb",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T22:29:07.526Z"
+    },
+    {
+      "id": "556eb846-6b7c-40b3-acfd-6c7cbf0da21c",
+      "firstName": "Oreva dominion",
+      "lastName": "Ideghu",
+      "fullName": "Oreva dominion Ideghu",
+      "email": "dcpounds628@gmail.com",
+      "phone": "+23409039226706",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "dcpounds",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$df7d3a1a81c3265e75f78f7cccca6fea$8b54a3e33b07dd8ba71c76477d4152970d28ac3efa526d81664268451b9ef9b585feb6a82b4f4dea843896cc456c2035bbce07c3067cc16a0587a7579b73ea1a",
+      "registrationTokenHash": "a80b3016859033f350b11f5781cddd79195d9b81b3e6ca2a7a750f9d2427214d",
+      "status": "pending",
+      "createdAt": "2026-12-11T22:32:37.048Z",
+      "expiresAt": 1797114757048
     }
   ]
 }
