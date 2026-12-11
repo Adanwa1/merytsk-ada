@@ -2901,6 +2901,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T16:25:07.129Z",
       "expiresAt": 1797092707129
+    },
+    {
+      "id": "26ba24a3-2ef0-42cf-b4b2-7ff14b50fe85",
+      "firstName": "Star",
+      "lastName": "Fire",
+      "fullName": "Star Fire",
+      "email": "starfirefoodsng@gmail.com",
+      "phone": "+23408054373356",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Starfire",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$09ddb336e691a032eac447331df5eb81$b7eda19d1dd557597d128e7e11018adea9893f08baac5547c095b6a3352c6cbc07b4ec61d3ad9d51a507e86452fec7ae7c739afa74015803fcdf96b79a257b30",
+      "registrationTokenHash": "1c3bbe5ffe449735bdf8a8df7e51025180f204e2f42a48946e84c60e2982f1ed",
+      "status": "pending",
+      "createdAt": "2026-12-11T16:30:01.865Z",
+      "expiresAt": 1797093001865
     }
   ]
 }
