@@ -4677,6 +4677,36 @@
       "createdAt": "2026-12-11T20:19:09.033Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-11T20:49:08.000Z"
+    },
+    {
+      "id": "mt_1797021136464_30a18e6351dee330",
+      "registrationId": "0d2bd580-a7b7-4f39-a540-789f342be8ce",
+      "reference": "mt_1797021136465_d3f4f7ca15",
+      "customerName": "monday joy",
+      "firstName": "monday",
+      "lastName": "joy",
+      "email": "joyodigili234@gmail.com",
+      "phone": "+23408142985714",
+      "username": "joyodigili",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$7c6cce6d55fe7375c10e3272ed4a3105$fd5a583a11c36d8ee84d954bce4f472c3150c3b3d486df5ce5c6deff186437497262552922d7f5bd4da9fd2303cc82ecebcd96e3b58e855ecf4c4b915447f0e0",
+      "packageId": "trial",
+      "amount": 3500,
+      "amountKobo": 350000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "1740166418",
+      "accountName": "MERRY PLC",
+      "bankName": "Paga",
+      "feeKobo": 7000,
+      "netKobo": 343000,
+      "status": "pending",
+      "statusTokenHash": "84d3d1c78fecc43dd964dc9d33d38e0f7505eab014d322634bea71edc882cd79",
+      "activation": true,
+      "createdAt": "2026-12-11T20:32:17.420Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-11T21:02:17.000Z"
     }
   ]
 }
