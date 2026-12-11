@@ -923,6 +923,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T11:09:15.587Z",
       "expiresAt": 1797073755587
+    },
+    {
+      "id": "6a3178f3-3500-4b71-ad7d-9d7581ab26c7",
+      "firstName": "Tenderly",
+      "lastName": "Munachiso",
+      "fullName": "Tenderly Munachiso",
+      "email": "tennyjessie@gmail.com",
+      "phone": "+23408021258860",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Tennessee",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$a0f05b477ed7a8b9fda980ca5fecff70$2481a477f323087405a0c42703ab9a5614fa60df56392e21f6ae642003b7d8a51f0333a0482642f029dee3f347c9937d6f8a73b1674a94b819385e81d41f307e",
+      "registrationTokenHash": "c1c9b745092bfe72cc959736d69a824fa387af72827d4ba575c23a535a0992fe",
+      "status": "pending",
+      "createdAt": "2026-12-11T11:11:43.501Z",
+      "expiresAt": 1797073903501
     }
   ]
 }
