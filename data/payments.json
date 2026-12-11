@@ -4387,12 +4387,13 @@
       "bankName": "Paga",
       "feeKobo": 15000,
       "netKobo": 535000,
-      "status": "pending",
+      "status": "superseded",
       "statusTokenHash": "1380811389d87ed3c7efc3ca898c7fa24f7c4012c7eb8f958f4d25b097cf0a40",
       "activation": true,
       "createdAt": "2026-12-11T19:46:59.902Z",
       "processedAt": null,
-      "activationExpiresAt": "2026-12-11T20:16:59.000Z"
+      "activationExpiresAt": "2026-12-11T20:16:59.000Z",
+      "supersededAt": "2026-12-11T19:47:52.582Z"
     },
     {
       "id": "mt_1797018426458_cc2f08e052d797bd",
@@ -4423,6 +4424,36 @@
       "createdAt": "2026-12-11T19:47:07.680Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-11T20:17:07.000Z"
+    },
+    {
+      "id": "mt_1797018471740_6cf91084717aa081",
+      "registrationId": "b4f71572-6e51-4cf5-b372-a26c184e680a",
+      "reference": "mt_1797018471740_8bbcf28c9a",
+      "customerName": "Salome Joy",
+      "firstName": "Salome",
+      "lastName": "Joy",
+      "email": "funmilayosalome8@gmail.com",
+      "phone": "+23409050111915",
+      "username": "funmilayos",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$f43b04352f5623615f92cc46c523918b$14e3b25eb2eced3c56fc39bc1df29eafcc5f4add3d6b70d85290cc8690ab9cfc3899d1a425ff9d80bbf58044f45b9f0f914acabea3742418a1aa53cc2658f6dd",
+      "packageId": "trial",
+      "amount": 3500,
+      "amountKobo": 350000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "3402116476",
+      "accountName": "MERRY PLC",
+      "bankName": "Paga",
+      "feeKobo": 7000,
+      "netKobo": 343000,
+      "status": "pending",
+      "statusTokenHash": "d256d17a4cc00f1cc7cc8e2147e82d6cff9a1d33d300250a4a78d7c8a160075a",
+      "activation": true,
+      "createdAt": "2026-12-11T19:47:52.582Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-11T20:17:52.000Z"
     }
   ]
 }
