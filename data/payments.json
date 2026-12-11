@@ -2953,12 +2953,13 @@
       "bankName": "Paga",
       "feeKobo": 7000,
       "netKobo": 343000,
-      "status": "pending",
+      "status": "superseded",
       "statusTokenHash": "644eebd1fb8fcdd592164c69d4713da3f817925d65499546368744decf5ecd08",
       "activation": true,
       "createdAt": "2026-12-11T15:10:05.701Z",
       "processedAt": null,
-      "activationExpiresAt": "2026-12-11T15:40:05.000Z"
+      "activationExpiresAt": "2026-12-11T15:40:05.000Z",
+      "supersededAt": "2026-12-11T15:13:52.960Z"
     },
     {
       "id": "mt_1797001847312_85058364a81cd886",
@@ -2989,6 +2990,36 @@
       "createdAt": "2026-12-11T15:10:48.503Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-11T15:40:48.000Z"
+    },
+    {
+      "id": "mt_1797002031948_99e8f493c99c54c1",
+      "registrationId": "d5239db9-e7d7-4609-b28a-aee3789774d9",
+      "reference": "mt_1797002031948_72cb80726b",
+      "customerName": "Bright Ali",
+      "firstName": "Bright",
+      "lastName": "Ali",
+      "email": "brightali450@gmail.com",
+      "phone": "+23409034121015",
+      "username": "bright11",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$4ca2db63df03c58925f1dcf0fcce0f29$97b551bc48a9ebfe1859a8d6a04661c1614de01bd94f14d802ac9a720d24daac6b522411d247a3f460e23d6033eebe9fe667c48752609a9880becfb859642eae",
+      "packageId": "trial",
+      "amount": 3500,
+      "amountKobo": 350000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "3564868970",
+      "accountName": "MERRY PLC",
+      "bankName": "Paga",
+      "feeKobo": 7000,
+      "netKobo": 343000,
+      "status": "pending",
+      "statusTokenHash": "b0a5c6738b7b95379e9c0ce45de44b7f980f312766fc1d14fd040209237e685b",
+      "activation": true,
+      "createdAt": "2026-12-11T15:13:52.960Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-11T15:43:52.000Z"
     }
   ]
 }
