@@ -2922,6 +2922,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T16:30:01.865Z",
       "expiresAt": 1797093001865
+    },
+    {
+      "id": "8f4fed01-30bf-49ac-af56-246d67bde529",
+      "firstName": "Ray",
+      "lastName": "Agbaje",
+      "fullName": "Ray Agbaje",
+      "email": "rjaaayy55@gmail.com",
+      "phone": "+23408120088731",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Raytt",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$87f283c645a44a82e197acf1fa01fc6e$8688c78a89ab9b6564a63e850d03c6d5dc42245f2a9bc0567ad99ebad3e7e97618043f581de705d549b4a2937ba3b0dd59af37e08a2ba27c875a07642cce5bd6",
+      "registrationTokenHash": "f72d4eafe72ce928ec445491408608ad584f39c28d5455c3669bb87eb68dd808",
+      "status": "pending",
+      "createdAt": "2026-12-11T16:57:15.398Z",
+      "expiresAt": 1797094635398
     }
   ]
 }
