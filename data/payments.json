@@ -4393,6 +4393,36 @@
       "createdAt": "2026-12-11T19:46:59.902Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-11T20:16:59.000Z"
+    },
+    {
+      "id": "mt_1797018426458_cc2f08e052d797bd",
+      "registrationId": "3b9a9cd3-a0bf-4d81-902b-9ef36cf0e3fd",
+      "reference": "mt_1797018426458_06bf77e798",
+      "customerName": "JUBILEE SANGITER",
+      "firstName": "JUBILEE",
+      "lastName": "SANGITER",
+      "email": "jubileesangiter@gmail.com",
+      "phone": "+23407076914154",
+      "username": "Kassandra",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$ac09425cfc39f9065d73c396d3389007$21a986a1a89eada214696c37844980b8fdff83d05d9e811f97a6846d05002ba9732f2429df1e13cdbb1eaa7b4ebeab12ba61bc1fc0c348840c772986d47cf0c7",
+      "packageId": "trial",
+      "amount": 3500,
+      "amountKobo": 350000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "0913678334",
+      "accountName": "MERRY PLC",
+      "bankName": "Paga",
+      "feeKobo": 7000,
+      "netKobo": 343000,
+      "status": "pending",
+      "statusTokenHash": "1f2ebc8eb08e1bd6d4884a3338b85cd8d8e5e48a0df800550950620aba83f860",
+      "activation": true,
+      "createdAt": "2026-12-11T19:47:07.680Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-11T20:17:07.000Z"
     }
   ]
 }
