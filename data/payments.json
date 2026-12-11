@@ -2135,6 +2135,36 @@
       "createdAt": "2026-12-11T13:41:56.182Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-11T14:11:55.000Z"
+    },
+    {
+      "id": "mt_1796996716057_9ead856a82cfa6eb",
+      "registrationId": "76be7c13-c46a-47b6-bba6-13005b8c12bd",
+      "reference": "mt_1796996716057_6635ec2038",
+      "customerName": "Kolade Mayowa",
+      "firstName": "Kolade",
+      "lastName": "Mayowa",
+      "email": "kolademayowacomfort@gmail.com",
+      "phone": "+23407040593426",
+      "username": "Mayowa",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$aa8191bc68ad6e386a4bd378ee8f154f$a3c42421746b94876de0abeaaa6d9956e3f9cfb616308821a9d6ba1c53b64df90a3d2a23cfe35388c3fee8984aceb9ff502886e7309fb76e23dee7acd7bc2b2a",
+      "packageId": "trial",
+      "amount": 3500,
+      "amountKobo": 350000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "1524802235",
+      "accountName": "MERRY PLC",
+      "bankName": "Paga",
+      "feeKobo": 7000,
+      "netKobo": 343000,
+      "status": "pending",
+      "statusTokenHash": "413ac007135dbb0fdad0e30ef0d01f4988a12338ec6ac4bab4ad9868ce6b96e3",
+      "activation": true,
+      "createdAt": "2026-12-11T13:45:18.075Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-11T14:15:16.000Z"
     }
   ]
 }
