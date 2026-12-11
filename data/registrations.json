@@ -3969,6 +3969,23 @@
       "paymentId": "mt_1797025327997_f50c31d667ea3808",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T21:42:09.099Z"
+    },
+    {
+      "id": "d78d53b1-71e0-4790-bad4-994838ec168d",
+      "firstName": "Immaculate",
+      "lastName": "Onyeanusi",
+      "fullName": "Immaculate Onyeanusi",
+      "email": "culatei890@gmail.com",
+      "phone": "+23407030172103",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "ImmaCulat",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$e324ed3b3609e3e64525a7c3366b2c8c$34a75fe191507570dcec5d959972a0e54b83689f2d3586fc9dc0e965395db6535a9e5222b7cdc999964157f8c94c585dc3ae05239e2e1532b528a21ecb05d0fe",
+      "registrationTokenHash": "adc05b55b32e59a0e5117a3693d21fd4f924fd98878b92415aca3907d36c45fb",
+      "status": "pending",
+      "createdAt": "2026-12-11T21:42:31.778Z",
+      "expiresAt": 1797111751778
     }
   ]
 }
