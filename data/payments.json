@@ -1410,6 +1410,36 @@
       "createdAt": "2026-12-11T11:48:04.131Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-11T12:18:03.000Z"
+    },
+    {
+      "id": "mt_1796990198216_5b74fc9866d9cca1",
+      "registrationId": "af4bbf99-cfbc-4886-848a-94c3c712e6ef",
+      "reference": "mt_1796990198216_2fcec9863b",
+      "customerName": "Catherine Stephen",
+      "firstName": "Catherine",
+      "lastName": "Stephen",
+      "email": "princesscathie02@gmail.com",
+      "phone": "+23408100254956",
+      "username": "Solang",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$e4a3ca555dcbbae2694eaa6ecc78fc00$c4c1c84bc81db21a58f6085e82cc5d042cb997a9926d100c51f4c45b6d411b0347699f5724dfd0203aae0ba9bc01d7818dfc36a52a374cbd9cfafd37218df6ab",
+      "packageId": "trial",
+      "amount": 3500,
+      "amountKobo": 350000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "0588345421",
+      "accountName": "MERRY PLC",
+      "bankName": "Paga",
+      "feeKobo": 7000,
+      "netKobo": 343000,
+      "status": "pending",
+      "statusTokenHash": "0b5450acc9398c2507743b13f76deb52b5a946cf39e1b7a131a9fc64f40a656e",
+      "activation": true,
+      "createdAt": "2026-12-11T11:56:39.888Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-11T12:26:39.000Z"
     }
   ]
 }
