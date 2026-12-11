@@ -3529,6 +3529,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T19:10:52.274Z",
       "expiresAt": 1797102652274
+    },
+    {
+      "id": "147e48a8-cf9d-4e52-b2f4-1b5eb0725ef6",
+      "firstName": "Lilian",
+      "lastName": "Ibuchi",
+      "fullName": "Lilian Ibuchi",
+      "email": "lilianibuchi6@gmail.com",
+      "phone": "+23407013118426",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "lilianibuc",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$5103f4077de0d58a83a34b50b64f6816$dd47cf50f1eee022c474486196f8a5712f4ce75faa175ee98ac5e4b7416d803f4b0ae46e3d8328f8e13f36f496bbc89c5aa293e026d89a30e706e7821beafc91",
+      "registrationTokenHash": "997e84340513d153609fcccddce721662627fa893e086cc3d33a447a5bb72025",
+      "status": "pending",
+      "createdAt": "2026-12-11T19:14:56.093Z",
+      "expiresAt": 1797102896093
     }
   ]
 }
