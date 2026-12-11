@@ -2437,6 +2437,36 @@
       "createdAt": "2026-12-11T14:26:24.327Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-11T14:56:24.000Z"
+    },
+    {
+      "id": "mt_1796999959924_4c6063677f3550d8",
+      "registrationId": "7d75c5eb-d077-41c6-8797-5a1e24abc9b4",
+      "reference": "mt_1796999959924_ccf156db9e",
+      "customerName": "Akerele Opeyemi",
+      "firstName": "Akerele",
+      "lastName": "Opeyemi",
+      "email": "opeyemiakerele200@gmail.com",
+      "phone": "+23409044557822",
+      "username": "opeyemiake",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$20ea6efa9225153d7fe107ea749b1799$6b88e32f86db94425423eedf056501e75dffd81a292dc9638529da9d9bd82749e827a0fce90f1dec4b94b6bae5fb11b69ad42f2d5c56043f5d82687fec9a3ae5",
+      "packageId": "trial",
+      "amount": 3500,
+      "amountKobo": 350000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "3093934708",
+      "accountName": "MERRY PLC",
+      "bankName": "Paga",
+      "feeKobo": 7000,
+      "netKobo": 343000,
+      "status": "pending",
+      "statusTokenHash": "be2804586eda83e93b1732932c5e8b0864fdf3a21d3b4931b561a5c6655f1c84",
+      "activation": true,
+      "createdAt": "2026-12-11T14:39:21.574Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-11T15:09:20.000Z"
     }
   ]
 }
