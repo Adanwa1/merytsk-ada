@@ -1854,6 +1854,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T13:15:46.357Z",
       "expiresAt": 1797081346357
+    },
+    {
+      "id": "e1ec4ce0-26a8-4884-b747-0eb713f93f1b",
+      "firstName": "Chiamaka",
+      "lastName": "Ileboh",
+      "fullName": "Chiamaka Ileboh",
+      "email": "ilebohchiamaka54@gmail.com",
+      "phone": "+23407034988992",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Golden",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$c68f13c154412b15f6c23532eef8be9a$2d577f71a302ea31f739ba5189a34f73c37eccebd11f63bf8ed120f6aea37b5529d3f357b592adee416efb9a0ea5899ed74dfb8084043153074c6e8f053b08fa",
+      "registrationTokenHash": "264ffce28144f43447f2e5f3355d0e3d4153e83c37dedea257b50fb3e11f4c96",
+      "status": "pending",
+      "createdAt": "2026-12-11T13:17:25.809Z",
+      "expiresAt": 1797081445809
     }
   ]
 }
