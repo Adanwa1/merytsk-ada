@@ -1415,6 +1415,23 @@
       "paymentId": "mt_1796990479631_272f7f7cb6190c57",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T12:01:21.058Z"
+    },
+    {
+      "id": "ed5e88e5-5c80-43b4-9b36-730231459cb3",
+      "firstName": "Adedigba",
+      "lastName": "David",
+      "fullName": "Adedigba David",
+      "email": "davidabiodunadedigba@gmail.com",
+      "phone": "+23409063952603",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Assurance3",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$1fc8d4dc1bc0ab1a6af0298e9af777ac$1b24c2fd26c839cbd739992e3447ae59e254fffd1cc4d1e012a432ac2527f4ad2cb879451635d8404c07c5b909e4405928e5e500acf9148bb7ca17a8e4207bca",
+      "registrationTokenHash": "74e0f078c47c935134648176e094cfb0a8fcf2c600282ad543f60c451954d29c",
+      "status": "pending",
+      "createdAt": "2026-12-11T12:03:35.041Z",
+      "expiresAt": 1797077015041
     }
   ]
 }
