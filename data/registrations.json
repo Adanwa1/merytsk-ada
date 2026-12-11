@@ -1280,6 +1280,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T11:37:57.120Z",
       "expiresAt": 1797075477120
+    },
+    {
+      "id": "38d8ab0d-93e8-4f4b-942e-cfffa42c615b",
+      "firstName": "Ruth",
+      "lastName": "Ada",
+      "fullName": "Ruth Ada",
+      "email": "adar02456@gmail.com",
+      "phone": "+23408135684841",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "ugboma",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$446f7e32f3d89bcd9eed3ba5882b2a77$03d59399c29f7e5e09865b68510bd740e7b0ce41ee92a52aa5f11662ed5a6bf2fbe5fb366d634e900a077a3af18436c7df4f5895eeccc71eaf7a23bf0df6d773",
+      "registrationTokenHash": "cd37c3d775d4cf0b8f22be5cff534dd2c588fd0ecd529ffdc6298072787f77f2",
+      "status": "pending",
+      "createdAt": "2026-12-11T11:41:11.228Z",
+      "expiresAt": 1797075671228
     }
   ]
 }
