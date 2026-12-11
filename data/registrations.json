@@ -1605,6 +1605,23 @@
       "paymentId": "mt_1796992274695_8ecec9f054427d1c",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T12:31:18.426Z"
+    },
+    {
+      "id": "92e0dde5-9f06-45d4-b5c4-f2a9bc8d06d5",
+      "firstName": "Ezinne",
+      "lastName": "Obiakor",
+      "fullName": "Ezinne Obiakor",
+      "email": "believeenergysupply@gmail.com",
+      "phone": "+23407071562992",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Ezinne",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$b6222337659880cb73e0b41b390d8109$986202a7742ebae3b027c0eaac3e6d228506517c4f50ec828f66dbae92c517050c0fcfda7459be1875fc6bcded698e34d6d6f9c6807a1f25f27ee3a8fc757ccc",
+      "registrationTokenHash": "ffd3991ae31c1d150b3a55adc507c5fabb79bab146b4603cf3328a554a3c00b3",
+      "status": "pending",
+      "createdAt": "2026-12-11T12:38:38.518Z",
+      "expiresAt": 1797079118518
     }
   ]
 }
