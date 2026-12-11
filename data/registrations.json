@@ -1474,6 +1474,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T12:18:01.502Z",
       "expiresAt": 1797077881502
+    },
+    {
+      "id": "34ac3b96-a53c-4c0e-8c95-e3a2b5d9b2e9",
+      "firstName": "Roheemat",
+      "lastName": "Tolulope",
+      "fullName": "Roheemat Tolulope",
+      "email": "toluloperoheemat@gmail.com",
+      "phone": "+23409167250713",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "tolulope12",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$71ca6df6bdb4609307cdb8b4eaaa7dfc$5186610f5646c9834abbe434afad4062074223ca7f9135156525bfdd67ceb5e9cdacde871b55ed480eef9f1c84f9d7b80916f79932e54a747f1d48887a95962a",
+      "registrationTokenHash": "9c003e6bd8cae72e3d43b52a4359b348cfa4269799bd11b0b4ee25077ec4b695",
+      "status": "pending",
+      "createdAt": "2026-12-11T12:18:04.529Z",
+      "expiresAt": 1797077884529
     }
   ]
 }
