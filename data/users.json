@@ -279,6 +279,26 @@
       "referredBy": "Anniebless",
       "createdAt": "2026-12-11T20:17:54.745Z",
       "activatedAt": "2026-12-11T20:28:29.690Z"
+    },
+    {
+      "id": "mt_user_1797028427770_dfa39d2a22a9",
+      "firstName": "Uche",
+      "lastName": "Njideka",
+      "fullName": "Uche Njideka",
+      "name": "Uche Njideka",
+      "email": "uchenjidekaluccia@gmail.com",
+      "phone": "+23409064843045",
+      "username": "Luccia",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$e555d52c17eddb9e3dd1e81cf78316b2$851281e739ec2bb05c272df25832820306687a50d6eeb6b2a56a9d2ee7aadb3aadb895fec5669869c876bc67938f15ce27c18c856be5dabbbbb6c84d22078901",
+      "packageId": "creator",
+      "activationAmount": 20500,
+      "status": "active",
+      "paymentId": "mt_1797028146548_fc33b10eab766feb",
+      "referredBy": "Anniebless",
+      "createdAt": "2026-12-11T22:29:01.530Z",
+      "activatedAt": "2026-12-11T22:33:47.770Z"
     }
   ]
 }
