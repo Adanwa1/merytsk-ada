@@ -2250,6 +2250,23 @@
       "paymentId": "mt_1796999183301_99d983835a9a3d4e",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T14:26:24.327Z"
+    },
+    {
+      "id": "05bc5392-b164-49f1-9892-4a5e3906c592",
+      "firstName": "Semekornawo",
+      "lastName": "Bella",
+      "fullName": "Semekornawo Bella",
+      "email": "semekornawobella@gmail.com",
+      "phone": "+233233595719280",
+      "country": "Ghana",
+      "countryCode": "+233",
+      "username": "bella",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$5565b62e458624017e9fc8b46ba9a2e8$9aa1f8cef652991ac719c2286d4d7ebc18530700220978576a4af2ba38012db1494f8d3866b2ef4c17fb58d87d4ee9743b8ae1313cceb9d0f74d4b0991374d89",
+      "registrationTokenHash": "2203eda5a31f957d585a0366f6a4a3bf4fd9536f6b65bcf69884c01155f85dd8",
+      "status": "pending",
+      "createdAt": "2026-12-11T14:30:05.446Z",
+      "expiresAt": 1797085805446
     }
   ]
 }
