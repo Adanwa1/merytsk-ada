@@ -3402,6 +3402,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T18:53:28.401Z",
       "expiresAt": 1797101608401
+    },
+    {
+      "id": "6518e4a4-889b-467d-be7d-d3293c1c4230",
+      "firstName": "Daberechi",
+      "lastName": "Emmanuel",
+      "fullName": "Daberechi Emmanuel",
+      "email": "daberechiemmanuel119@gmail.com",
+      "phone": "+23408084234003",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Cedaero",
+      "referredBy": "Cicitelle",
+      "passwordHash": "scrypt$9171e74be96c4b482f044de2b921985e$ba663a4479a0fa34dc4ad6dfef9861c53435b2eabb3f2aa3705f7d73c1f358187d1ad9512037dfc78030a10bfa526f1b70ed9b47d6ea0d9bd4d7037ac3f3bd13",
+      "registrationTokenHash": "195c1e60294fc2e6c25c360547c7072702512317074bd79c17065dd3de0f7148",
+      "status": "pending",
+      "createdAt": "2026-12-11T18:53:58.585Z",
+      "expiresAt": 1797101638585
     }
   ]
 }
