@@ -657,6 +657,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T10:44:51.544Z",
       "expiresAt": 1797072291544
+    },
+    {
+      "id": "77de6d8d-6805-428b-aac5-e3485cf06375",
+      "firstName": "Joy",
+      "lastName": "Smart",
+      "fullName": "Joy Smart",
+      "email": "joysmat2009@gmail.com",
+      "phone": "+23409034145316",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "joy",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$91b2c87f0965557b3cfebeb39155422e$780cf5779d6cbffe24817ed131f3d5611e9f095a6cfebab3642f2593cbab34865e096077f70fb0727b1ec8a079a3774fbe90c7402a3ea0bae1e92b4caea53d34",
+      "registrationTokenHash": "12c1dd55013fef53d23b46e448568d50a969e012222119abe9b851d423fcc3db",
+      "status": "pending",
+      "createdAt": "2026-12-11T10:45:10.074Z",
+      "expiresAt": 1797072310074
     }
   ]
 }
