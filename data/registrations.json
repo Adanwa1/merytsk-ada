@@ -3436,6 +3436,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T19:00:12.802Z",
       "expiresAt": 1797102012802
+    },
+    {
+      "id": "3bb08574-200a-4548-b118-48bacee7f552",
+      "firstName": "Deborah",
+      "lastName": "Ndukwo Emeaba",
+      "fullName": "Deborah Ndukwo Emeaba",
+      "email": "ndukwodeborah8@gmail.com",
+      "phone": "+23409134985326",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Hannah17",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$df951abcafa8d9baee024cc447f72ce9$f0bdfe7244a46cfcff3b043f76f8abd14bd32243eae106aef49d91e46b480c2b5af3dd95152c1a984f17847e490a9607563440420b968ef6304bcaa99e1c3cff",
+      "registrationTokenHash": "f3f00d243ecb0c648f35c4a373352fb00a43c69b9d3aa4a88fced9df94b91e26",
+      "status": "pending",
+      "createdAt": "2026-12-11T19:00:26.120Z",
+      "expiresAt": 1797102026120
     }
   ]
 }
