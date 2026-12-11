@@ -2672,6 +2672,23 @@
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T15:19:59.738Z",
       "activatedAt": "2026-12-11T15:21:01.360Z"
+    },
+    {
+      "id": "6c64624b-13e7-4fd6-8465-f8828d267979",
+      "firstName": "Roselyn",
+      "lastName": "Ayomikun",
+      "fullName": "Roselyn Ayomikun",
+      "email": "ojoroselynayomikun@gmail.com",
+      "phone": "+23408131120193",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "roselyn",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$0b9d2a74787114d3424d9790946c3541$2362c76b1da1381346357daf247aeb67977d9135eda5ba9a60afe2eef7e3d9a83b024c2b9ef050c3b659039a8282a880d1b4902de09a4b533a2a8a54b1ea2df6",
+      "registrationTokenHash": "1d7a45188c34509d3606a61f3bcb78a7399d1fe072782104be782866414fa765",
+      "status": "pending",
+      "createdAt": "2026-12-11T15:24:41.457Z",
+      "expiresAt": 1797089081457
     }
   ]
 }
