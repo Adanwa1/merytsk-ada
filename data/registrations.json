@@ -868,6 +868,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T10:59:07.805Z",
       "expiresAt": 1797073147805
+    },
+    {
+      "id": "80b304f1-ada0-49b5-b4b9-dca05eb3c72d",
+      "firstName": "Glory",
+      "lastName": "Osilama",
+      "fullName": "Glory Osilama",
+      "email": "gloryosilama3@gmail.com",
+      "phone": "+23409077875003",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Glory01",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$b212bf488eeb01c3b083a807f5766f5b$9daad5f7323a4ffdda2a27da8e1b7c2c22e3b41c73862c9d7b36de16aa7b77e156a8f9e214251f8369c117a89e0768faf7264d07b28810988ca8bb8a9f8dbc35",
+      "registrationTokenHash": "76e0faa5a086b5d85fda9f9bb7bb72f6444915367d4bf868ad5ae15b6aae494e",
+      "status": "pending",
+      "createdAt": "2026-12-11T11:02:22.370Z",
+      "expiresAt": 1797073342370
     }
   ]
 }
