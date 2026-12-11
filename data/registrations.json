@@ -1964,6 +1964,23 @@
       "paymentId": "mt_1796995555492_350a3e24e05980d4",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T13:25:57.644Z"
+    },
+    {
+      "id": "7c47394b-9302-4cc8-b991-ad24ecdb614b",
+      "firstName": "Sahura",
+      "lastName": "Adamu",
+      "fullName": "Sahura Adamu",
+      "email": "adamusahuraonowa2023@gmail.com",
+      "phone": "+23409027270018",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "sam",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$c96c8b993bbf718f6f2c5033851a9796$f2389d94f96ddd6257b786374ef8cab02e1cb93a1b18bfe3869aee434e6ec9f09ba7282b973913546259faab201e2768c00038ebea1f2fdc7b1cdd736e264edd",
+      "registrationTokenHash": "6dee5291f66454ad35ce8a6ae97874a6593785892d776316098c5d01b5a776c5",
+      "status": "pending",
+      "createdAt": "2026-12-11T13:31:19.836Z",
+      "expiresAt": 1797082279836
     }
   ]
 }
