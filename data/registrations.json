@@ -2998,6 +2998,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T17:21:35.987Z",
       "expiresAt": 1797096095987
+    },
+    {
+      "id": "2a4f1382-78f9-43f9-b1e0-bb4fcfab1c6b",
+      "firstName": "Memunat",
+      "lastName": "Muhammed",
+      "fullName": "Memunat Muhammed",
+      "email": "mamunatmuhammed400@gmail.com",
+      "phone": "+23408168326638",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "memunat",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$e4fa548f4186ab93a47d68c061ee79a5$ad1f5b24427cd2b811d98b8430e332e27f2566b8c749da0dc06c258611672c45b620bb915509f77df39730ffba9c8e7630d9c11eb13ffa481a0abef6a7cc1134",
+      "registrationTokenHash": "0e68b4648ac0765576c8b22ba7c0e12de58e25a88b45febd32008e905e5f5985",
+      "status": "pending",
+      "createdAt": "2026-12-11T17:26:24.552Z",
+      "expiresAt": 1797096384552
     }
   ]
 }
