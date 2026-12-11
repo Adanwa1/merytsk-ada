@@ -2305,6 +2305,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T14:39:49.350Z",
       "expiresAt": 1797086389350
+    },
+    {
+      "id": "b879091c-52c8-442a-b244-f75bfcb09e55",
+      "firstName": "Timi",
+      "lastName": "Newman",
+      "fullName": "Timi Newman",
+      "email": "timinewman35@gmail.com",
+      "phone": "+23407044714435",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Timinewman",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$22a9e896198ea8ac85022658cd3bf999$23f3652ef09071eb2325dc98baf2e33e7f1fce6601d32f2715f6a324241eb3923549b6147cb26083f9096ab948a1f7972a7b1ab643afe18171f41401f15de900",
+      "registrationTokenHash": "b475d53ea3715bc5c4b324f174aa629ea5c1a14cb8b52e2e042b6a6d7a9b04fb",
+      "status": "pending",
+      "createdAt": "2026-12-11T14:40:01.758Z",
+      "expiresAt": 1797086401758
     }
   ]
 }
