@@ -885,6 +885,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T11:02:22.370Z",
       "expiresAt": 1797073342370
+    },
+    {
+      "id": "2deb8cbd-2a4d-4143-8a49-ff496898e8f5",
+      "firstName": "Chinaza",
+      "lastName": "Favour",
+      "fullName": "Chinaza Favour",
+      "email": "chinazafavour888999@gmail.com",
+      "phone": "+23409137905980",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "nazzypinky",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$288be6eb911721bb5766b09dc4e12a15$2773d12421ac9ead4333092b12c0886ff31306c1993a03d16e568ac04a80d0285c9b2f3b242fddb6dd9793afde941d57023dd769a97ee50fa4b3cbcd846e5f03",
+      "registrationTokenHash": "8e9def708b38c6512fdef09256be8df87408f3f332fd9ef9d7fdbe1954f608e4",
+      "status": "pending",
+      "createdAt": "2026-12-11T11:08:56.284Z",
+      "expiresAt": 1797073736284
     }
   ]
 }
