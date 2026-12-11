@@ -13,6 +13,19 @@
       "status": "Approved",
       "createdAt": "2026-12-10T20:41:02.669Z",
       "processedAt": "2026-12-10T20:41:56.352Z"
+    },
+    {
+      "id": "MTP_1796988486941_db962d1f",
+      "email": "anitaosueke9@gmail.com",
+      "username": "Anniebless",
+      "fullName": "Osueke Ada",
+      "profileImage": "",
+      "amount": 14625,
+      "bank": "Guaranty Trust Bank",
+      "accountNumber": "0229996233",
+      "accountName": "Osueke Anita Ada",
+      "status": "Pending",
+      "createdAt": "2026-12-11T11:28:06.941Z"
     }
   ]
 }
