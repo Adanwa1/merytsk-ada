@@ -1122,6 +1122,23 @@
       "paymentId": "mt_1796988077137_c772735f9009f3f5",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T11:21:18.359Z"
+    },
+    {
+      "id": "720817d6-482d-4935-bc3b-bc26f33ebc47",
+      "firstName": "Airende",
+      "lastName": "Samuel",
+      "fullName": "Airende Samuel",
+      "email": "samuelairende489@gmail.com",
+      "phone": "+23408067361286",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Samuel",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$0a547d4298eb2bcb3f55361d9a2768c6$b6fb741226344606d3c624404dce2a62638c474da3063011123d3cfe5b7fe4fea832bbb92df993c604f7f97660afd62b82df1eecf430602721f6ee75f657f83a",
+      "registrationTokenHash": "1552abd8e3d0af32cda4eb04552333c20ff3e9ae2c99c9a64b1aaf01169b40be",
+      "status": "pending",
+      "createdAt": "2026-12-11T11:23:21.337Z",
+      "expiresAt": 1797074601337
     }
   ]
 }
