@@ -796,6 +796,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T10:53:04.929Z",
       "expiresAt": 1797072784929
+    },
+    {
+      "id": "555677da-c1d8-4283-80d8-d0d733923d67",
+      "firstName": "Rosemary",
+      "lastName": "Ezinne",
+      "fullName": "Rosemary Ezinne",
+      "email": "rosemaryezinne427@gmail.com",
+      "phone": "+23407010042981",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Rosemimi",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$fadaaa99b7506131e63f4ab4f6d837a8$6dfd266804ad5d118cfb9e808daa18a7954a90582958e0d008b3f3f4456608da7617bc159e77701355fa2cca20370a02627fa9013fc1bb4f72b9cf9a9047ff2b",
+      "registrationTokenHash": "32631c4207287b3a217b31231707b5b5bf2b0f4a2598834b15883710c2f75574",
+      "status": "pending",
+      "createdAt": "2026-12-11T10:53:56.917Z",
+      "expiresAt": 1797072836917
     }
   ]
 }
