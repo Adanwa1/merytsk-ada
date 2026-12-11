@@ -3474,6 +3474,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T19:01:01.400Z",
       "expiresAt": 1797102061400
+    },
+    {
+      "id": "72398856-d9fb-483d-976d-ca1efe432ae8",
+      "firstName": "Zain",
+      "lastName": "Adamu",
+      "fullName": "Zain Adamu",
+      "email": "zainabamg@gmail.com",
+      "phone": "+23409060908218",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "zeebby",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$3577fb5f9466b8ca053734320fa3f757$4ce5346286b3ee63ffea3fc63d404885e3d03a1e281f59576dc298829a035f8c922188f432e1dd039aefd14fffb8428b135d7c7df5271731137d650cd15f7b09",
+      "registrationTokenHash": "fb048fa6e0598a812e621fd05e77cc8fce9c4b320886d44ec675858c62d38098",
+      "status": "pending",
+      "createdAt": "2026-12-11T19:02:48.729Z",
+      "expiresAt": 1797102168729
     }
   ]
 }
