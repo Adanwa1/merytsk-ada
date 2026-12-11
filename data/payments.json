@@ -1098,6 +1098,36 @@
       "createdAt": "2026-12-11T11:18:27.644Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-11T11:48:26.000Z"
+    },
+    {
+      "id": "mt_1796988077137_c772735f9009f3f5",
+      "registrationId": "bedbfe0e-42ad-46d3-b149-cf5aa7cef704",
+      "reference": "mt_1796988077137_45f0cb6d66",
+      "customerName": "Nengi Tarifanyo",
+      "firstName": "Nengi",
+      "lastName": "Tarifanyo",
+      "email": "tarifanyonengi@gmail.com",
+      "phone": "+23407042873306",
+      "username": "tari23",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$c8a4e88990ff62eee4c04b58788f1cd1$6f7e7ff15becb60e0f7865032af2d0683b69bb983db722a1ce92365ed95cba8e2b339e64ed7277e714240e9a0dac9a78670578b6648827ba61ef5ba5f6021471",
+      "packageId": "creator",
+      "amount": 20500,
+      "amountKobo": 2050000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "1180545921",
+      "accountName": "MERRY PLC",
+      "bankName": "Paga",
+      "feeKobo": 40000,
+      "netKobo": 2010000,
+      "status": "pending",
+      "statusTokenHash": "054f586a22cd28a5bb7cc302b4014c1c80464f76d961d1f4f4cf3248ff19cf82",
+      "activation": true,
+      "createdAt": "2026-12-11T11:21:18.359Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-11T11:51:18.000Z"
     }
   ]
 }
