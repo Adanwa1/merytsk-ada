@@ -99,6 +99,26 @@
       "referredBy": "Anniebless",
       "createdAt": "2026-12-10T20:30:18.000Z",
       "activatedAt": "2026-12-10T20:32:28.904Z"
+    },
+    {
+      "id": "mt_user_1796984606621_395aea53d68d",
+      "firstName": "Kor",
+      "lastName": "Agatha",
+      "fullName": "Kor Agatha",
+      "name": "Kor Agatha",
+      "email": "agathakor83@gmail.com",
+      "phone": "+23408133054604",
+      "username": "Pesh123",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$ffbbbb61bf91f71a46146cca0051081a$5f570c848a3d126199def2a1026d4233a4236c11619d0e6c8293858a2cb03eab93801ce324186ab4524483d8b70b4bb945433c40f0546ecd7d9b354877fb4514",
+      "packageId": "master",
+      "activationAmount": 15500,
+      "status": "active",
+      "paymentId": "mt_1796984468534_8ff68e81efe0a4e2",
+      "referredBy": "Anniebless",
+      "createdAt": "2026-12-11T10:20:37.576Z",
+      "activatedAt": "2026-12-11T10:23:26.621Z"
     }
   ]
 }
