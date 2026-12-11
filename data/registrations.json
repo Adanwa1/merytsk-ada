@@ -2041,9 +2041,13 @@
       "referredBy": "Anniebless",
       "passwordHash": "scrypt$d384398741fc39da1f0e70ae0ae5db16$85b409536105c003adc25aa4506af77df632bcfc8f42d2b69f223948003c6f9273d795a60685924c8c35fe6e88cce99ee2addbce9e25c40357d75c7c9aa78491",
       "registrationTokenHash": "faf9188af491ecdf410831c712ca7d5238317143efe24de4f751b1884414befd",
-      "status": "pending",
+      "status": "checkout_created",
       "createdAt": "2026-12-11T13:40:26.124Z",
-      "expiresAt": 1797082826124
+      "expiresAt": 1797082826124,
+      "selectedPackage": "novice",
+      "paymentId": "mt_1796996514083_ff19db3a5297a424",
+      "paymentMethod": "dynamic_paga",
+      "updatedAt": "2026-12-11T13:41:56.182Z"
     }
   ]
 }
