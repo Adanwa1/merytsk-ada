@@ -3992,12 +3992,13 @@
       "bankName": "Paga",
       "feeKobo": 40000,
       "netKobo": 2010000,
-      "status": "pending",
+      "status": "superseded",
       "statusTokenHash": "303971cda32a11c2118312a155ce9ff01c9c3040573166c2e934db641ba499b8",
       "activation": true,
       "createdAt": "2026-12-11T17:47:05.331Z",
       "processedAt": null,
-      "activationExpiresAt": "2026-12-11T18:17:05.000Z"
+      "activationExpiresAt": "2026-12-11T18:17:05.000Z",
+      "supersededAt": "2026-12-11T21:20:11.038Z"
     },
     {
       "id": "mt_1797011825483_ffd00dc08e3c3bad",
@@ -4918,6 +4919,36 @@
       "createdAt": "2026-12-11T20:50:05.380Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-11T21:20:05.000Z"
+    },
+    {
+      "id": "mt_1797024009809_91601d990ee608a2",
+      "registrationId": "c98b0874-e7f1-48b6-b471-011124d2bff3",
+      "reference": "mt_1797024009809_d4f3b84a11",
+      "customerName": "Eniye Blessing",
+      "firstName": "Eniye",
+      "lastName": "Blessing",
+      "email": "eniyeharris@gmail.com",
+      "phone": "+23408167687611",
+      "username": "Eniye",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$ce5f7dd42cf600dfb2dd48760d68aabc$2040d684dea5c5d16524d8e1b1fcddc9b0f1b3efe7baf3f1ca197d3a5374b5c607c47b270b78b5507bbfbaf38479485a74e60c7d557251eee7c2efaa71aa8987",
+      "packageId": "trial",
+      "amount": 3500,
+      "amountKobo": 350000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "2297208859",
+      "accountName": "MERRY PLC",
+      "bankName": "Paga",
+      "feeKobo": 7000,
+      "netKobo": 343000,
+      "status": "pending",
+      "statusTokenHash": "e70863a6594c5c27fad8c71244d022e233c2a33eb9a2cbba8bbcea5af2fd11c7",
+      "activation": true,
+      "createdAt": "2026-12-11T21:20:11.038Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-11T21:50:10.000Z"
     }
   ]
 }
