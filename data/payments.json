@@ -5010,6 +5010,36 @@
       "createdAt": "2026-12-11T21:43:08.183Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-11T22:13:07.000Z"
+    },
+    {
+      "id": "mt_1797025401570_396fb9afd1501724",
+      "registrationId": "d78d53b1-71e0-4790-bad4-994838ec168d",
+      "reference": "mt_1797025401570_f8fae64322",
+      "customerName": "Immaculate Onyeanusi",
+      "firstName": "Immaculate",
+      "lastName": "Onyeanusi",
+      "email": "culatei890@gmail.com",
+      "phone": "+23407030172103",
+      "username": "ImmaCulat",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$e324ed3b3609e3e64525a7c3366b2c8c$34a75fe191507570dcec5d959972a0e54b83689f2d3586fc9dc0e965395db6535a9e5222b7cdc999964157f8c94c585dc3ae05239e2e1532b528a21ecb05d0fe",
+      "packageId": "trial",
+      "amount": 3500,
+      "amountKobo": 350000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "0094767982",
+      "accountName": "MERRY PLC",
+      "bankName": "Paga",
+      "feeKobo": 7000,
+      "netKobo": 343000,
+      "status": "pending",
+      "statusTokenHash": "937e8fc4dd32f556f0e86c058697cc67d045cc0970ef10865b3a7e625bc84b12",
+      "activation": true,
+      "createdAt": "2026-12-11T21:43:22.606Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-11T22:13:22.000Z"
     }
   ]
 }
