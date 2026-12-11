@@ -179,6 +179,26 @@
       "referredBy": "Anniebless",
       "createdAt": "2026-12-11T11:14:44.236Z",
       "activatedAt": "2026-12-11T11:32:20.727Z"
+    },
+    {
+      "id": "mt_user_1796992224944_f1b4a997d435",
+      "firstName": "Glory",
+      "lastName": "Osilama",
+      "fullName": "Glory Osilama",
+      "name": "Glory Osilama",
+      "email": "gloryosilama3@gmail.com",
+      "phone": "+23409077875003",
+      "username": "Glory01",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$b212bf488eeb01c3b083a807f5766f5b$9daad5f7323a4ffdda2a27da8e1b7c2c22e3b41c73862c9d7b36de16aa7b77e156a8f9e214251f8369c117a89e0768faf7264d07b28810988ca8bb8a9f8dbc35",
+      "packageId": "master",
+      "activationAmount": 15500,
+      "status": "active",
+      "paymentId": "mt_1796992156991_16cbc203cbf5ce83",
+      "referredBy": "Anniebless",
+      "createdAt": "2026-12-11T11:02:22.370Z",
+      "activatedAt": "2026-12-11T12:30:24.944Z"
     }
   ]
 }
