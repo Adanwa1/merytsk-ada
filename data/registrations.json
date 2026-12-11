@@ -834,6 +834,23 @@
       "paymentId": "mt_1796986566485_f5be9b3cdf69de08",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T10:56:07.646Z"
+    },
+    {
+      "id": "cf690fcc-86b7-49ca-9447-5a28d2b1475f",
+      "firstName": "Ola",
+      "lastName": "Mide",
+      "fullName": "Ola Mide",
+      "email": "jamiukemi76@gmail.com",
+      "phone": "+23407031348791",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "ola",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$e49f00a224a6d3c7cb705d63ed9f0a04$a88a1365492e08bfa2a3b1bdaffd5845d7cd81b03b24bcd39372f7e7f191a184090201a9a1d13b2ff6573da877f12b859256158db74a33979b556357e8643886",
+      "registrationTokenHash": "5c34c0475bc2a725fcaa6ea3c7b2f38ccdf47932b13655ceefbebbbae3c49fc2",
+      "status": "pending",
+      "createdAt": "2026-12-11T10:57:21.502Z",
+      "expiresAt": 1797073041502
     }
   ]
 }
