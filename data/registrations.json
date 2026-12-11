@@ -1579,6 +1579,23 @@
       "paymentId": "mt_1796991913781_747a89ad395bcee2",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T12:25:14.876Z"
+    },
+    {
+      "id": "4f53716c-1b40-4dd2-b151-b5ed8d5fa7bb",
+      "firstName": "Ibrahim",
+      "lastName": "Quduz",
+      "fullName": "Ibrahim Quduz",
+      "email": "idamilola827@gmail.com",
+      "phone": "+23408128519232",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Olalankan",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$738ebe51620826bdc6233ed9ba428536$5367b2103d39ad8ca510b3779a13fe94045838d103f44d7d93771800860b168ef17d365d975fad07bbcb93843d27313d24bbe459666dfe22697af8ab363ff4de",
+      "registrationTokenHash": "814524571c06727cd2e64a86c8e0f04454f0f8b5d5a7bd3b24f8704e91556adb",
+      "status": "pending",
+      "createdAt": "2026-12-11T12:25:58.887Z",
+      "expiresAt": 1797078358887
     }
   ]
 }
