@@ -1432,6 +1432,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T12:03:35.041Z",
       "expiresAt": 1797077015041
+    },
+    {
+      "id": "b4b6ce50-5c1e-4b82-8a18-dea87c0c5be1",
+      "firstName": "Emem",
+      "lastName": "Solomon",
+      "fullName": "Emem Solomon",
+      "email": "emmy33514@gmail.com",
+      "phone": "+23409063489184",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Eminem",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$4566a0638baf1f55bfd226033a879a19$4c28891732a1ee5c9448c7e1110ba58f5046066cce3801710fa3b9c9ff9e5aa89122b0bf120ff578469771610e8c84275d23fd4c50a5776c7238abeaa789484c",
+      "registrationTokenHash": "c6226c9564087c31f209cdea7337c91f6993754fb2a9d482581c545c66b25033",
+      "status": "pending",
+      "createdAt": "2026-12-11T12:03:55.558Z",
+      "expiresAt": 1797077035558
     }
   ]
 }
