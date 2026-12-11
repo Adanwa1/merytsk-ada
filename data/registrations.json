@@ -224,6 +224,23 @@
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-10T20:30:25.207Z",
       "activatedAt": "2026-12-10T20:32:28.904Z"
+    },
+    {
+      "id": "79aa36ab-55cf-412d-9c4c-1585e62f2dfd",
+      "firstName": "Victory",
+      "lastName": "omereji",
+      "fullName": "Victory omereji",
+      "email": "omerejivictory2008@gmail.com",
+      "phone": "+23409164631465",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "vee2008",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$283b4bdae1696f9f90c93718f48fe21a$f64f06e2cfedc1ae49d02b998114096167cf8f89662b285e2d5ee27f70e710fd4adec30fa77dcebf4d752d23c30d34cb99efd231f263f453f3fde574e413f06f",
+      "registrationTokenHash": "8588e217f7ffe073945a3a64bbedad6ba07e1c417fda5cfa36f431e6a3547f19",
+      "status": "pending",
+      "createdAt": "2026-12-11T09:40:53.106Z",
+      "expiresAt": 1797068453106
     }
   ]
 }
