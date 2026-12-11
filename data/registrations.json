@@ -2977,6 +2977,23 @@
       "paymentId": "mt_1797009599324_791308e9286a9fe7",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T17:20:00.507Z"
+    },
+    {
+      "id": "e6f6a07d-0d9c-4610-b86c-6a26c579e3b5",
+      "firstName": "Kosi",
+      "lastName": "Chukwunyelu",
+      "fullName": "Kosi Chukwunyelu",
+      "email": "manonismybaby@gmail.com",
+      "phone": "+23409033296774",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "jennifer12",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$2f2fb617b5225155b2629174b90a1485$33fc9f196e5729a048bd6fb1d2aef2c702ca80acb75334e0975e89e34dbcae253ccfe20f5a5468436d7726ae8e641e59792c9b77afb84bffb35bf1f229597b01",
+      "registrationTokenHash": "e18b3b288659ac3017fba6dafc2d313eb76dad541935967afb75e4338e66bd49",
+      "status": "pending",
+      "createdAt": "2026-12-11T17:21:35.987Z",
+      "expiresAt": 1797096095987
     }
   ]
 }
