@@ -2377,6 +2377,36 @@
       "createdAt": "2026-12-11T14:15:29.802Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-11T14:45:29.000Z"
+    },
+    {
+      "id": "mt_1796998535086_22adb645129801ae",
+      "registrationId": "a984962e-0f1c-4a51-a937-d249c513483c",
+      "reference": "mt_1796998535086_bf77cea202",
+      "customerName": "Benita Brian",
+      "firstName": "Benita",
+      "lastName": "Brian",
+      "email": "benitaokorie93@gmail.com",
+      "phone": "+23409113662104",
+      "username": "Gold",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$2bbdea7a29236692317ad304e49a16b0$46e028acba11ea760a23a407767438bab4edf34de3a6c1d9837ac4c000f05ac55136ffa2cc84cff53da4f3dee17a72fc4a349e356595c06d092fc3d21f9dabab",
+      "packageId": "trial",
+      "amount": 3500,
+      "amountKobo": 350000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "3083179889",
+      "accountName": "MERRY PLC",
+      "bankName": "Paga",
+      "feeKobo": 7000,
+      "netKobo": 343000,
+      "status": "pending",
+      "statusTokenHash": "6eb9d3dc6a45ce247e96c4401cd4a13c02caf8fec347c68ea6a0e831ce03557d",
+      "activation": true,
+      "createdAt": "2026-12-11T14:15:36.270Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-11T14:45:36.000Z"
     }
   ]
 }
