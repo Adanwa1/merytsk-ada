@@ -2570,6 +2570,23 @@
       "paymentId": "mt_1797001804114_1de2459107b87937",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T15:10:05.701Z"
+    },
+    {
+      "id": "8ed8f867-15c8-4fa2-9a00-11100f8ae909",
+      "firstName": "Christabel",
+      "lastName": "Sunday",
+      "fullName": "Christabel Sunday",
+      "email": "mhiztrabl@gmail.com",
+      "phone": "+23409127262546",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "bella01",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$226948647ee1bcde984bf00d7341cf74$33da82d6d8ca32f99b4d1579719908ea829df3f4b7ccaa6a085d803f3554b6a55c6dfe9446db5b300d53cdf5c47df90c486fb9ffe8f710c0b6757ee4d111896b",
+      "registrationTokenHash": "2aacb9725ac0e5cdb3245468130819b19e31ce57cf296b0bd52308540425bc95",
+      "status": "pending",
+      "createdAt": "2026-12-11T15:10:40.374Z",
+      "expiresAt": 1797088240374
     }
   ]
 }
