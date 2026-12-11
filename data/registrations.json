@@ -3242,6 +3242,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T17:41:34.533Z",
       "expiresAt": 1797097294533
+    },
+    {
+      "id": "75916123-8681-4e61-80be-c096a3e33e75",
+      "firstName": "Uruone",
+      "lastName": "Sofiner",
+      "fullName": "Uruone Sofiner",
+      "email": "sofineruruone@gmail.com",
+      "phone": "+23407040758429",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Sophia1996",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$fbee31c8b374e46866f274e79fff6be9$b03363d57e6fd864f6c3df7479f39a66f2c7884e92f8f73fd00b1c6cafdc1884013fdce51a1a44161b6a70b871e523b2b972b4795ddf87d4939a8e24a96e48d4",
+      "registrationTokenHash": "a8acdee9d05ef4ebcb279a0e23a70f4d4b41fe55dd29372ccfcf3ddf28490967",
+      "status": "pending",
+      "createdAt": "2026-12-11T17:41:53.468Z",
+      "expiresAt": 1797097313468
     }
   ]
 }
