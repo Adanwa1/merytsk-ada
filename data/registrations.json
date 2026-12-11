@@ -296,6 +296,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T10:19:00.197Z",
       "expiresAt": 1797070740197
+    },
+    {
+      "id": "d52b5cb1-e108-445e-8b2f-91ad8eed601a",
+      "firstName": "Lilian",
+      "lastName": "Orji",
+      "fullName": "Lilian Orji",
+      "email": "lilianorji123@gmail.com",
+      "phone": "+23480033571347",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Lilian",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$dae750aa18bd1752c9f93542cb580bac$a8bacb6cfa99dc923c6c42c8fc9be5e5c3693113600f8228dbf4705d0af569a607ddd3276cfe8214479aa9fcae05d9fb7add0db899bfaf825fa30273133ae3c3",
+      "registrationTokenHash": "d4607da827b2f2f8e2dc30752fb0eb3df487d6b1849a4ac1ca5721aebc35859e",
+      "status": "pending",
+      "createdAt": "2026-12-11T10:20:23.018Z",
+      "expiresAt": 1797070823018
     }
   ]
 }
