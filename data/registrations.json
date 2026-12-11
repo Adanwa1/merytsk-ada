@@ -3225,6 +3225,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T17:40:48.974Z",
       "expiresAt": 1797097248974
+    },
+    {
+      "id": "cec69e9c-4d59-43dd-ada7-0c7cccf865c0",
+      "firstName": "Adeyina",
+      "lastName": "Elizabeth",
+      "fullName": "Adeyina Elizabeth",
+      "email": "elizabethadeyina10@gmail.com",
+      "phone": "+23407061261685",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Elizabeth",
+      "referredBy": "Cicitelle",
+      "passwordHash": "scrypt$9b8cdf08927a606ecdb3b09ee7cf6ceb$b0b36b2fb06604a1aa00031e53702d67aaee90e11bf4be9e89bcbd6d709ecedb85fda1345a102b6a7873117344cdc9064067e1b52a5af077ad731c01182d1b50",
+      "registrationTokenHash": "aa702c4aabfa2d38ea5a3d9a7d5de5e158e3f14688927e689b9afb2511acaaf3",
+      "status": "pending",
+      "createdAt": "2026-12-11T17:41:34.533Z",
+      "expiresAt": 1797097294533
     }
   ]
 }
