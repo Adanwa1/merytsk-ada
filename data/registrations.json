@@ -1356,6 +1356,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T11:47:32.838Z",
       "expiresAt": 1797076052838
+    },
+    {
+      "id": "35f87b51-486c-4561-af68-6aedcebd8adc",
+      "firstName": "Ogbonna",
+      "lastName": "Chizzy",
+      "fullName": "Ogbonna Chizzy",
+      "email": "chizzychizzy331@gmail.com",
+      "phone": "+23407077383074",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "goldamy",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$17927e1b4671d9019843960f77c60ff7$67c068d250a9da5fbc8f2d00bd8e31896600289cc7fa0aa6d7dc726221e6bf5723a423366aaae108841ffd3ad4ddc6eb28b6737688d5b1ffd5de083ff47f26ae",
+      "registrationTokenHash": "37e7045d3552857d945cd23e327c154114a95a26b53fbb557a7b646867b41980",
+      "status": "pending",
+      "createdAt": "2026-12-11T11:49:01.879Z",
+      "expiresAt": 1797076141879
     }
   ]
 }
