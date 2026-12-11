@@ -2086,6 +2086,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T13:48:02.490Z",
       "expiresAt": 1797083282490
+    },
+    {
+      "id": "8ea0908b-5df6-47a5-99c6-66b9b719f6c0",
+      "firstName": "Rejoice",
+      "lastName": "Elvis",
+      "fullName": "Rejoice Elvis",
+      "email": "rejoiceelvis175@gmail.com",
+      "phone": "+23407040855099",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Joyce9559",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$a7b75895c4aa5e8ea1228db788419fe8$f9069a6b103f17934a67996ef94ffb1c00a72aaa976f4beb6dfca0886dec3c82978b7898ed56314b5309ec008797b1185c3ef90047890e38ba919d0a50d2e115",
+      "registrationTokenHash": "91dd7b97eae5aecf8f412ad6e897e6babcbba8759d84ea2870002cb27e2dec82",
+      "status": "pending",
+      "createdAt": "2026-12-11T13:51:21.687Z",
+      "expiresAt": 1797083481687
     }
   ]
 }
