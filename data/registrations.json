@@ -3267,6 +3267,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T17:41:53.468Z",
       "expiresAt": 1797097313468
+    },
+    {
+      "id": "c98b0874-e7f1-48b6-b471-011124d2bff3",
+      "firstName": "Eniye",
+      "lastName": "Blessing",
+      "fullName": "Eniye Blessing",
+      "email": "eniyeharris@gmail.com",
+      "phone": "+23408167687611",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Eniye",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$ce5f7dd42cf600dfb2dd48760d68aabc$2040d684dea5c5d16524d8e1b1fcddc9b0f1b3efe7baf3f1ca197d3a5374b5c607c47b270b78b5507bbfbaf38479485a74e60c7d557251eee7c2efaa71aa8987",
+      "registrationTokenHash": "f2db9d6da184a12a9378a853f30cb061c171e6037a7a05f42c1316eb553003fc",
+      "status": "pending",
+      "createdAt": "2026-12-11T17:46:14.466Z",
+      "expiresAt": 1797097574466
     }
   ]
 }
