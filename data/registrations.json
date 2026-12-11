@@ -741,6 +741,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T10:46:44.598Z",
       "expiresAt": 1797072404598
+    },
+    {
+      "id": "a79c8017-90b0-4c70-b7a8-4299b0330545",
+      "firstName": "Ife",
+      "lastName": "Olu",
+      "fullName": "Ife Olu",
+      "email": "opadiyaifeoluweniola@gmail.com",
+      "phone": "+23409069609589",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "opadi",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$fcbc2923bc07280401fef2b12950ed09$aeaf9d93af672153e82c4f3cfa46fb5c3b21c9031df65207b89b1aece24cf6deab66a92dd088e2806ef83635820965491c037574b0653327968e3619a911d5ff",
+      "registrationTokenHash": "62cb61ab9630a785d4784fa93b115240f379434d8321e42b266dc7de3d730fd9",
+      "status": "pending",
+      "createdAt": "2026-12-11T10:51:17.024Z",
+      "expiresAt": 1797072677024
     }
   ]
 }
