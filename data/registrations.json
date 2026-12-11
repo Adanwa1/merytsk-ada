@@ -279,6 +279,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T10:17:11.006Z",
       "expiresAt": 1797070631006
+    },
+    {
+      "id": "9e9c15d3-7b5f-4568-bcc1-2bc5b9e47e8a",
+      "firstName": "Martha",
+      "lastName": "Matthew",
+      "fullName": "Martha Matthew",
+      "email": "martharikoko1@gmail.com",
+      "phone": "+23408076744354",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "martthy",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$4b22cf98326dc97f46a0b90ad873a206$e4888fd76a6e3295502b6a3eda073c9fa851f5895560271306bf682df5b943d1d9fe2075b254afb86c085c696e91655c9ec8bcd29a5b7b72b9f98b14b6a9c775",
+      "registrationTokenHash": "c38cadd1a3aa806755160ce8ba8483407767402db539ab0b718767115efb17ac",
+      "status": "pending",
+      "createdAt": "2026-12-11T10:19:00.197Z",
+      "expiresAt": 1797070740197
     }
   ]
 }
