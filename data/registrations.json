@@ -3364,6 +3364,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T18:09:32.794Z",
       "expiresAt": 1797098972794
+    },
+    {
+      "id": "d45659f6-8886-4e20-bf59-547bb1d2589b",
+      "firstName": "Azubuike",
+      "lastName": "Uche",
+      "fullName": "Azubuike Uche",
+      "email": "azubuikeuche822@gmail.com",
+      "phone": "+23407062867947",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Christian",
+      "referredBy": "Cicitelle",
+      "passwordHash": "scrypt$f48caf4bbaa8ce0929c2b8cf7de66106$7d8d1aaa320087b400ca4466d0f949467c53a34d5d5c10ef28faa9a95d3861021e8df6b1b16af965b806a2adbffa34bc54dbfb00f5ec2dfe52f96b87b2720b08",
+      "registrationTokenHash": "b647a8fc89c3c7672e365efd722903fed96ad36b24cced0f935d6191ac2ce2f1",
+      "status": "pending",
+      "createdAt": "2026-12-11T18:14:50.382Z",
+      "expiresAt": 1797099290382
     }
   ]
 }
