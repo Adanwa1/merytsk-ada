@@ -2863,6 +2863,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T16:15:12.846Z",
       "expiresAt": 1797092112846
+    },
+    {
+      "id": "cfe784a8-686a-4c21-ad44-540f76b869f1",
+      "firstName": "Promise",
+      "lastName": "Agbor",
+      "fullName": "Promise Agbor",
+      "email": "promiseagbor071@gmail.com",
+      "phone": "+23409162697819",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "prozino",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$a2876b3bbbd2facb962a9fd53cf529ee$0a2b6cc9c561c5d6d4897ad2c5795bf9727d21365da2d41388391c77926a03bf950ef61e8d1dc483fa04148caec92c63be88415f548c45a63fe12f49540cd539",
+      "registrationTokenHash": "4233f0c7f126fa5c37b9dc3d6f791e5ad90da2e7348cfa5a263bd85c93438462",
+      "status": "pending",
+      "createdAt": "2026-12-11T16:21:46.227Z",
+      "expiresAt": 1797092506227
     }
   ]
 }
