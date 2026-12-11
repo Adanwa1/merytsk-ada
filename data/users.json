@@ -199,6 +199,26 @@
       "referredBy": "Anniebless",
       "createdAt": "2026-12-11T11:02:22.370Z",
       "activatedAt": "2026-12-11T12:30:24.944Z"
+    },
+    {
+      "id": "mt_user_1797002461360_1328c2bab96a",
+      "firstName": "Khristy",
+      "lastName": "Ejeh",
+      "fullName": "Khristy Ejeh",
+      "name": "Khristy Ejeh",
+      "email": "christianaejeh801@gmail.com",
+      "phone": "+23409077134702",
+      "username": "Khristee19",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$52c1abe70d504a0e12017b6353b294a2$4e45b6f01c6c26a54da8cec1378e502ec823a71a658114aedafce2eaa8a958194322f0d1788a8c9975f6808976b287a8ec46981036fdb61b5a045215c293e364",
+      "packageId": "director",
+      "activationAmount": 10500,
+      "status": "active",
+      "paymentId": "mt_1797002398369_d2b129244bbed4a4",
+      "referredBy": "Anniebless",
+      "createdAt": "2026-12-11T15:19:31.371Z",
+      "activatedAt": "2026-12-11T15:21:01.360Z"
     }
   ]
 }
