@@ -416,6 +416,23 @@
       "paymentId": "mt_1796984996339_ea2c67fcf546f02b",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T10:29:57.785Z"
+    },
+    {
+      "id": "c2de1a3f-6896-4504-b8b3-e3e029fbe658",
+      "firstName": "Julius",
+      "lastName": "Divine",
+      "fullName": "Julius Divine",
+      "email": "juliustreasure88@gmail.com",
+      "phone": "+23407075158716",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "divine",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$f93145e2e409b5548c1dd272d05eda8f$47621ba6afbbdf02bfae8bbb2f69cb0db57d0e9bbcf6fb01a646bf36fecf6885e540d659a60bd05bbf97d0201675693545b0e14ecff4683614467be6b6709f9c",
+      "registrationTokenHash": "19ba22a80130fa58cba92c76b6e0eac08e4794b9e7b018e154ac1051e03fabfb",
+      "status": "pending",
+      "createdAt": "2026-12-11T10:30:59.912Z",
+      "expiresAt": 1797071459912
     }
   ]
 }
