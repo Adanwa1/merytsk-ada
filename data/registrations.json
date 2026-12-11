@@ -1191,6 +1191,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T11:31:22.882Z",
       "expiresAt": 1797075082882
+    },
+    {
+      "id": "1c846c02-f8f2-4faa-b68c-281c7298377c",
+      "firstName": "Adeniran",
+      "lastName": "Andrew",
+      "fullName": "Adeniran Andrew",
+      "email": "andrewadeniran36@gmail.com",
+      "phone": "+23408141742432",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "dammyflow",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$5a4a99378d62055bab1debb82e029005$c60e1cf723f6ee8826d45375f9f89ba2374ab79babc20aea94fcc4f4e01d881bda57e8b2ae24e050327b5a6ed1919c3ef1f99bcd4f0cda5e51fedc1e5f3db30e",
+      "registrationTokenHash": "5cbc19cbbf060a3bbf9ab95d455680975ebb8b201735228c6a966e82d9b3a486",
+      "status": "pending",
+      "createdAt": "2026-12-11T11:32:58.995Z",
+      "expiresAt": 1797075178995
     }
   ]
 }
