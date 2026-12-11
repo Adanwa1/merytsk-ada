@@ -374,6 +374,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T10:25:26.945Z",
       "expiresAt": 1797071126945
+    },
+    {
+      "id": "dc2a3551-475e-4156-b866-e6b65e44e042",
+      "firstName": "Nwobueze",
+      "lastName": "Happiness",
+      "fullName": "Nwobueze Happiness",
+      "email": "nwobuezehappiness5@gmail.com",
+      "phone": "+23409036803740",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Legalstar",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$7cdc5ad929969e32fe87f50bafa0a79d$5887f74e0c92b00866e824f4c3c5446a321dff98865234452181ad2b6f89bb3ffcf729e2b836453c80b5d59b11eefa3631ab9b2b78c3dc0dfe1ca33b0cd2b53c",
+      "registrationTokenHash": "52cf3707564c04aef4c1447ffa25ff8e2ab87650f359eb6c4f8b38778c613333",
+      "status": "pending",
+      "createdAt": "2026-12-11T10:28:16.223Z",
+      "expiresAt": 1797071296223
     }
   ]
 }
