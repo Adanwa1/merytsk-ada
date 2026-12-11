@@ -395,6 +395,23 @@
       "paymentId": "mt_1796984932084_d33609b5d670410a",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T10:28:53.726Z"
+    },
+    {
+      "id": "55ec5c58-56fc-4153-8720-741f4d6fea74",
+      "firstName": "blessing",
+      "lastName": "daudu",
+      "fullName": "blessing daudu",
+      "email": "idemudiamaris86@gmail.com",
+      "phone": "+23409128152601",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "daudu",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$0c015baf537e9e406f3d11ed1c417d4f$90239f3ad9e70f25d49bd4615d9274e9e3b553237b407f56d3c2e401b374cbeb6b780731cf9402f15a8a40cd14ce7d2dbe62715791c167fc62a8cf5bd738209e",
+      "registrationTokenHash": "261223c573cd0a793b862ee0f2a9bbe4ceb1e96c198d6cea8fc03547e29df81d",
+      "status": "pending",
+      "createdAt": "2026-12-11T10:29:36.481Z",
+      "expiresAt": 1797071376481
     }
   ]
 }
