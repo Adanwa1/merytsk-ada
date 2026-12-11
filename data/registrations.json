@@ -4062,6 +4062,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T21:59:25.692Z",
       "expiresAt": 1797112765692
+    },
+    {
+      "id": "8aa9834e-dc18-4228-b640-030e383766b1",
+      "firstName": "Ayomide",
+      "lastName": "Ayodele",
+      "fullName": "Ayomide Ayodele",
+      "email": "ayomideayodele013@gmail.com",
+      "phone": "+23409068996074",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Mide",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$e92b50598a48d490ad49c26d8518abbd$068a0c5a1ecfb835b381e730121b897b003df7250d5998681e2c7d518edaffec0509f251e98168e33e5a7b2793098721b4f13f91669b9390f315b35943d59076",
+      "registrationTokenHash": "546a5c424caaa90a9df2b4197c30b755b322a09f30d06a0e3d185531c93532a4",
+      "status": "pending",
+      "createdAt": "2026-12-11T22:05:17.826Z",
+      "expiresAt": 1797113117826
     }
   ]
 }
