@@ -2141,10 +2141,10 @@
       "status": "checkout_created",
       "createdAt": "2026-12-11T14:07:32.087Z",
       "expiresAt": 1797084452087,
-      "selectedPackage": "director",
-      "paymentId": "mt_1796998115240_59800ec333a06f3e",
+      "selectedPackage": "creator",
+      "paymentId": "mt_1796998145521_d791cd3c632ebd3a",
       "paymentMethod": "dynamic_paga",
-      "updatedAt": "2026-12-11T14:08:36.344Z"
+      "updatedAt": "2026-12-11T14:09:07.411Z"
     }
   ]
 }
