@@ -3889,6 +3889,23 @@
       "paymentId": "mt_1797021663843_86bb227b748cee1a",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T20:41:05.058Z"
+    },
+    {
+      "id": "8664d531-05cf-4399-a303-17f4a3ff3e73",
+      "firstName": "Goodness",
+      "lastName": "Mbah",
+      "fullName": "Goodness Mbah",
+      "email": "goodnessgness@gmail.com",
+      "phone": "+233544756962",
+      "country": "Ghana",
+      "countryCode": "+233",
+      "username": "gness",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$76cb6dbfde267c87ea8b37dcd31ba9b5$38a265025db3f6fe7ad4e8a15ac686d9dcce4d22f780255440f2fba591682319d88fdf38dafc668bb6d571fa3fe60f561916b4e77e9bb187725a6593249a2dba",
+      "registrationTokenHash": "4bc3e974f76a0f2b183410f6625d9860945d49d02ac26d230255b528fda6e171",
+      "status": "pending",
+      "createdAt": "2026-12-11T20:44:21.140Z",
+      "expiresAt": 1797108261140
     }
   ]
 }
