@@ -1499,6 +1499,23 @@
       "paymentId": "mt_1796991521981_68126d5ea5670725",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T12:18:43.082Z"
+    },
+    {
+      "id": "c02fe773-4b04-4e01-aa3f-4f59c252ac15",
+      "firstName": "Chinedu",
+      "lastName": "Emmanuella",
+      "fullName": "Chinedu Emmanuella",
+      "email": "chineduemmanuella00@gmail.com",
+      "phone": "+23408143824794",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Nuellaa5",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$cbbded40487a43fe98ee496616580250$069f2516825b52e5c97a50a6a7b407a736aa71daccae45309a3abf59a8fe1b11e91c3cd497fc7557f41b135f6447294c60093813f368028eb83db39183f8b632",
+      "registrationTokenHash": "9aafcecc04792319d139ea4cdf04a0cd92ae11a563c1f4f0043379c9141081e5",
+      "status": "pending",
+      "createdAt": "2026-12-11T12:19:08.664Z",
+      "expiresAt": 1797077948664
     }
   ]
 }
