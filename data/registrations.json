@@ -2825,6 +2825,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T16:05:34.603Z",
       "expiresAt": 1797091534603
+    },
+    {
+      "id": "d0ef0413-4d03-4b72-bcdd-5bdf04478ad3",
+      "firstName": "Amaka",
+      "lastName": "Godfrey",
+      "fullName": "Amaka Godfrey",
+      "email": "chiamakasophia082@gmail.com",
+      "phone": "+23408168892806",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Goodwin",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$08204c3f8304a911b0416c4477095206$b65d66e4fedcc912a1c60dc5a6d66ee72bfacc072482ce3af54178f38a2f6886a5429d46f4f7a1b7c622d94ea59510d640854f0ff802d9470434b2ec85d64866",
+      "registrationTokenHash": "3bb3f2fdeac901156e3ddad6a1cd1a3eef063fd400040842920f239c8abba80b",
+      "status": "pending",
+      "createdAt": "2026-12-11T16:07:31.372Z",
+      "expiresAt": 1797091651372
     }
   ]
 }
