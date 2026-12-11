@@ -3326,6 +3326,23 @@
       "paymentId": "mt_1797011862306_59793b5174754166",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T17:57:43.370Z"
+    },
+    {
+      "id": "9df72ac5-4bac-4b9f-80b3-905fb28c3888",
+      "firstName": "Precious",
+      "lastName": "Blessing",
+      "fullName": "Precious Blessing",
+      "email": "obilorfrances2@gmail.com",
+      "phone": "+23408035530507",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "preshbarbi",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$e52e8300f7ae3d54124b32d9a0c8558e$357a9eb1c1c2b64d74a6b23d7d65861d4cc6fdc4d03154c24419c2bbb1ed6868e98519c0cc46782d3c175074882fcd62116b6904d13b42d9b18d600abc268cdf",
+      "registrationTokenHash": "5c465e4c65f21eceb7edd2c407671a27671781cf987ab76a453595cb9d949968",
+      "status": "pending",
+      "createdAt": "2026-12-11T18:00:08.585Z",
+      "expiresAt": 1797098408585
     }
   ]
 }
