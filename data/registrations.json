@@ -1246,6 +1246,23 @@
       "status": "pending",
       "createdAt": "2026-12-11T11:33:21.160Z",
       "expiresAt": 1797075201160
+    },
+    {
+      "id": "d0065d9b-0876-4d37-9418-30bd116fd064",
+      "firstName": "Najeebah",
+      "lastName": "Bakare",
+      "fullName": "Najeebah Bakare",
+      "email": "najeebahbakare91@gmail.com",
+      "phone": "+23409050182680",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "tenny",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$443b39eaaa788a6024009106286f4bcc$731a60b48c474623752a92e65febd9be078af3230aaec07f0a26a5ffcaa55c44ff424c5d2f526db4558625a5308cc4a2740098dbcd114db19b2a9802ecd23897",
+      "registrationTokenHash": "409e653420904af817f2046be1afc1aa32915773ac2758bee84f03e28ae26643",
+      "status": "pending",
+      "createdAt": "2026-12-11T11:37:46.069Z",
+      "expiresAt": 1797075466069
     }
   ]
 }
