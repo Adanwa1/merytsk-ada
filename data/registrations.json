@@ -3847,6 +3847,23 @@
       "paymentId": "mt_1797021136464_30a18e6351dee330",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-11T20:32:17.420Z"
+    },
+    {
+      "id": "6fe1eaa9-d098-472e-b676-79b02cb47a13",
+      "firstName": "Joy",
+      "lastName": "Richard",
+      "fullName": "Joy Richard",
+      "email": "joyrichard@gmail.com",
+      "phone": "+23407059930224",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Richardjo",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$0c2d4890e92eb6ab478d7363f2b2b49f$5480c6ea468716cf8bcae9296fe53e023fb867061afbb5a9e536dec40e3927add660a0b82bc40b9f1c628859d0caddd02cc1a3b7cc55ed47609612dace82a8a9",
+      "registrationTokenHash": "8651b5ca820ba1a4810174ca009bb9f58ed94244449073ee4cd1e4d300022ee0",
+      "status": "pending",
+      "createdAt": "2026-12-11T20:34:43.182Z",
+      "expiresAt": 1797107683182
     }
   ]
 }
