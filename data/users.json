@@ -439,6 +439,26 @@
       "referredBy": "Anniebless",
       "createdAt": "2026-12-11T12:23:33.772Z",
       "activatedAt": "2026-12-12T09:05:39.961Z"
+    },
+    {
+      "id": "mt_user_1797070032743_1d52c0486ca4",
+      "firstName": "Chigozie",
+      "lastName": "Oluomachi",
+      "fullName": "Chigozie Oluomachi",
+      "name": "Chigozie Oluomachi",
+      "email": "chigozieolumachi2@gmail.com",
+      "phone": "+23408149116400",
+      "username": "queen",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$b88c060c2cc46689da8060dffb3c666c$44bdd822693bcf499ff06a9f31944f2056fb917889246473e063c8d505fcb496c5ab0edf2929b5a0e923ef493587181f62da11eceb1956011a761c6aa1c4ceba",
+      "packageId": "trial",
+      "activationAmount": 3500,
+      "status": "active",
+      "paymentId": "mt_1797069370530_641a58c03649d27d",
+      "referredBy": "Anniebless",
+      "createdAt": "2026-12-12T09:55:47.860Z",
+      "activatedAt": "2026-12-12T10:07:12.743Z"
     }
   ]
 }
