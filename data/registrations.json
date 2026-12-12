@@ -4874,6 +4874,23 @@
       "paymentId": "mt_1797076429498_8407a666c1e7d23b",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-12T11:53:50.649Z"
+    },
+    {
+      "id": "da95c82a-2d9d-487f-beb2-4c9a8c65734f",
+      "firstName": "Ajuya",
+      "lastName": "Ester",
+      "fullName": "Ajuya Ester",
+      "email": "estherajuya@gmail.com",
+      "phone": "+23408110994110",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Erica",
+      "referredBy": "Cicitelle",
+      "passwordHash": "scrypt$8ef3e275883ce978a6d0fd7098d1275a$53322386b517a64c79677ecd92b2c981f397c734800cef0f8e40d155e951ca4eb2d9119890046db6652eb33baaccded9df229689aaf7fd37712b5e172deb12fc",
+      "registrationTokenHash": "2a6d077eea448be288093b05a8c7650c2ab37e719b084ffe48746c79bca268d8",
+      "status": "pending",
+      "createdAt": "2026-12-12T11:55:16.458Z",
+      "expiresAt": 1797162916458
     }
   ]
 }
