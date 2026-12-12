@@ -4339,6 +4339,23 @@
       "paymentId": "mt_1797043409562_c0cfc7b9626d3894",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-12T02:43:31.104Z"
+    },
+    {
+      "id": "6dc551f6-7637-46ad-8d12-d6ced7f3e1ef",
+      "firstName": "Chizzy",
+      "lastName": "Lizzy",
+      "fullName": "Chizzy Lizzy",
+      "email": "chizzylizzy62@gmail.com",
+      "phone": "+23409035981303",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "chizzy",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$b8b314f2b6d89ed1910f177d604099dc$61aab0a9bad05bb6e09be29a4927db76b2e23399def949d657eb22519ecdd0e1afd438cadb8f1a059109748eecdf04e9676f159a679fe9e3b3f7ae0631909df6",
+      "registrationTokenHash": "5cdd551e29d8abcae862d41b9ef95fe92b933d45d19acf83dd8e568626a89060",
+      "status": "pending",
+      "createdAt": "2026-12-12T03:55:54.203Z",
+      "expiresAt": 1797134154203
     }
   ]
 }
