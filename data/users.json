@@ -499,6 +499,26 @@
       "referredBy": "Anniebless",
       "createdAt": "2026-12-12T10:50:02.948Z",
       "activatedAt": "2026-12-12T10:52:38.656Z"
+    },
+    {
+      "id": "mt_user_1797093118658_1457ae4a67c0",
+      "firstName": "Ibrahim",
+      "lastName": "Quduz",
+      "fullName": "Ibrahim Quduz",
+      "name": "Ibrahim Quduz",
+      "email": "ibrahimdamilola085@gmail.com",
+      "phone": "+23408128519232",
+      "username": "Olalankan",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$ed1e14c01aa876f957932dd6acdf6c3b$18f7fbe128569411f9c127b070d7357b6ef583d3a6b0322d08549964be43d9eb02d76b2c26c9af33c796b78511a0817504706ec7bcf315ad68dd44551feb297e",
+      "packageId": "novice",
+      "activationAmount": 5500,
+      "status": "active",
+      "paymentId": "mt_1797093037839_88777bf4cf3c1f17",
+      "referredBy": "Anniebless",
+      "createdAt": "2026-12-12T16:29:56.731Z",
+      "activatedAt": "2026-12-12T16:31:58.658Z"
     }
   ]
 }
