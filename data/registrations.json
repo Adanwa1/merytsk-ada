@@ -4555,6 +4555,23 @@
       "paymentId": "mt_1797060759854_fad6e644c5c18a14",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-12T07:32:41.536Z"
+    },
+    {
+      "id": "ac568ec4-17ea-4208-82b3-b10cccb8148e",
+      "firstName": "Akinyemi",
+      "lastName": "Muazudeen",
+      "fullName": "Akinyemi Muazudeen",
+      "email": "muazudeenakinyemi@gmail.com",
+      "phone": "+23408147557330",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Akmaz",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$4ab22e8b25ff60bdf2cce05dcc5758f6$91d560eb251041b2f453f30f453cea3f36727d2674ca6764f578340e9853172ab079c4e6843b50f74919fa0aac1f2603810682c2d2c07c8a8cb75014c30f0b4b",
+      "registrationTokenHash": "1d7071105a9ec863a53ab7a09280ab470b2d8ed482e46061e78e57a49fefe8d8",
+      "status": "pending",
+      "createdAt": "2026-12-12T07:33:55.169Z",
+      "expiresAt": 1797147235169
     }
   ]
 }
