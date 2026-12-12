@@ -5038,6 +5038,23 @@
       "paymentId": "mt_1797086332269_0f9ab2cf7cc6930f",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-12T14:38:53.681Z"
+    },
+    {
+      "id": "3d8f4b8d-5a03-40a0-8bb4-e5923a8af7e4",
+      "firstName": "Alex",
+      "lastName": "Yoma",
+      "fullName": "Alex Yoma",
+      "email": "alexyoma9@gmail.com",
+      "phone": "+23408126757459",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "2alex",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$f4162ceddd47b92659127dc4d391e158$cddc376f89efcb0716c96ca17f9730737b02b2a2a8c74d3e9898f6d2c46521a0555644f8eab34c9562ec36162ee5af50906e6d9aca06157b0dc21202795eb334",
+      "registrationTokenHash": "88232a6f6c1ef4ef8a1f82125f6a9ae63ccc94c874fb91e61e72a9af52e95ae8",
+      "status": "pending",
+      "createdAt": "2026-12-12T14:46:28.601Z",
+      "expiresAt": 1797173188601
     }
   ]
 }
