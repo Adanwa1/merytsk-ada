@@ -5000,6 +5000,23 @@
       "paymentId": "mt_1797084382985_d0cfe56ff40bdfa5",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-12T14:06:24.342Z"
+    },
+    {
+      "id": "3d6c0a6e-9e99-4075-97dc-70553450770d",
+      "firstName": "Precious",
+      "lastName": "Abraham",
+      "fullName": "Precious Abraham",
+      "email": "abrahamprecious159@gmail.com",
+      "phone": "+23409026027055",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "precious",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$55f56b2d82488f30467ad2020469e7c3$89698b01d6496776b5061e781974e750925c02a569b9a8ad28e491b963071523a16a9681c6696b9961bcba445adbe0e78bba4faf2e7cac8b810c149c098b7c36",
+      "registrationTokenHash": "4ccb90c5f1e1421c2e71fe5ca82adda3f1b657b259e5c36cb5dfb6a61eb4eeee",
+      "status": "pending",
+      "createdAt": "2026-12-12T14:23:00.451Z",
+      "expiresAt": 1797171780451
     }
   ]
 }
