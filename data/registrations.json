@@ -2964,10 +2964,10 @@
       "status": "checkout_created",
       "createdAt": "2026-12-11T17:17:14.258Z",
       "expiresAt": 1797095834258,
-      "selectedPackage": "trial",
-      "paymentId": "mt_1797010182769_36175ce798fcdcce",
+      "selectedPackage": "director",
+      "paymentId": "mt_1797058904180_cd6b6dc74dd410ba",
       "paymentMethod": "dynamic_paga",
-      "updatedAt": "2026-12-11T17:29:44.047Z"
+      "updatedAt": "2026-12-12T07:01:45.241Z"
     },
     {
       "id": "b1baa84f-65f2-432f-9382-4e465bc6f22a",
