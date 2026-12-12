@@ -5662,12 +5662,13 @@
       "bankName": "Paga",
       "feeKobo": 40000,
       "netKobo": 2010000,
-      "status": "pending",
+      "status": "superseded",
       "statusTokenHash": "381a5cc4d2e8bbbf34622b9243f6c825712e78ed016cfd7dc1098ee134ab9252",
       "activation": true,
       "createdAt": "2026-12-12T02:43:31.104Z",
       "processedAt": null,
-      "activationExpiresAt": "2026-12-12T03:13:30.000Z"
+      "activationExpiresAt": "2026-12-12T03:13:30.000Z",
+      "supersededAt": "2026-12-12T06:30:27.959Z"
     },
     {
       "id": "mt_1797047774934_2c6972a151cfb691",
@@ -5824,6 +5825,36 @@
       "webhookMode": "live",
       "webhookAmountKobo": 350000,
       "webhookCurrency": "NGN"
+    },
+    {
+      "id": "mt_1797057026991_03149144f43befae",
+      "registrationId": "a080605e-b082-41af-acc9-067a2dcfd25d",
+      "reference": "mt_1797057026991_0490844cef",
+      "customerName": "Ajayi Imoleayo",
+      "firstName": "Ajayi",
+      "lastName": "Imoleayo",
+      "email": "imoleayochristianaajayi@gmail.com",
+      "phone": "+23408072616744",
+      "username": "bimbo",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$4003db4a10b93db8680baf59c0f6175b$bdfa5f1150e56ed30022f9ef0e312efc590b3df961f591e15e0e2366abb8cb8118a97352812fefd3614e8ace84dad278f17d8adc765d98a258fec54a2487c3bb",
+      "packageId": "trial",
+      "amount": 3500,
+      "amountKobo": 350000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "2192056485",
+      "accountName": "MERRY PLC",
+      "bankName": "Paga",
+      "feeKobo": 7000,
+      "netKobo": 343000,
+      "status": "pending",
+      "statusTokenHash": "482c5f653a782123ea398d9799fb6e52ca1528c3ca93160261ef0c5d10db55fe",
+      "activation": true,
+      "createdAt": "2026-12-12T06:30:27.959Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-12T07:00:27.000Z"
     }
   ]
 }
