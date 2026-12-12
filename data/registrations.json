@@ -5199,6 +5199,23 @@
       "paymentId": "mt_1797107936647_650bf475a42c51ea",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-12T20:38:57.670Z"
+    },
+    {
+      "id": "43a88356-1682-4b4c-8915-fc7def0c2972",
+      "firstName": "Miracle",
+      "lastName": "Godwin",
+      "fullName": "Miracle Godwin",
+      "email": "miraclegodwin316@gmail.com",
+      "phone": "+23408036304231",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "chiboy",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$4f01f9dcef57cf9a885cbe7aa4b9ae75$2be82c421e58a39972f3bbbe7db3629983e68f308bbf307b99684c96d5ed33e201ef695fcfb4018add1af02e362f469f6cd7fe75aaff0997826234e26951c611",
+      "registrationTokenHash": "ce9ae850c140936d83007f50663ad9ace5a9721f9bcc1619f88339827b105286",
+      "status": "pending",
+      "createdAt": "2026-12-12T20:53:46.114Z",
+      "expiresAt": 1797195226114
     }
   ]
 }
