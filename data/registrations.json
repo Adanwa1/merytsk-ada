@@ -4763,6 +4763,23 @@
       "paymentId": "mt_1797070004129_47195f2129ceba48",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-12T10:06:46.665Z"
+    },
+    {
+      "id": "78e24029-0255-450a-8c64-92d423ba1675",
+      "firstName": "Odinamma",
+      "lastName": "Ogbuagu",
+      "fullName": "Odinamma Ogbuagu",
+      "email": "odinamma23@gmail.com",
+      "phone": "+23408131802887",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "justdee",
+      "referredBy": "luna",
+      "passwordHash": "scrypt$c1dc643b131d9b2acdc3edc91e0f44c7$2a0ce3a7bf1fa62cc93bb289ab5bb9b4d8ac9960574dffc1faa54c4aa20c38960e07fc5fce89440d0f69f3c38114438e41b2dd81f24888cafbf302d98f6729cb",
+      "registrationTokenHash": "c298bc21fa5d998c306c94088c42ca74f3fa054f6e2191282b72158908ba70be",
+      "status": "pending",
+      "createdAt": "2026-12-12T10:40:06.041Z",
+      "expiresAt": 1797158406041
     }
   ]
 }
