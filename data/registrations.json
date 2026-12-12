@@ -4415,6 +4415,23 @@
       "status": "pending",
       "createdAt": "2026-12-12T05:47:11.364Z",
       "expiresAt": 1797140831364
+    },
+    {
+      "id": "5117293e-6eb5-49d9-8401-d6348312cd9e",
+      "firstName": "Okechukwu",
+      "lastName": "Chigozie",
+      "fullName": "Okechukwu Chigozie",
+      "email": "ec2260826@gmail.com",
+      "phone": "+23409161363632",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Emma",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$5a2650ad6fedf5e5471ba9cb6ba27d31$1a0b43136fc0b75b164771ed7f31b022c0cce356c822fdd6754600c7696d3d08a7898d9f0cc83227c664c822a9367a81c1d4016cabcedc773859271caeb12770",
+      "registrationTokenHash": "b06020bd4c384aefebc5a7991dbb40688d10b562572a831b9cb68e5d1643b211",
+      "status": "pending",
+      "createdAt": "2026-12-12T05:54:14.820Z",
+      "expiresAt": 1797141254820
     }
   ]
 }
