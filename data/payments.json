@@ -5698,6 +5698,36 @@
       "createdAt": "2026-12-12T03:56:16.275Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-12T04:26:16.000Z"
+    },
+    {
+      "id": "mt_1797053274018_bddb61bde91b9ab3",
+      "registrationId": "28e5e4ab-48f4-4e2f-b9ba-350f7322751c",
+      "reference": "mt_1797053274018_259c095ef1",
+      "customerName": "GOKANA NUKA",
+      "firstName": "GOKANA",
+      "lastName": "NUKA",
+      "email": "gokananuka@gmail.com",
+      "phone": "+23409137605831",
+      "username": "NUKA",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$8177661233e7eeb7685b8f40dc118e4a$c9da891b5b949c0eb67ac059737bc3259b70794bf12a83e9bb264fadace43be84972f98f080dc736cd31766f2dc4dc0d281f07d0d703d24f46a8e3662f6d47cd",
+      "packageId": "trial",
+      "amount": 3500,
+      "amountKobo": 350000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "3173466051",
+      "accountName": "MERRY PLC",
+      "bankName": "Paga",
+      "feeKobo": 7000,
+      "netKobo": 343000,
+      "status": "pending",
+      "statusTokenHash": "71489979987330b5072caf10883164cea320f271fef637dcdeae28856ebe54f5",
+      "activation": true,
+      "createdAt": "2026-12-12T05:27:55.325Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-12T05:57:55.000Z"
     }
   ]
 }
