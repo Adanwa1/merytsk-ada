@@ -4719,6 +4719,23 @@
       "paymentId": "mt_1797069370530_641a58c03649d27d",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-12T09:56:17.956Z"
+    },
+    {
+      "id": "f2b5d3e1-950b-4882-aa17-f8bf13fb1c1d",
+      "firstName": "Goodluck",
+      "lastName": "Endurance",
+      "fullName": "Goodluck Endurance",
+      "email": "goodluckendurance517@gmail.com",
+      "phone": "+23408121177237",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Endybaby2",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$86d99bbdc26f11688cfeb4cb953f12d8$febdaa8b987523ee047d4fa3df5578f68dee2052ad578cc73782c0c789c3899212453d0e8f266172a9276c10f230d81d4a5acd5304f8e4a8f0901b05e39fef62",
+      "registrationTokenHash": "fc9948ca87349ad4195df01ceef2fe920ff06b64757f9f9b65e8bbba7d5a6bca",
+      "status": "pending",
+      "createdAt": "2026-12-12T10:04:38.692Z",
+      "expiresAt": 1797156278692
     }
   ]
 }
