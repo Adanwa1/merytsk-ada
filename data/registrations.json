@@ -4475,6 +4475,23 @@
       "status": "pending",
       "createdAt": "2026-12-12T06:17:00.224Z",
       "expiresAt": 1797142620224
+    },
+    {
+      "id": "df9d0f79-c7e8-468e-8cf7-14279ea9e03f",
+      "firstName": "Danjuma",
+      "lastName": "Danwam",
+      "fullName": "Danjuma Danwam",
+      "email": "godenaanyobo@gmail.com",
+      "phone": "+23409162299690",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Danjuma11",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$726bc342700ee9041570f2e3b7f5ade6$80dafa16b59a172c6c1b7ae00eb3eeaa4b5e351a4622ba06b4bfb9241035456a9a3aa1c1a83aa81decde824f9c69099e6373c6326812af81b52af1369e6648eb",
+      "registrationTokenHash": "8ac0b192ea0b1b4f890fd4cfc9aefa357baf89a2fd4dd1e7860abf4a6cfa30b9",
+      "status": "pending",
+      "createdAt": "2026-12-12T06:29:46.354Z",
+      "expiresAt": 1797143386354
     }
   ]
 }
