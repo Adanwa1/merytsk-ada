@@ -5263,6 +5263,23 @@
       "paymentId": "mt_1797112080638_388bf811c6716286",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-12T21:48:02.531Z"
+    },
+    {
+      "id": "87ee9d72-7b5b-4d2b-af58-3301235e9f4e",
+      "firstName": "Edet",
+      "lastName": "Comfort",
+      "fullName": "Edet Comfort",
+      "email": "edetcomfortokon@gmail.com",
+      "phone": "+23408139647849",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "miscomi",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$da21e9308a06e462dccc4da4fec36666$7d1dcbd4abfd4313f400d0dfdba25dbb8e67fc82f7e98192840011fc6e661828ed60bb25a5b36151b4ac0bd901c2d0e05e53fe1b65204f92c19bf2f26a05efa7",
+      "registrationTokenHash": "15464cd148a844f6759550a886d82859861c55af73033caa6225402d51a9678e",
+      "status": "pending",
+      "createdAt": "2026-12-12T22:14:59.630Z",
+      "expiresAt": 1797200099630
     }
   ]
 }
