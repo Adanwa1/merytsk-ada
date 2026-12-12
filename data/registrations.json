@@ -4517,6 +4517,23 @@
       "paymentId": "mt_1797058185985_9096a9a04220a1b8",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-12T06:49:47.337Z"
+    },
+    {
+      "id": "f56917bb-a817-4cf8-9bb2-eb6f863c4857",
+      "firstName": "Aminu",
+      "lastName": "Sunday idowu",
+      "fullName": "Aminu Sunday idowu",
+      "email": "adeosunatinuke01@gmail.com",
+      "phone": "+23409168017080",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Arike",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$97da5a03335fd5c79a843111b40207ed$a3527fbf2e0349442e8972280a22ab9a01c8d2e552e8cf4e7122af2116f894b2f71c3e2baf3a4ea0ae37a64f771698c987e5af4d982aa5ab193373b8db52caa8",
+      "registrationTokenHash": "4faec378f88e3d2101a5e3b41d86c45ac826098f055e6151978879543d79c6f1",
+      "status": "pending",
+      "createdAt": "2026-12-12T07:16:44.405Z",
+      "expiresAt": 1797146204405
     }
   ]
 }
