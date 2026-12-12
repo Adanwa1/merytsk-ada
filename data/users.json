@@ -379,6 +379,26 @@
       "referredBy": "Anniebless",
       "createdAt": "2026-12-12T07:31:53.116Z",
       "activatedAt": "2026-12-12T07:37:36.992Z"
+    },
+    {
+      "id": "mt_user_1797061462049_f15f9e16e6dd",
+      "firstName": "ojima",
+      "lastName": "noah",
+      "fullName": "ojima noah",
+      "name": "ojima noah",
+      "email": "ojima755@gmail.com",
+      "phone": "+23409030785118",
+      "username": "noah",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$7e3d045320f72517d8dde12d8dde5133$a40e9d1f935b00c8749d7afb780570bdb5735c76bdb2f429a4179344319e9091db3d7d13ff64bdd81663469b3b1ec7dd301f2a5f15daf7bea2fcba9118666db6",
+      "packageId": "director",
+      "activationAmount": 10500,
+      "status": "active",
+      "paymentId": "mt_1797061008713_66eecbb457079669",
+      "referredBy": "Cicitelle",
+      "createdAt": "2026-12-12T02:13:22.846Z",
+      "activatedAt": "2026-12-12T07:44:22.049Z"
     }
   ]
 }
