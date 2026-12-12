@@ -781,10 +781,18 @@
           "type": "recommendation",
           "amount": 1050,
           "createdAt": "2026-12-12T11:02:24.749Z"
+        },
+        {
+          "id": "earn_recommendation_1797073348615_pex380izt",
+          "reference": "recommendation_2026-12-12_2026-12-12-product-117-180",
+          "title": "Which product would you choose?",
+          "type": "recommendation",
+          "amount": 1050,
+          "createdAt": "2026-12-12T11:02:30.161Z"
         }
       ],
-      "total": 1050,
-      "updatedAt": "2026-12-12T11:02:24.749Z"
+      "total": 2100,
+      "updatedAt": "2026-12-12T11:02:30.161Z"
     }
   }
 }
