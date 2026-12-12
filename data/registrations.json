@@ -5119,6 +5119,23 @@
       "status": "pending",
       "createdAt": "2026-12-12T17:08:33.839Z",
       "expiresAt": 1797181713839
+    },
+    {
+      "id": "7a6c3fb0-3e92-4d00-8905-fa1ef3128339",
+      "firstName": "Alabama",
+      "lastName": "Victor",
+      "fullName": "Alabama Victor",
+      "email": "alabiv353@gmail.com",
+      "phone": "+23408073618631",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "alabiv353",
+      "referredBy": "Cicitelle",
+      "passwordHash": "scrypt$a21e302b0d8f42537e3560d10ed44a92$bd52741dd346faccded1ff0f77e7b314dadec1941fa0ef09a82c56e08b711ce8eda047b477a250ab3aeb34ebbb34f523ad275da636075b3ecfbfc385bae49546",
+      "registrationTokenHash": "a4a21086e2daca0976063bc317e772d6ef6d0a4520404a1293741a6087bd3270",
+      "status": "pending",
+      "createdAt": "2026-12-12T17:10:42.623Z",
+      "expiresAt": 1797181842623
     }
   ]
 }
