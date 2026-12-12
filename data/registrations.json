@@ -4819,6 +4819,23 @@
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-12T10:50:17.256Z",
       "activatedAt": "2026-12-12T10:52:38.656Z"
+    },
+    {
+      "id": "030a1133-c951-4ab9-bd49-bb2921f16a79",
+      "firstName": "Adeoye",
+      "lastName": "Adeyinkaa",
+      "fullName": "Adeoye Adeyinkaa",
+      "email": "adeoyeadeyinkadavid08@gmail.com",
+      "phone": "+23408022750811",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "YINPAID10",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$e9f8f400228918928d40aaacac76ccc2$7b10435b1ba9d1c358a2fee42f25052539823505af8069144dbaecf32f23239af17cf55a8538a5ea5fd63e4c3b9ee3ceb1d22742bfcc9528a0ceab2fd369c38e",
+      "registrationTokenHash": "91dcc701a6a8831ef281bf6d913311dc3df07f452c30b6cde238f798963cf0fe",
+      "status": "pending",
+      "createdAt": "2026-12-12T11:42:27.207Z",
+      "expiresAt": 1797162147207
     }
   ]
 }
