@@ -5220,6 +5220,23 @@
       "paymentId": "mt_1797108837857_bff5631d2c0313da",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-12T20:53:59.114Z"
+    },
+    {
+      "id": "1f58a38c-d0e6-4d55-887d-70c9a7cc91f6",
+      "firstName": "Aminu",
+      "lastName": "Alfa",
+      "fullName": "Aminu Alfa",
+      "email": "aminualfa55@gmail.com",
+      "phone": "+23409075677523",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Aminu",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$1fa413cdcf76c38e1786fe95bc424463$1dc83e81d0cb485f74e9eb3a17d1196a1f7a0c90186964d1f5abde2890d3dbcef96ffc499c31990df8769a92bb88eb1b930285879c4624debe89adec395fce49",
+      "registrationTokenHash": "dc4c743a0659bad7e86f9d3948a3b29819d7f32c45284a57de3769cebad0de3e",
+      "status": "pending",
+      "createdAt": "2026-12-12T21:05:40.874Z",
+      "expiresAt": 1797195940874
     }
   ]
 }
