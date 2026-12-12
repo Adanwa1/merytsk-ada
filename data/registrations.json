@@ -4677,6 +4677,23 @@
       "paymentId": "mt_1797065707044_c9b991c56ea8646b",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-12T08:55:08.082Z"
+    },
+    {
+      "id": "cb24833b-1c91-4381-a440-5643b0439766",
+      "firstName": "Divine",
+      "lastName": "Moses",
+      "fullName": "Divine Moses",
+      "email": "oleruadivine5@gmail.com",
+      "phone": "+23409165276149",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "divineomos",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$386147b1cd01985832be4b8f6d15869f$0a9ae0125ac4346b951da1dac29890767b6aa3680da4d894a1de593a8cbc2f99ff8f76986618dd3fbf67b09be4ea45809e6498ee85404ae12efff808d1419f1e",
+      "registrationTokenHash": "a4fb44ed56671d0fda7209e06d060f130a77f805781ca54bee45cceed162b6d5",
+      "status": "pending",
+      "createdAt": "2026-12-12T09:45:52.066Z",
+      "expiresAt": 1797155152066
     }
   ]
 }
