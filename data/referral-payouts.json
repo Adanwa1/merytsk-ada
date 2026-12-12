@@ -52,8 +52,9 @@
       "bank": "Guaranty Trust Bank",
       "accountNumber": "0229996233",
       "accountName": "Osueke Anita Ada",
-      "status": "Pending",
-      "createdAt": "2026-12-12T21:09:54.287Z"
+      "status": "Approved",
+      "createdAt": "2026-12-12T21:09:54.287Z",
+      "processedAt": "2026-12-12T21:10:49.483Z"
     }
   ]
 }
