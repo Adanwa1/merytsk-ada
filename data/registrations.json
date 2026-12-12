@@ -4335,10 +4335,10 @@
       "status": "checkout_created",
       "createdAt": "2026-12-12T02:41:01.041Z",
       "expiresAt": 1797129661041,
-      "selectedPackage": "creator",
-      "paymentId": "mt_1797043409562_c0cfc7b9626d3894",
+      "selectedPackage": "trial",
+      "paymentId": "mt_1797057026991_03149144f43befae",
       "paymentMethod": "dynamic_paga",
-      "updatedAt": "2026-12-12T02:43:31.104Z"
+      "updatedAt": "2026-12-12T06:30:27.959Z"
     },
     {
       "id": "6dc551f6-7637-46ad-8d12-d6ced7f3e1ef",
