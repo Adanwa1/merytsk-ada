@@ -4297,6 +4297,23 @@
       "paymentId": "mt_1797037937235_16663519db56c365",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-12T01:12:18.401Z"
+    },
+    {
+      "id": "221433dc-f50a-43a6-9708-d5683f7c7468",
+      "firstName": "ojima",
+      "lastName": "noah",
+      "fullName": "ojima noah",
+      "email": "ojima755@gmail.com",
+      "phone": "+23409030785118",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "noah",
+      "referredBy": "Cicitelle",
+      "passwordHash": "scrypt$7e3d045320f72517d8dde12d8dde5133$a40e9d1f935b00c8749d7afb780570bdb5735c76bdb2f429a4179344319e9091db3d7d13ff64bdd81663469b3b1ec7dd301f2a5f15daf7bea2fcba9118666db6",
+      "registrationTokenHash": "ab1de2950e07eda62fe7291782337730f16de7aefb1242a0225935dc90ec0abe",
+      "status": "pending",
+      "createdAt": "2026-12-12T02:13:22.846Z",
+      "expiresAt": 1797128002846
     }
   ]
 }
