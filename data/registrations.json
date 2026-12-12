@@ -5017,6 +5017,23 @@
       "status": "pending",
       "createdAt": "2026-12-12T14:23:00.451Z",
       "expiresAt": 1797171780451
+    },
+    {
+      "id": "8b057b26-1df6-43b8-928f-13df9dc1c832",
+      "firstName": "Oghenefegor",
+      "lastName": "Williams",
+      "fullName": "Oghenefegor Williams",
+      "email": "woghenefegor@gmail.com",
+      "phone": "+23408054370814",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "fegor",
+      "referredBy": "Cicitelle",
+      "passwordHash": "scrypt$828e53b968833264bb89ef2a21645016$5cb4cd945c726440d8ed3920e988a0847b7bc16c769e2d2e99d39fe05e78f4df821a25746cd7721182ea559f00d07abe3c24918e09d0affc8e2c23ac9dbdf379",
+      "registrationTokenHash": "db0e16dd98eb6732bc67d312df105b86ed4520a5c7d706c069347883ef7668a6",
+      "status": "pending",
+      "createdAt": "2026-12-12T14:36:35.505Z",
+      "expiresAt": 1797172595505
     }
   ]
 }
