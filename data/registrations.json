@@ -5102,6 +5102,23 @@
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-12T16:30:38.872Z",
       "activatedAt": "2026-12-12T16:31:58.658Z"
+    },
+    {
+      "id": "cd5cd6f1-7100-4cb3-942e-1df6073c524f",
+      "firstName": "Obaji",
+      "lastName": "Nwakaego precious",
+      "fullName": "Obaji Nwakaego precious",
+      "email": "preciouspresh59@gmail.com",
+      "phone": "+23408140140644",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Preshy",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$0294840e6f3b4f16a8a83fa7c8103cb4$8096e89da2164f7de53439e43046f44a080f71a91db45ea39bdf5bf4cb43d47ecc392961ae6bedc55f60defae022d46c14c5e657dcea1f02e38ad26bc697c44b",
+      "registrationTokenHash": "95ecac13cb2ce5c4a55dc3a43592c92aff22a451e187bf5c7ddd6cf396910ae1",
+      "status": "pending",
+      "createdAt": "2026-12-12T17:08:33.839Z",
+      "expiresAt": 1797181713839
     }
   ]
 }
