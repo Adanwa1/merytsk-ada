@@ -5178,6 +5178,23 @@
       "paymentId": "mt_1797096342959_bc45ca898b63df25",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-12T17:25:44.060Z"
+    },
+    {
+      "id": "833b9c3e-1535-4e86-b42c-4a9af3dfef13",
+      "firstName": "Chizaram",
+      "lastName": "Ibeneme",
+      "fullName": "Chizaram Ibeneme",
+      "email": "chizaramibeneme8@gmail.com",
+      "phone": "+23409045306622",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "CHIZZY66",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$69841fd1b1b829dcf0e9d64a54720a25$0dbf04411d2d6d4b30b212776915065dd4d6d58d07cce4a7a30efcc4188749641019b2b4c45df1be0195c03f79b3a76834fd552fafddc6483d8e679e00e03056",
+      "registrationTokenHash": "832254091bff72a406de2955c5b861bddf58b5f2fc9078e746b042fe1dbd0d1a",
+      "status": "pending",
+      "createdAt": "2026-12-12T20:30:40.995Z",
+      "expiresAt": 1797193840995
     }
   ]
 }
