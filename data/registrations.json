@@ -4398,6 +4398,23 @@
       "paymentId": "mt_1797053274018_bddb61bde91b9ab3",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-12T05:27:55.325Z"
+    },
+    {
+      "id": "66eefa1c-cbe5-4ea3-ba92-68160b94d3ff",
+      "firstName": "Daniel",
+      "lastName": "Onah",
+      "fullName": "Daniel Onah",
+      "email": "onahdaniel004@gmail.com",
+      "phone": "+23409069907614",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Tbk",
+      "referredBy": "Cicitelle",
+      "passwordHash": "scrypt$c2e020d4e22e12207677c690c926bde0$158c51d9bab217519b251f1ad9ca9906ccd790116245a28d68bf52d6297097d6a0f6b0d98d13da04f2f3af2469c5217b9fd5264c2c06407461beb4a67ba45b91",
+      "registrationTokenHash": "9ecf583ed0e7d499c9d1c33ee4a4c271fd587e9ffd98818498e39a6ec15349e6",
+      "status": "pending",
+      "createdAt": "2026-12-12T05:47:11.364Z",
+      "expiresAt": 1797140831364
     }
   ]
 }
