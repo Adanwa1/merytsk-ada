@@ -4573,6 +4573,23 @@
       "status": "pending",
       "createdAt": "2026-12-12T07:33:55.169Z",
       "expiresAt": 1797147235169
+    },
+    {
+      "id": "735a2255-3938-44be-8b78-24fc0fd3d387",
+      "firstName": "Deborah",
+      "lastName": "Azubike",
+      "fullName": "Deborah Azubike",
+      "email": "deborahazubike9@gmail.com",
+      "phone": "+23409169723168",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "luna",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$16529542b09d61e05796a440ac8477f8$a95dfee634cdb8ccd808453485cbecb7ae45bc4d7b0abc1ea3e1cc82ec61df3b92d9477f3f15deb9167717118237e88837b30142dec7b0cd3c6a45fb3ef27c56",
+      "registrationTokenHash": "4dcd7bd07415d18aa242568171e89cee234a4c6db30da98b49649ad62ecf1970",
+      "status": "pending",
+      "createdAt": "2026-12-12T07:42:09.118Z",
+      "expiresAt": 1797147729118
     }
   ]
 }
