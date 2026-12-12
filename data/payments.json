@@ -1676,12 +1676,13 @@
       "bankName": "Paga",
       "feeKobo": 15000,
       "netKobo": 535000,
-      "status": "pending",
+      "status": "superseded",
       "statusTokenHash": "631bf62847d5e2a70d2c597180cc15cdf48fcd3505136efd8fbb2d120db340bf",
       "activation": true,
       "createdAt": "2026-12-11T12:25:14.876Z",
       "processedAt": null,
-      "activationExpiresAt": "2026-12-11T12:55:14.000Z"
+      "activationExpiresAt": "2026-12-11T12:55:14.000Z",
+      "supersededAt": "2026-12-12T09:03:58.206Z"
     },
     {
       "id": "mt_1796992156991_16cbc203cbf5ce83",
@@ -6328,6 +6329,36 @@
       "createdAt": "2026-12-12T08:55:08.082Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-12T09:25:07.000Z"
+    },
+    {
+      "id": "mt_1797066236935_92adbd377ab7d875",
+      "registrationId": "69e5df36-6a16-4afe-8929-4eb8739b5a8b",
+      "reference": "mt_1797066236935_0cdb1004e8",
+      "customerName": "Aberu Evelyn",
+      "firstName": "Aberu",
+      "lastName": "Evelyn",
+      "email": "aberuevelyn702@gmail.com",
+      "phone": "+23409045942207",
+      "username": "Evawero",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$5032dd2e538b45d4fc65c4f567d147de$9c24b481ac9ba72e9e4694a6a986fb1f14ce4d5f2bce5002a84f0d95e919242718d00d1893ae6b7b6363ccf4d06f247d22c720493a823b2319ea707a28f5327d",
+      "packageId": "novice",
+      "amount": 5500,
+      "amountKobo": 550000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "1172359422",
+      "accountName": "MERRY PLC",
+      "bankName": "Paga",
+      "feeKobo": 15000,
+      "netKobo": 535000,
+      "status": "pending",
+      "statusTokenHash": "201b45c31d16cce0df7263447513354795d6af4cd567173c16a359361d0f0eee",
+      "activation": true,
+      "createdAt": "2026-12-12T09:03:58.206Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-12T09:33:57.000Z"
     }
   ]
 }
