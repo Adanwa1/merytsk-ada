@@ -7210,6 +7210,36 @@
       "createdAt": "2026-12-12T20:38:57.670Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-12T21:08:57.000Z"
+    },
+    {
+      "id": "mt_1797108837857_bff5631d2c0313da",
+      "registrationId": "43a88356-1682-4b4c-8915-fc7def0c2972",
+      "reference": "mt_1797108837857_fb50276dcb",
+      "customerName": "Miracle Godwin",
+      "firstName": "Miracle",
+      "lastName": "Godwin",
+      "email": "miraclegodwin316@gmail.com",
+      "phone": "+23408036304231",
+      "username": "chiboy",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$4f01f9dcef57cf9a885cbe7aa4b9ae75$2be82c421e58a39972f3bbbe7db3629983e68f308bbf307b99684c96d5ed33e201ef695fcfb4018add1af02e362f469f6cd7fe75aaff0997826234e26951c611",
+      "packageId": "trial",
+      "amount": 3500,
+      "amountKobo": 350000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "2181179647",
+      "accountName": "MERRY PLC",
+      "bankName": "Paga",
+      "feeKobo": 7000,
+      "netKobo": 343000,
+      "status": "pending",
+      "statusTokenHash": "fe3baf854f9a4283ff8ae8d74004b6f3792beb08e003f3a014286b09149aa7f9",
+      "activation": true,
+      "createdAt": "2026-12-12T20:53:59.114Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-12T21:23:58.000Z"
     }
   ]
 }
