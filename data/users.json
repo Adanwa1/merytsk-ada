@@ -419,6 +419,26 @@
       "referredBy": "Anniebless",
       "createdAt": "2026-12-12T07:42:09.118Z",
       "activatedAt": "2026-12-12T07:53:40.187Z"
+    },
+    {
+      "id": "mt_user_1797066339961_456509bca829",
+      "firstName": "Aberu",
+      "lastName": "Evelyn",
+      "fullName": "Aberu Evelyn",
+      "name": "Aberu Evelyn",
+      "email": "aberuevelyn702@gmail.com",
+      "phone": "+23409045942207",
+      "username": "Evawero",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$5032dd2e538b45d4fc65c4f567d147de$9c24b481ac9ba72e9e4694a6a986fb1f14ce4d5f2bce5002a84f0d95e919242718d00d1893ae6b7b6363ccf4d06f247d22c720493a823b2319ea707a28f5327d",
+      "packageId": "novice",
+      "activationAmount": 5500,
+      "status": "active",
+      "paymentId": "mt_1797066236935_92adbd377ab7d875",
+      "referredBy": "Anniebless",
+      "createdAt": "2026-12-11T12:23:33.772Z",
+      "activatedAt": "2026-12-12T09:05:39.961Z"
     }
   ]
 }
