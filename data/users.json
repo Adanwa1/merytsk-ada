@@ -399,6 +399,26 @@
       "referredBy": "Cicitelle",
       "createdAt": "2026-12-12T02:13:22.846Z",
       "activatedAt": "2026-12-12T07:44:22.049Z"
+    },
+    {
+      "id": "mt_user_1797062020187_87ec0f504dde",
+      "firstName": "Deborah",
+      "lastName": "Azubike",
+      "fullName": "Deborah Azubike",
+      "name": "Deborah Azubike",
+      "email": "deborahazubike9@gmail.com",
+      "phone": "+23409169723168",
+      "username": "luna",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$16529542b09d61e05796a440ac8477f8$a95dfee634cdb8ccd808453485cbecb7ae45bc4d7b0abc1ea3e1cc82ec61df3b92d9477f3f15deb9167717118237e88837b30142dec7b0cd3c6a45fb3ef27c56",
+      "packageId": "trial",
+      "activationAmount": 3500,
+      "status": "active",
+      "paymentId": "mt_1797061606886_d83467d6156c8665",
+      "referredBy": "Anniebless",
+      "createdAt": "2026-12-12T07:42:09.118Z",
+      "activatedAt": "2026-12-12T07:53:40.187Z"
     }
   ]
 }
