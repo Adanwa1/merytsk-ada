@@ -4655,6 +4655,23 @@
       "status": "pending",
       "createdAt": "2026-12-12T08:47:53.841Z",
       "expiresAt": 1797151673841
+    },
+    {
+      "id": "42ad8f03-c447-4635-bdb0-6d0722bc66f6",
+      "firstName": "Chisimdi",
+      "lastName": "Emmanuel",
+      "fullName": "Chisimdi Emmanuel",
+      "email": "killyice167@gmail.com",
+      "phone": "+23408116568254",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Killy",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$04e6d66dc0f52371e5a9fea788f3ec83$e5858227f705060c6e5aeaac3184af4503afb7776a50626b977890cb15e2c7f0fd1d6dbfedb7b6be7fa62aba51f509d5f7bd1a31781e6b16f7db5f2cb806bcef",
+      "registrationTokenHash": "a2955c7086375f3927ccb3f567c26125c200e873196b7c170bc1c5edfee393f5",
+      "status": "pending",
+      "createdAt": "2026-12-12T08:51:48.439Z",
+      "expiresAt": 1797151908439
     }
   ]
 }
