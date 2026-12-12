@@ -4360,6 +4360,23 @@
       "paymentId": "mt_1797047774934_2c6972a151cfb691",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-12T03:56:16.275Z"
+    },
+    {
+      "id": "29de4d04-4cea-428b-bd84-24ebbc912652",
+      "firstName": "Benita",
+      "lastName": "Chukwuma",
+      "fullName": "Benita Chukwuma",
+      "email": "chukwumabenita73@gmail.com",
+      "phone": "+23408143876309",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "BBB",
+      "referredBy": "Cicitelle",
+      "passwordHash": "scrypt$ee8de5a9693f39a9063dd331d1286114$67e854ac1bebf292f8d8ea3989160e64eef93d6e55b6bcbdc5ac53ab6e5eafb26f7d7438a2cca4eb85519a819291c32cc7a6c826c240b75ddfb7a693979dd50e",
+      "registrationTokenHash": "0bab60ea97db784cacfae6c318ccf466fb3864ee2d0f481603be53e82c33e155",
+      "status": "pending",
+      "createdAt": "2026-12-12T04:39:40.838Z",
+      "expiresAt": 1797136780838
     }
   ]
 }
