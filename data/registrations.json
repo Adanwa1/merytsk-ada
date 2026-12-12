@@ -4797,6 +4797,23 @@
       "status": "pending",
       "createdAt": "2026-12-12T10:44:49.297Z",
       "expiresAt": 1797158689297
+    },
+    {
+      "id": "c22d4ef1-1783-4272-a3ed-e1fdaa9e6295",
+      "firstName": "Shola",
+      "lastName": "Omotuyi",
+      "fullName": "Shola Omotuyi",
+      "email": "sholaomotuyi75@gmail.com",
+      "phone": "+23408065625983",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Shola23",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$db862968b8658f14792c289062f7d7fe$4687fb8a21b2ee50b67abf317cc9d6341e4037bac609b009af2cd69b8ad825b4db9cc4ce0d61b718fd2585d974ed295c09506fd1aac9993320f49330ef7cc178",
+      "registrationTokenHash": "b41d20c1943e053e0313ae1942f245a62e83ca12a63f87ae729a37e973d8a605",
+      "status": "pending",
+      "createdAt": "2026-12-12T10:50:02.948Z",
+      "expiresAt": 1797159002948
     }
   ]
 }
