@@ -459,6 +459,26 @@
       "referredBy": "Anniebless",
       "createdAt": "2026-12-12T09:55:47.860Z",
       "activatedAt": "2026-12-12T10:07:12.743Z"
+    },
+    {
+      "id": "mt_user_1797070695339_b72a78ba2259",
+      "firstName": "Goodluck",
+      "lastName": "Endurance",
+      "fullName": "Goodluck Endurance",
+      "name": "Goodluck Endurance",
+      "email": "goodluckendurance517@gmail.com",
+      "phone": "+23408121177237",
+      "username": "Endybaby2",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$86d99bbdc26f11688cfeb4cb953f12d8$febdaa8b987523ee047d4fa3df5578f68dee2052ad578cc73782c0c789c3899212453d0e8f266172a9276c10f230d81d4a5acd5304f8e4a8f0901b05e39fef62",
+      "packageId": "director",
+      "activationAmount": 10500,
+      "status": "active",
+      "paymentId": "mt_1797070527757_6d3da7e1d914aa21",
+      "referredBy": "Anniebless",
+      "createdAt": "2026-12-12T10:04:38.692Z",
+      "activatedAt": "2026-12-12T10:18:15.338Z"
     }
   ]
 }
