@@ -5484,12 +5484,13 @@
       "bankName": "Paga",
       "feeKobo": 15000,
       "netKobo": 535000,
-      "status": "pending",
+      "status": "superseded",
       "statusTokenHash": "13815e412c93597e5e2ff0f8f18f3a583936e2cb6b420ee78fd85469a61be89e",
       "activation": true,
       "createdAt": "2026-12-12T00:23:52.840Z",
       "processedAt": null,
-      "activationExpiresAt": "2026-12-12T00:53:52.000Z"
+      "activationExpiresAt": "2026-12-12T00:53:52.000Z",
+      "supersededAt": "2026-12-12T16:30:38.872Z"
     },
     {
       "id": "mt_1797037782107_e9297186e0689d87",
@@ -6953,6 +6954,36 @@
       "createdAt": "2026-12-12T15:20:21.128Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-12T15:50:20.000Z"
+    },
+    {
+      "id": "mt_1797093037839_88777bf4cf3c1f17",
+      "registrationId": "b309034c-a9d9-4c48-bb93-e338db706cc8",
+      "reference": "mt_1797093037840_feed8cff0a",
+      "customerName": "Ibrahim Quduz",
+      "firstName": "Ibrahim",
+      "lastName": "Quduz",
+      "email": "ibrahimdamilola085@gmail.com",
+      "phone": "+23408128519232",
+      "username": "Olalankan",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$ed1e14c01aa876f957932dd6acdf6c3b$18f7fbe128569411f9c127b070d7357b6ef583d3a6b0322d08549964be43d9eb02d76b2c26c9af33c796b78511a0817504706ec7bcf315ad68dd44551feb297e",
+      "packageId": "novice",
+      "amount": 5500,
+      "amountKobo": 550000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "1880597282",
+      "accountName": "MERRY PLC",
+      "bankName": "Paga",
+      "feeKobo": 15000,
+      "netKobo": 535000,
+      "status": "pending",
+      "statusTokenHash": "babc33f8e627a722efcebdfb83755df1ceeb8cbff93cad5c49a30e1afa872f2e",
+      "activation": true,
+      "createdAt": "2026-12-12T16:30:38.872Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-12T17:00:38.000Z"
     }
   ]
 }
