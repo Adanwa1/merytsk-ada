@@ -4780,6 +4780,23 @@
       "status": "pending",
       "createdAt": "2026-12-12T10:40:06.041Z",
       "expiresAt": 1797158406041
+    },
+    {
+      "id": "c8ba544d-5135-4a27-80dd-09c7c6e4b7df",
+      "firstName": "Rose",
+      "lastName": "Enegide",
+      "fullName": "Rose Enegide",
+      "email": "roseenegide@gmail.com",
+      "phone": "+23408058055037",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "sugar",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$5f843241a075a70f38ce9ffba1cb5a17$967433d4c7567df83b58706aefa0085d04422efdc18177e89cc538ec5c8019a9ed761d1553345b2454eab85a6bc8e3a521a2aa2caa7dc274f5080e88977cb807",
+      "registrationTokenHash": "6312ad3155a4276abc8600fad19ae3521d83d017bfc995c3d4ee385b4e43b12b",
+      "status": "pending",
+      "createdAt": "2026-12-12T10:44:49.297Z",
+      "expiresAt": 1797158689297
     }
   ]
 }
