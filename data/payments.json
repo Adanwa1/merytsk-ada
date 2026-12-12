@@ -3632,12 +3632,13 @@
       "bankName": "Paga",
       "feeKobo": 7000,
       "netKobo": 343000,
-      "status": "pending",
+      "status": "superseded",
       "statusTokenHash": "937ff9417c0fd1eb14c361ecb90ebf4c5bcfdd13cea345ffd03cc8e6bf4aeca8",
       "activation": true,
       "createdAt": "2026-12-11T17:29:44.047Z",
       "processedAt": null,
-      "activationExpiresAt": "2026-12-11T17:59:43.000Z"
+      "activationExpiresAt": "2026-12-11T17:59:43.000Z",
+      "supersededAt": "2026-12-12T07:01:45.241Z"
     },
     {
       "id": "mt_1797010211027_35b7b16d0144a9da",
@@ -5915,6 +5916,36 @@
       "createdAt": "2026-12-12T06:49:47.337Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-12T07:19:47.000Z"
+    },
+    {
+      "id": "mt_1797058904180_cd6b6dc74dd410ba",
+      "registrationId": "ea29a41f-839d-4e7d-8559-e0af19304576",
+      "reference": "mt_1797058904181_c0778f71af",
+      "customerName": "Peace Omoyemwen",
+      "firstName": "Peace",
+      "lastName": "Omoyemwen",
+      "email": "peacebliss018@gmail.com",
+      "phone": "+23408117744537",
+      "username": "peace",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$52de5f70123afccb33ad6bc03430209e$d942155036a744078c053d285a8d519cc09d4d467b99b7212260bc0580d5280e181d51244488bdfd84770b53b6c6c1592d98388ad9f2d7bf87e8a6724cde64ee",
+      "packageId": "director",
+      "amount": 10500,
+      "amountKobo": 1050000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "3126263665",
+      "accountName": "MERRY PLC",
+      "bankName": "Paga",
+      "feeKobo": 40000,
+      "netKobo": 1010000,
+      "status": "pending",
+      "statusTokenHash": "cf487c69511685d92abd8fca98ac04333b01a62776ec34c3a3ce7c635461b8ad",
+      "activation": true,
+      "createdAt": "2026-12-12T07:01:45.241Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-12T07:31:45.000Z"
     }
   ]
 }
