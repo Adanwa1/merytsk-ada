@@ -4979,6 +4979,23 @@
       "paymentId": "mt_1797082791803_c011ea1ed71ae578",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-12T13:39:53.138Z"
+    },
+    {
+      "id": "9ca9ae8f-1352-42d2-b0b4-051f5ec17307",
+      "firstName": "Peace",
+      "lastName": "Owoicho",
+      "fullName": "Peace Owoicho",
+      "email": "owoichoada123@gmail.com",
+      "phone": "+23408146758199",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "love",
+      "referredBy": "Cicitelle",
+      "passwordHash": "scrypt$ed9fce6a75c7144b4417dd5aba8b71b2$4f681ae79f487755af6011f13652dc1c68fb6e050453b3dc524bc0810103e277e6cb769157f898a1adf276867734667a8b7e10336c6a1484cf172fafca65ac8f",
+      "registrationTokenHash": "bfd87333c938c911fcfc94bbd6a46096ccacae1f32b97adb170708d20280ebe0",
+      "status": "pending",
+      "createdAt": "2026-12-12T14:05:42.400Z",
+      "expiresAt": 1797170742400
     }
   ]
 }
