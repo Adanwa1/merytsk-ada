@@ -4458,6 +4458,23 @@
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-12T06:02:04.289Z",
       "activatedAt": "2026-12-12T06:04:11.649Z"
+    },
+    {
+      "id": "01f9a7ee-fb6b-43f2-9ab4-9b7446d3de53",
+      "firstName": "Kolade",
+      "lastName": "Precious",
+      "fullName": "Kolade Precious",
+      "email": "preciouskolade67@gmail.com",
+      "phone": "+23409073442243",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "preccy",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$897325e1b3c2aec4349409a92bb4c987$d71518ca8a2b0b574f79b65896cb9a3d3ad02c2a694b21fc70c01240e50e030ed82082b0e72e1c072ffbc97044da5d8d527f0389e0c80fd31a85044c3702076c",
+      "registrationTokenHash": "cd07e78f2cb28b7a5bdc2a28a8d01cc1025c8db3e1f87eb9158e606cc052f115",
+      "status": "pending",
+      "createdAt": "2026-12-12T06:17:00.224Z",
+      "expiresAt": 1797142620224
     }
   ]
 }
