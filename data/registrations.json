@@ -5242,6 +5242,23 @@
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-12T21:12:45.984Z",
       "activatedAt": "2026-12-12T21:14:29.176Z"
+    },
+    {
+      "id": "bbe783c4-aa2e-49e4-92c0-ce6863616cc1",
+      "firstName": "Jennifer",
+      "lastName": "Eneh",
+      "fullName": "Jennifer Eneh",
+      "email": "jenniferchiomaeneh@gmail.com",
+      "phone": "+23409165526521",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "jennyleeo",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$c708ada2f51f30bcd80abe7e668dbf26$09a9f1952f90775fd2e2e97e9ab655c7d2f54443b7a1051c99fd4893eb1f5882131ec23d1b9bf71d9c6dd65f9a70434f2de28f0de8600dfbbc29601ae18efb73",
+      "registrationTokenHash": "e189fd4ae5d4b9a452dfa7cd63d87b17ba7e57efc3f8dddc3318de7c3f1be300",
+      "status": "pending",
+      "createdAt": "2026-12-12T21:47:25.548Z",
+      "expiresAt": 1797198445548
     }
   ]
 }
