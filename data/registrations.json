@@ -4920,6 +4920,23 @@
       "paymentId": "mt_1797081426190_f091fc99207a511f",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-12T13:17:07.237Z"
+    },
+    {
+      "id": "2b8e12cf-316c-4ab4-a3d2-7f2a3ff89f9e",
+      "firstName": "Ubakamma",
+      "lastName": "Chidubem",
+      "fullName": "Ubakamma Chidubem",
+      "email": "ubakammajoseph5@gmail.com",
+      "phone": "+23408086688562",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "vapy",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$3f07230f21d2ad084cbdf2214b5693f4$62478f07273b178029a7089e9a89483b011c96d3cd6b6a12762ab20ea1d72374d55ef2e7e7aa244caf993ed632a32a31bdf0a15434204edba7adbe3ebb52d229",
+      "registrationTokenHash": "e8e103c4fc6cb673e76fee99b5cd136d002734907fdf7c99a87b4a2cc1b9ee1e",
+      "status": "pending",
+      "createdAt": "2026-12-12T13:35:43.948Z",
+      "expiresAt": 1797168943948
     }
   ]
 }
