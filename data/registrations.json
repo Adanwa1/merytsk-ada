@@ -4638,6 +4638,23 @@
       "paymentId": "mt_1797063884513_f3fc5b58c426d6ce",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-12T08:24:45.878Z"
+    },
+    {
+      "id": "c8119caa-c425-4ed5-bcdf-6d3043992696",
+      "firstName": "Dabor",
+      "lastName": "Utieyin",
+      "fullName": "Dabor Utieyin",
+      "email": "utieyindabor0@gmail.com",
+      "phone": "+23407084172109",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "ROSE",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$d419b1fe5452495ee163ae3fe035750b$3d9043200973784b13bc9e6f939c4e6711150c0ac2f404f49cdbf0010e241a0dcfd17d3ee678c989474570528e786197c2b9543a81c29faef7cbe631ba1104fa",
+      "registrationTokenHash": "872990c3e75fb200820a43f27dfef33f91c6e265ccf922992faf08ef4f1264e4",
+      "status": "pending",
+      "createdAt": "2026-12-12T08:47:53.841Z",
+      "expiresAt": 1797151673841
     }
   ]
 }
