@@ -4314,10 +4314,10 @@
       "status": "checkout_created",
       "createdAt": "2026-12-12T02:13:22.846Z",
       "expiresAt": 1797128002846,
-      "selectedPackage": "creator",
-      "paymentId": "mt_1797041606547_107f1e04c25620e9",
+      "selectedPackage": "director",
+      "paymentId": "mt_1797042549498_f21075357e71b62d",
       "paymentMethod": "dynamic_paga",
-      "updatedAt": "2026-12-12T02:13:28.303Z"
+      "updatedAt": "2026-12-12T02:29:10.989Z"
     }
   ]
 }
