@@ -929,10 +929,18 @@
           "type": "upload",
           "amount": 1090,
           "createdAt": "2026-12-12T21:16:38.281Z"
+        },
+        {
+          "id": "earn_upload_1797118330042_kvedow76ur",
+          "reference": "upload_2026-12-13_1",
+          "title": "Upload & Earn",
+          "type": "upload",
+          "amount": 1090,
+          "createdAt": "2026-12-12T23:32:12.011Z"
         }
       ],
-      "total": 1090,
-      "updatedAt": "2026-12-12T21:16:38.281Z"
+      "total": 2180,
+      "updatedAt": "2026-12-12T23:32:12.011Z"
     }
   }
 }
