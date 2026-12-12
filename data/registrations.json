@@ -4617,6 +4617,23 @@
       "paymentId": "mt_1797062393935_9796c3f2e7b1d77b",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-12T07:59:55.430Z"
+    },
+    {
+      "id": "dfc51c32-3bf2-41c2-8dcb-ba789d8a2ade",
+      "firstName": "Chimobi",
+      "lastName": "Peter",
+      "fullName": "Chimobi Peter",
+      "email": "chimobipeter774@gmail.com",
+      "phone": "+23408101898291",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "chiboy",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$26442d4dbc98725b5882ea70c5d3aa14$dba84abdd8df6710dead7103ee0937ca2148c33feb31e7d077c123cb3a5ea565936d9de2a545370dfae7644bc9797b28118094ed3fba6b0349ede12b28acb113",
+      "registrationTokenHash": "9d74d9d5469d3b038a4df70af83ddcc96fc153871fe15b9db4a969a5cf4441d3",
+      "status": "pending",
+      "createdAt": "2026-12-12T08:24:12.954Z",
+      "expiresAt": 1797150252954
     }
   ]
 }
