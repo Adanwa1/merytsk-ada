@@ -4534,6 +4534,23 @@
       "status": "pending",
       "createdAt": "2026-12-12T07:16:44.405Z",
       "expiresAt": 1797146204405
+    },
+    {
+      "id": "f514ea84-e04c-4256-af89-f28de9599b46",
+      "firstName": "Williams",
+      "lastName": "Praise",
+      "fullName": "Williams Praise",
+      "email": "williamsighofosi75@gmail.com",
+      "phone": "+23407079543713",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "praise",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$79ef175bd0bd39be80f99bb274885e25$acaea98f46e3c9fcf84e6037d83636b0c199fb77b3c572fdcb9de3df2256e6a7e737d5005ad4a518f6223524be2fd1e50f645130281ce7d9ded2b3dcf47de0e6",
+      "registrationTokenHash": "7b7d0ee5c4b2353c4e43070f8cc71aeaeb379b927e6dee243e1e2647524446eb",
+      "status": "pending",
+      "createdAt": "2026-12-12T07:31:53.116Z",
+      "expiresAt": 1797147113116
     }
   ]
 }
