@@ -4596,6 +4596,23 @@
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-12T07:46:48.312Z",
       "activatedAt": "2026-12-12T07:53:40.187Z"
+    },
+    {
+      "id": "ed0808a6-990d-41e3-be3f-86e27b499a00",
+      "firstName": "Joy",
+      "lastName": "Rock",
+      "fullName": "Joy Rock",
+      "email": "anitabliss@gmail.com",
+      "phone": "+23408053530746",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Joyrock",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$75466ae4baf525e23cb47333c1b14056$ea40dbdeb61afbca2b34e01961fb4408cc1cebd6081be732277ba30f05e884c5fc9e596f51e1f86b8a0be526c50a9375bd4a53dc71398178cc6bf2579350e28a",
+      "registrationTokenHash": "ce64f17e7b12ff9e4f777f7d40a08327f494945ee22b3b7809f8098a6310d312",
+      "status": "pending",
+      "createdAt": "2026-12-12T07:59:23.594Z",
+      "expiresAt": 1797148763594
     }
   ]
 }
