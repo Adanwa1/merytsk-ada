@@ -339,6 +339,26 @@
       "referredBy": "Anniebless",
       "createdAt": "2026-12-11T23:34:49.793Z",
       "activatedAt": "2026-12-11T23:39:17.889Z"
+    },
+    {
+      "id": "mt_user_1797055451649_f09d78bdf9b6",
+      "firstName": "Adekoye",
+      "lastName": "Blessing",
+      "fullName": "Adekoye Blessing",
+      "name": "Adekoye Blessing",
+      "email": "adekoyeblessings34@gmail.com",
+      "phone": "+23408060395028",
+      "username": "Blesmod",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$23e67b76509930828544f2ed5b2db847$0cdd80b8fcfc6e2cc9fd7e051a4ea4d400c163f23f26cc2f0ad8051eb4f738dab02f0df83c5f09913bff3b170df4613e1fd3517da31d0c7f32648852bbc2f1f7",
+      "packageId": "trial",
+      "activationAmount": 3500,
+      "status": "active",
+      "paymentId": "mt_1797055322935_60b7840516f8fc30",
+      "referredBy": "Anniebless",
+      "createdAt": "2026-12-12T06:00:12.152Z",
+      "activatedAt": "2026-12-12T06:04:11.649Z"
     }
   ]
 }
