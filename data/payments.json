@@ -7427,6 +7427,36 @@
       "createdAt": "2026-12-13T05:37:56.297Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-13T06:07:56.000Z"
+    },
+    {
+      "id": "mt_1797141281333_14f3a2bb910a07f3",
+      "registrationId": "94bfe39e-cc64-4bf3-bde1-50397ef31747",
+      "reference": "mt_1797141281334_9155796177",
+      "customerName": "Soor Peter",
+      "firstName": "Soor",
+      "lastName": "Peter",
+      "email": "gentlepeter20@gmail.com",
+      "phone": "+23408055239473",
+      "username": "soor",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$70f1744fe150bf861bb728eef3fedcca$204d081739c7d392f019078b0359027a97a798e9bbc61ae301f7dec38cdb989868f656780eff433bcbebe05b145ed40ef880d68d80708c38e41abc03c69b15c8",
+      "packageId": "director",
+      "amount": 10500,
+      "amountKobo": 1050000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "2318541318",
+      "accountName": "MERRY PLC",
+      "bankName": "Paga",
+      "feeKobo": 40000,
+      "netKobo": 1010000,
+      "status": "pending",
+      "statusTokenHash": "8212a8f1899c6d8721161d536b78bae81485dc3052ee381258d6677379b33d5b",
+      "activation": true,
+      "createdAt": "2026-12-13T05:54:42.814Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-13T06:24:42.000Z"
     }
   ]
 }
