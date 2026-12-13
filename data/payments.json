@@ -7487,6 +7487,36 @@
       "createdAt": "2026-12-13T07:55:06.111Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-13T08:25:05.000Z"
+    },
+    {
+      "id": "mt_1797154561423_072991790fa2f44c",
+      "registrationId": "5f4d53b7-1353-4bb4-9e71-0a50d7c6f424",
+      "reference": "mt_1797154561423_236d5150fa",
+      "customerName": "Etare Oghenegare",
+      "firstName": "Etare",
+      "lastName": "Oghenegare",
+      "email": "roman3050emp@gmail.com",
+      "phone": "+23409031102890",
+      "username": "Garefx",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$0e28ec872f8497fec08496255e3de0ba$c987c67febcea8cd53b03ea1195f19e453aeff0048d455942c65a4ae3bbc062d1a1d2eb35f48e615b672f4074820125bc4489c7f075594f79f8514c8cc9cab94",
+      "packageId": "trial",
+      "amount": 3500,
+      "amountKobo": 350000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "2954672104",
+      "accountName": "MERRY PLC",
+      "bankName": "Paga",
+      "feeKobo": 7000,
+      "netKobo": 343000,
+      "status": "pending",
+      "statusTokenHash": "875a89eac5e4127bc52e7efe1c731302cde46fb52eaee79a816fa388c9bd1109",
+      "activation": true,
+      "createdAt": "2026-12-13T09:36:02.830Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-13T10:06:02.000Z"
     }
   ]
 }
