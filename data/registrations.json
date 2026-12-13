@@ -5497,6 +5497,23 @@
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-13T12:08:53.843Z",
       "activatedAt": "2026-12-13T12:11:23.931Z"
+    },
+    {
+      "id": "8b7b0f09-df26-45ff-afdd-1078c9f9df01",
+      "firstName": "Sandra",
+      "lastName": "Budu",
+      "fullName": "Sandra Budu",
+      "email": "budusandra0@gmail.com",
+      "phone": "+233543895817",
+      "country": "Ghana",
+      "countryCode": "+233",
+      "username": "kuu",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$27018f4ab36532efcb6ce9be68a43980$d8124721293c976c2af4ecb6403a49fb45348102811032f572d6c830cb237a44a1d7eaf5d3de995f37bf6d39db3e36327302b40879bcee83ea1f90747611993b",
+      "registrationTokenHash": "8852f4068aff728335aa28d34fa6c53b5794fb5028b92965f4adf6c56a0e46bd",
+      "status": "pending",
+      "createdAt": "2026-12-13T13:03:06.099Z",
+      "expiresAt": 1797253386099
     }
   ]
 }
