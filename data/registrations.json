@@ -5777,6 +5777,23 @@
       "paymentId": "mt_1797200987000_c364447b8e42dccf",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-13T22:29:48.185Z"
+    },
+    {
+      "id": "fefd9911-9199-4aa9-ab59-3d8e7bc429a0",
+      "firstName": "Ann Baby",
+      "lastName": "Joy",
+      "fullName": "Ann Baby Joy",
+      "email": "anabelajoy19902@gmail.com",
+      "phone": "+23408034176242",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Anaspecial",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$b0305fb3122907c6ade69648bce61587$19c2882e7afc10223e16d14e3e9b0b97da344a4f23c789d4164660fa49b70af919885a06610351316df94090ab149878470f2d9d6860c1568d11d1babd482fa9",
+      "registrationTokenHash": "f29cded9b4e9041b6980ee029599cc35a2f7e19f71d2ffa7c4ea3f06646ffee0",
+      "status": "pending",
+      "createdAt": "2026-12-13T22:35:06.349Z",
+      "expiresAt": 1797287706349
     }
   ]
 }
