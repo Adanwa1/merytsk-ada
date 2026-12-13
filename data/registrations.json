@@ -5436,6 +5436,23 @@
       "paymentId": "mt_1797148504773_064fc611973141fe",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-13T07:55:06.111Z"
+    },
+    {
+      "id": "f1b3a410-dacd-45c7-b0ee-b4b841b17bb5",
+      "firstName": "Chidera Victoria",
+      "lastName": "Chukwu",
+      "fullName": "Chidera Victoria Chukwu",
+      "email": "victoriachukwu2006@gmail.com",
+      "phone": "+23407047612400",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "vikyboss",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$8373c5524787b30a69906948e410ed50$5966a09953b5dcd133f8b9f9b7e76e084e0a0cac3bed27ede8a9646c31b5a1520166ebd0328a28fc9fbc6ed8bf413eeaefc28b31a0be9f15dc307154a6f36198",
+      "registrationTokenHash": "eb8a50d9eea29b6807783182c2c30fc036c15bbf0579b08d74d19037a0c4641f",
+      "status": "pending",
+      "createdAt": "2026-12-13T07:56:41.911Z",
+      "expiresAt": 1797235001911
     }
   ]
 }
