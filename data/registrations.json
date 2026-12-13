@@ -5318,6 +5318,23 @@
       "status": "pending",
       "createdAt": "2026-12-13T00:36:03.215Z",
       "expiresAt": 1797208563215
+    },
+    {
+      "id": "9f66f9a3-0b9a-4d99-9a87-f0b019d4b1e6",
+      "firstName": "Abidemi",
+      "lastName": "Tolulope",
+      "fullName": "Abidemi Tolulope",
+      "email": "opeyemiabub23@icloud.com",
+      "phone": "+23408110158791",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Bidemix",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$3476b48f58e32c271a1d27ca18b1db92$023f7e4250834b0402bd81b39687b492c16ea52c1f389c75acb002e9debb5645c9032013ca4ae4972b403f8f8279fa2421108645142e5257d7b7db6f1f91b9be",
+      "registrationTokenHash": "96cc1e010aaa072a74489a5e1db784664e5f81f5684770ddffc210f6bb4be413",
+      "status": "pending",
+      "createdAt": "2026-12-13T01:09:07.278Z",
+      "expiresAt": 1797210547278
     }
   ]
 }
