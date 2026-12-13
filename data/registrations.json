@@ -5646,6 +5646,23 @@
       "status": "pending",
       "createdAt": "2026-12-13T18:55:57.030Z",
       "expiresAt": 1797274557030
+    },
+    {
+      "id": "5d18f4cf-3434-4b8b-acea-286c60ffa2c2",
+      "firstName": "Mabel",
+      "lastName": "Osueke",
+      "fullName": "Mabel Osueke",
+      "email": "osuekemabel26@gmail.com",
+      "phone": "+23408052520746",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "mabel26",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$e582242b379ae3b3e6d46f3d60afe37c$f5fb53154b80c3309d32c70e3def6babf0fd0d67a7c60d4ebdea12a819aa48fcb13028dcf1a626cfa87623ed200c12cc9f95a9cf3d2625d5bfc15eccde40a126",
+      "registrationTokenHash": "58855acb44414b34b512764c7a6f50a284cba5ef47ca5a0b77bb06baaecc4920",
+      "status": "pending",
+      "createdAt": "2026-12-13T19:01:35.577Z",
+      "expiresAt": 1797274895577
     }
   ]
 }
