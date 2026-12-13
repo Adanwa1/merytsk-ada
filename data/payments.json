@@ -7683,6 +7683,36 @@
       "createdAt": "2026-12-13T20:15:11.663Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-13T20:45:11.000Z"
+    },
+    {
+      "id": "mt_1797197531972_2385de3ea7fed463",
+      "registrationId": "a6dc22b8-fd37-4aa8-bc2b-8aaba2b1413b",
+      "reference": "mt_1797197531972_2a4be09dec",
+      "customerName": "Jjjhff Kujjht",
+      "firstName": "Jjjhff",
+      "lastName": "Kujjht",
+      "email": "uuts@gmaip.con",
+      "phone": "+23408156666688",
+      "username": "Jjjjjii",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$4c3096b77895b60479ed8afaad706d2f$5698fe13bea8f71b190f9dcbf9df60cdde640728eaf59fadc9ee6b2b20af89b1cae9f4d26a20d659db22fd260c0c30600cdad1c55e9fb8afbec9a14c7241307e",
+      "packageId": "trial",
+      "amount": 3500,
+      "amountKobo": 350000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "0593284359",
+      "accountName": "MERRY PLC",
+      "bankName": "Paga",
+      "feeKobo": 7000,
+      "netKobo": 343000,
+      "status": "pending",
+      "statusTokenHash": "3b326998baad9b2242116627638dd31b082b0b485a016f9401da62ffb1c21710",
+      "activation": true,
+      "createdAt": "2026-12-13T21:32:13.136Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-13T22:02:12.000Z"
     }
   ]
 }
