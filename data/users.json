@@ -579,6 +579,26 @@
       "referredBy": "Anniebless",
       "createdAt": "2026-12-13T12:08:31.743Z",
       "activatedAt": "2026-12-13T12:11:23.931Z"
+    },
+    {
+      "id": "mt_user_1797183805615_9202d773c2d1",
+      "firstName": "Chimobi",
+      "lastName": "Peter",
+      "fullName": "Chimobi Peter",
+      "name": "Chimobi Peter",
+      "email": "chimobipeterclever346@gmail.com",
+      "phone": "+23408101898291",
+      "username": "chiboy",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$f70a3393f1aa5d943e3acb5ca6e6f477$ccdc21a586de478470de8580680cbb77ba689eaad31600702a06936534bacf086526045263ff1a313275fe1c063d055f181ea640e8fe6c2076c20317bfb98b60",
+      "packageId": "trial",
+      "activationAmount": 3500,
+      "status": "active",
+      "paymentId": "mt_1797183680537_19d8b5dd225af8dd",
+      "referredBy": "Anniebless",
+      "createdAt": "2026-12-13T17:41:12.865Z",
+      "activatedAt": "2026-12-13T17:43:25.615Z"
     }
   ]
 }
