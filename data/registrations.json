@@ -5680,6 +5680,23 @@
       "status": "pending",
       "createdAt": "2026-12-13T19:16:26.264Z",
       "expiresAt": 1797275786264
+    },
+    {
+      "id": "76eeecf7-d421-40e2-af96-0338f6a97cb8",
+      "firstName": "Sherifat",
+      "lastName": "Manman",
+      "fullName": "Sherifat Manman",
+      "email": "wizzyruth04@gmail.com",
+      "phone": "+23409033252565",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "sherifat12",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$63bb047c49fe9d89fe8646a7c12fe42b$7e31aa9916eb91a67a66e1fef61b8379a39373d468f6e926c6a7c7872f624fc392a9527384a2f503453a97c5c61c4f7874a625ba0be23ff2f4338796ea9862e3",
+      "registrationTokenHash": "fc254375b2b3c9b2b5337df4fb949c90a2c60b2c963fe022557d8ac2a8ff3273",
+      "status": "pending",
+      "createdAt": "2026-12-13T19:16:33.996Z",
+      "expiresAt": 1797275793996
     }
   ]
 }
