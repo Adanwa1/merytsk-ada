@@ -5398,6 +5398,23 @@
       "paymentId": "mt_1797140274917_f87487b678e9773b",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-13T05:37:56.297Z"
+    },
+    {
+      "id": "7637fd45-2a5e-4f30-af99-cc7f35e8fda5",
+      "firstName": "Ogbnna",
+      "lastName": "Timothy",
+      "fullName": "Ogbnna Timothy",
+      "email": "timothyogbnna@gmail.com",
+      "phone": "+23408113748145",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "TIMOTHY",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$2a4df4df99f500ed5d581f48cb0d52cb$579c0eaff20c773355791b24eb09eedefa727371f167025be135636c0c75b75080b1873471b4af12eaf6f263932b6e0eddebf8aa38d60a84a970bed12927eeee",
+      "registrationTokenHash": "0e68c1d6be59ee471c7bd5f29a4abcb02619bbe31b2fc99fd160401c66c60281",
+      "status": "pending",
+      "createdAt": "2026-12-13T07:51:12.018Z",
+      "expiresAt": 1797234672018
     }
   ]
 }
