@@ -539,6 +539,26 @@
       "referredBy": "Anniebless",
       "createdAt": "2026-12-12T21:05:40.874Z",
       "activatedAt": "2026-12-12T21:14:29.176Z"
+    },
+    {
+      "id": "mt_user_1797154622980_d42f61033962",
+      "firstName": "Etare",
+      "lastName": "Oghenegare",
+      "fullName": "Etare Oghenegare",
+      "name": "Etare Oghenegare",
+      "email": "roman3050emp@gmail.com",
+      "phone": "+23409031102890",
+      "username": "Garefx",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$0e28ec872f8497fec08496255e3de0ba$c987c67febcea8cd53b03ea1195f19e453aeff0048d455942c65a4ae3bbc062d1a1d2eb35f48e615b672f4074820125bc4489c7f075594f79f8514c8cc9cab94",
+      "packageId": "trial",
+      "activationAmount": 3500,
+      "status": "active",
+      "paymentId": "mt_1797154561423_072991790fa2f44c",
+      "referredBy": "Anniebless",
+      "createdAt": "2026-12-13T09:35:55.461Z",
+      "activatedAt": "2026-12-13T09:37:02.980Z"
     }
   ]
 }
