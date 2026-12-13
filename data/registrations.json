@@ -5335,6 +5335,23 @@
       "status": "pending",
       "createdAt": "2026-12-13T01:09:07.278Z",
       "expiresAt": 1797210547278
+    },
+    {
+      "id": "65697058-fbd7-44fc-8c07-13155e33c0d0",
+      "firstName": "Jane",
+      "lastName": "Cocoa",
+      "fullName": "Jane Cocoa",
+      "email": "janecutie92@gmail.com",
+      "phone": "+23408154440107",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Janie",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$fa68b49bf8e4518799c4ab760c439353$885ba9c9eb2f3b69e528c6d8c55fcf5e498668923608798fb01ab31c2c8b97fd544eb0f53f9a8cf5f53b4ca9c6b0f0fca3032e1b96052f30993182faabbf9ab6",
+      "registrationTokenHash": "d41345a8184415a4d28ed06523f2316d4082daea44f0148e571047ccb95826fe",
+      "status": "pending",
+      "createdAt": "2026-12-13T04:12:43.570Z",
+      "expiresAt": 1797221563570
     }
   ]
 }
