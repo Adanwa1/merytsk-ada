@@ -5415,6 +5415,23 @@
       "status": "pending",
       "createdAt": "2026-12-13T07:51:12.018Z",
       "expiresAt": 1797234672018
+    },
+    {
+      "id": "dfd493e9-f496-494b-bb09-331f8c7971e4",
+      "firstName": "Eberechukwu",
+      "lastName": "Emesim",
+      "fullName": "Eberechukwu Emesim",
+      "email": "eberechukwup1@gmail.com",
+      "phone": "+23408113848779",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Eberechukw",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$16acaee6f08f80dca887fa16711a27b2$77ba7a0a4dd5dda01614ffb3d30c957bcf671a0599b84a103f4b4b6f2e1a150ae73df8c73e918f46bd1081d666dce86622f64b022d4c7c9ffbcf9ed210467298",
+      "registrationTokenHash": "3841af9e08b320b62af4fa970f5344c6276c065e899077eedf3d21727a6c344f",
+      "status": "pending",
+      "createdAt": "2026-12-13T07:54:12.186Z",
+      "expiresAt": 1797234852186
     }
   ]
 }
