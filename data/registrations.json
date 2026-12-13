@@ -5356,6 +5356,23 @@
       "paymentId": "mt_1797135200610_77a8301c4a47b5ff",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-13T04:13:21.748Z"
+    },
+    {
+      "id": "94bfe39e-cc64-4bf3-bde1-50397ef31747",
+      "firstName": "Soor",
+      "lastName": "Peter",
+      "fullName": "Soor Peter",
+      "email": "gentlepeter20@gmail.com",
+      "phone": "+23408055239473",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "soor",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$70f1744fe150bf861bb728eef3fedcca$204d081739c7d392f019078b0359027a97a798e9bbc61ae301f7dec38cdb989868f656780eff433bcbebe05b145ed40ef880d68d80708c38e41abc03c69b15c8",
+      "registrationTokenHash": "d547f045f193d1f417d75d4dc574ebfb7629abff560e9ebb31304f552b080d28",
+      "status": "pending",
+      "createdAt": "2026-12-13T05:31:25.490Z",
+      "expiresAt": 1797226285490
     }
   ]
 }
