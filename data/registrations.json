@@ -5756,6 +5756,23 @@
       "paymentId": "mt_1797197531972_2385de3ea7fed463",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-13T21:32:13.136Z"
+    },
+    {
+      "id": "7528ee5f-1729-49e0-8779-65a9f1a46001",
+      "firstName": "Hannah",
+      "lastName": "Joy",
+      "fullName": "Hannah Joy",
+      "email": "ezehhannahjoy@gmail.com",
+      "phone": "+23408034176242",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Anaspecial",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$e53d3358ba4d629c7cf6746c20d0899a$8ec377eac62c578cba45521d29e8aa3aead785eb33b2b25ea93d0a2d825adff4aa8fc2df7fa2d703ba1ca1adf9b1dcab4b4e1d57d73c0f1e217acf0128f522f7",
+      "registrationTokenHash": "c53e0ea6f93c6f8a162e0ef08cfc617f2e3db01a9a4e3cedb9446cc85be7db6e",
+      "status": "pending",
+      "createdAt": "2026-12-13T22:28:38.986Z",
+      "expiresAt": 1797287318986
     }
   ]
 }
