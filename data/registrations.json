@@ -5578,6 +5578,23 @@
       "paymentId": "mt_1797186473241_828f0b9c523dbb76",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-13T18:27:54.746Z"
+    },
+    {
+      "id": "8bbc24fc-4d27-4c82-94a1-9bd1186666c6",
+      "firstName": "Joy",
+      "lastName": "Ann",
+      "fullName": "Joy Ann",
+      "email": "jchiomakanu@gmail.com",
+      "phone": "+23409039051354",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Ann",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$fc2c1b1aab085c55349b5ca2d9e48bb1$ff8b25f1a5caf21f19f3a3a4eeede2c43b172958b5d10f95660b783c79ec00acdbce280b79a34106261cef72896384474fe1b198b5ad068e984943968ac99535",
+      "registrationTokenHash": "4764c67f665a7d5f3ae2c8c42bc7a07b3bfab6550ff3ab92480c5cb412c8f5f3",
+      "status": "pending",
+      "createdAt": "2026-12-13T18:43:56.535Z",
+      "expiresAt": 1797273836535
     }
   ]
 }
