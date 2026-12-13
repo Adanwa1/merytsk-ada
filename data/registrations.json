@@ -5697,6 +5697,23 @@
       "status": "pending",
       "createdAt": "2026-12-13T19:16:33.996Z",
       "expiresAt": 1797275793996
+    },
+    {
+      "id": "9ee35aa4-3d1f-49ad-be53-44c755c9cc3e",
+      "firstName": "TAIBA",
+      "lastName": "Isiyak",
+      "fullName": "TAIBA Isiyak",
+      "email": "itayiba@gmail.com",
+      "phone": "+23423481388172",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "isiyaktaib",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$d5b958a750f903e6e493d523569149a8$8222f016c588341e78d647ad22592818623417c7b8cc53601e11076c15021a084af498dbb2118ee453d15a25aff9eef50578b45335a185d23aaf8b005f20e9d8",
+      "registrationTokenHash": "182dad629a45bd50e18a134c480c5bb30eb6d1d18133b0069d25b77e9f7aa740",
+      "status": "pending",
+      "createdAt": "2026-12-13T20:03:17.532Z",
+      "expiresAt": 1797278597532
     }
   ]
 }
