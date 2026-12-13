@@ -5557,6 +5557,23 @@
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-13T17:41:21.883Z",
       "activatedAt": "2026-12-13T17:43:25.615Z"
+    },
+    {
+      "id": "a3940b82-2a63-4d06-835b-34f9c610b232",
+      "firstName": "Olivia",
+      "lastName": "Adesida",
+      "fullName": "Olivia Adesida",
+      "email": "adesidaolivia@gmail.com",
+      "phone": "+23408050422681",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Olivia",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$7a095af0c15ed9c3568de0eeec7a55e7$2e1d51f3772b3effec1f2c22a2d7af8afe7be8e115ffc166aa689a9bbb34e540d7de7477dd8f4dc0736b5b31b6510701cf848061387796de6c55a42d334f68e6",
+      "registrationTokenHash": "e9f379245fc2870eda2ca4b617dbf6dd5f390163ec90d4123334f9b29a5e456e",
+      "status": "pending",
+      "createdAt": "2026-12-13T18:27:43.858Z",
+      "expiresAt": 1797272863858
     }
   ]
 }
