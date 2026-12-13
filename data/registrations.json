@@ -5595,6 +5595,23 @@
       "status": "pending",
       "createdAt": "2026-12-13T18:43:56.535Z",
       "expiresAt": 1797273836535
+    },
+    {
+      "id": "721194cf-c1ab-4fd0-bead-64dd46f298d4",
+      "firstName": "Jennifer",
+      "lastName": "Osueke",
+      "fullName": "Jennifer Osueke",
+      "email": "jaynnieosueke@gmail.com",
+      "phone": "+23409160286785",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Jaynnie123",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$0895917109fe4fff8fc5536c83cc9385$9b0c137f1c8a779c3c0207e6de13f91b5359d4342e2c19372f418f75a53e44f430bbaab394ca622a2f7918b40eb1e403c8e4b945d4e73dac8daa12bc555a1fc7",
+      "registrationTokenHash": "908a7ef5964b0d914dd7e0f28f3f94f914fa4e09140787ecb4413bf310890391",
+      "status": "pending",
+      "createdAt": "2026-12-13T18:51:14.221Z",
+      "expiresAt": 1797274274221
     }
   ]
 }
