@@ -5663,6 +5663,23 @@
       "status": "pending",
       "createdAt": "2026-12-13T19:01:35.577Z",
       "expiresAt": 1797274895577
+    },
+    {
+      "id": "7b33f4e1-0521-46d4-ac21-749215e24c24",
+      "firstName": "Wisdom",
+      "lastName": "Chinedu",
+      "fullName": "Wisdom Chinedu",
+      "email": "bigwizzy0419@gmail.com",
+      "phone": "+23409169033342",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "bigwizzy04",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$ad45762001c7cc0fb5c2dcaa454a1f90$5edfd9d60cb0aa65c3437fadbac6c9b2c137b7d340ca5398cd8b0aa526020dfcabb4ecc7e5840766766d6b724f3237c4943e767112afba94ea59d9e86350ba07",
+      "registrationTokenHash": "af420bffbaef6d918a3ca63d30c712186f5b70a05d8d81aebd495b445ccfb030",
+      "status": "pending",
+      "createdAt": "2026-12-13T19:16:26.264Z",
+      "expiresAt": 1797275786264
     }
   ]
 }
