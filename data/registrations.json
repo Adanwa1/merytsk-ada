@@ -5453,6 +5453,23 @@
       "status": "pending",
       "createdAt": "2026-12-13T07:56:41.911Z",
       "expiresAt": 1797235001911
+    },
+    {
+      "id": "5f4d53b7-1353-4bb4-9e71-0a50d7c6f424",
+      "firstName": "Etare",
+      "lastName": "Oghenegare",
+      "fullName": "Etare Oghenegare",
+      "email": "roman3050emp@gmail.com",
+      "phone": "+23409031102890",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Garefx",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$0e28ec872f8497fec08496255e3de0ba$c987c67febcea8cd53b03ea1195f19e453aeff0048d455942c65a4ae3bbc062d1a1d2eb35f48e615b672f4074820125bc4489c7f075594f79f8514c8cc9cab94",
+      "registrationTokenHash": "22ad698739f70f74bc384bc1ba3ff8d94f9049d66b4f1cdebef311921768eb67",
+      "status": "pending",
+      "createdAt": "2026-12-13T09:35:55.461Z",
+      "expiresAt": 1797240955461
     }
   ]
 }
