@@ -5373,6 +5373,23 @@
       "status": "pending",
       "createdAt": "2026-12-13T05:31:25.490Z",
       "expiresAt": 1797226285490
+    },
+    {
+      "id": "67719349-30b0-420b-92c3-6cd4ca3cf748",
+      "firstName": "Ibrahim",
+      "lastName": "Gbolahan",
+      "fullName": "Ibrahim Gbolahan",
+      "email": "ibrahimolunloye0@gmail.com",
+      "phone": "+23408159546332",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "highbee",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$feb71d0915ac7faa22c9f83bd9d0b43d$5e54479ca8e6c5385fa4c9d4d35d70b23637cf0192e5f22897ac1dbc6a198561455d117a20624bc95c5fc8dd93a4090e8fe8740ccaa4cb5f7b7f2fa15500e0e0",
+      "registrationTokenHash": "671038abb43ed41f6aeb7de467af31f151f64a4dc5541475b08fc23abe63469b",
+      "status": "pending",
+      "createdAt": "2026-12-13T05:37:25.891Z",
+      "expiresAt": 1797226645891
     }
   ]
 }
