@@ -5629,6 +5629,23 @@
       "status": "pending",
       "createdAt": "2026-12-13T18:51:21.930Z",
       "expiresAt": 1797274281930
+    },
+    {
+      "id": "693daff3-b58b-4def-b1dd-56a382a4d11f",
+      "firstName": "John",
+      "lastName": "Blessed",
+      "fullName": "John Blessed",
+      "email": "anitaosuek@gmail.com",
+      "phone": "+23408063639745",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Vinvan01",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$65ba53f32a5c4dc7dadbe586d78d5cb0$a66076e0d88a0754c65b596a8e80317345b8bdadc66700e1be350623a30e5a18140faf2622fcf5df0899a0c178ffd6e86c99ab7197eabcd96405c655112c8153",
+      "registrationTokenHash": "55141eded6f730a2c1b1259ae8ea966d7a9a19ff0fef3f5e6b4e7b81ac4d29bc",
+      "status": "pending",
+      "createdAt": "2026-12-13T18:55:57.030Z",
+      "expiresAt": 1797274557030
     }
   ]
 }
