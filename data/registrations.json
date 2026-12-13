@@ -5514,6 +5514,23 @@
       "status": "pending",
       "createdAt": "2026-12-13T13:03:06.099Z",
       "expiresAt": 1797253386099
+    },
+    {
+      "id": "8c21d1f5-70cb-4525-8e7d-0dbe9a461e5b",
+      "firstName": "Khadijat",
+      "lastName": "Makanjuola",
+      "fullName": "Khadijat Makanjuola",
+      "email": "khadijatmak@gmail.com",
+      "phone": "+23409073954186",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "bola",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$321edc6933d4ffc9fed2756386b824fb$168f5bf8b09d521e82a9249fd96496b9e7af4eab3f652e597399ad48014c92a2e948b4d2abc067d59a680ea7fbb48be166271d75b9c172f03283c08323a54e9f",
+      "registrationTokenHash": "4b24425af69b59efe07b2886e338a6c55b41b8c2d4a43534a6a3c03bacb4d157",
+      "status": "pending",
+      "createdAt": "2026-12-13T15:13:58.155Z",
+      "expiresAt": 1797261238155
     }
   ]
 }
