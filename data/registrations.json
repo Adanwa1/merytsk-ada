@@ -5833,6 +5833,23 @@
       "status": "pending",
       "createdAt": "2026-12-14T06:11:53.329Z",
       "expiresAt": 1797315113329
+    },
+    {
+      "id": "22e081d2-d9e2-45bd-a0fa-78b43c642ba6",
+      "firstName": "Faith",
+      "lastName": "Ifeanyi",
+      "fullName": "Faith Ifeanyi",
+      "email": "okukeregoodnews9@gmail.com",
+      "phone": "+23409131417540",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Osademe",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$06f176550ec97a2269d058360af9d0a7$bd776969a9acde5bf0c52fa7d97cf550d1eed4c855d8f53a553cfe5ec4a97eb59d656b3e69db9ade1ff76be55889d7072d24ee335ec2829cae0d2247132c64d5",
+      "registrationTokenHash": "e42bc3ce50d44008fe3133dd6638a5b5073714ff555d2b1e5c145102dfef6e22",
+      "status": "pending",
+      "createdAt": "2026-12-14T06:30:47.884Z",
+      "expiresAt": 1797316247884
     }
   ]
 }
