@@ -819,6 +819,26 @@
       "referredBy": "Anniebless",
       "createdAt": "2026-12-14T16:50:00.904Z",
       "activatedAt": "2026-12-14T16:57:25.502Z"
+    },
+    {
+      "id": "mt_user_1797267977479_0c91f95a3bbf",
+      "firstName": "Victory",
+      "lastName": "ikechukwu",
+      "fullName": "Victory ikechukwu",
+      "name": "Victory ikechukwu",
+      "email": "ikechukwuv92@gmail.com",
+      "phone": "+23408057037906",
+      "username": "Ikechukwu1",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$16547bd8c0ede186c8af31ec331c0ae1$f6f165c9ba04efdd23274de171dadcbd56d195aa671fcbf642afdad369c84e75276122738b88e1ad1b6c364c26faf164cf95fc70d86bffc0b224ac8b859a148c",
+      "packageId": "trial",
+      "activationAmount": 3500,
+      "status": "active",
+      "paymentId": "mt_1797267818038_7c7f58a62ba3c09a",
+      "referredBy": "Anniebless",
+      "createdAt": "2026-12-14T17:03:31.329Z",
+      "activatedAt": "2026-12-14T17:06:17.479Z"
     }
   ]
 }
