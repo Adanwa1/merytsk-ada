@@ -7265,6 +7265,29 @@
       "paymentId": "mt_1797286444064_47533f2732602e7f",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-14T22:14:05.769Z"
+    },
+    {
+      "id": "bbe889ae-1a4c-4b21-82f3-81a7742d7ece",
+      "firstName": "Grace",
+      "lastName": "Samuel",
+      "fullName": "Grace Samuel",
+      "email": "gracelight613@gmail.com",
+      "phone": "+23407063735821",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Gracelight",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$a67d85ca74bd4f3998e38e48c4851a80$0c094bcfd5c07176f3a4e0085a10ab83ca0bcf7c56765c39120741f25ee429135d092d04b56fd3bc02a645e5d7f1eb3159e839b9791a04aa82f74d2dfbd449c8",
+      "registrationTokenHash": "25cd51da312aa7ea27a294cf560cdc55e170b8725bce7388e52f1ee3d7f8f1ca",
+      "encryptedRegistrationToken": {
+        "iv": "9618a30c5927142b8d85d99a",
+        "tag": "4563743fb3962b69fc97a02ded67781f",
+        "data": "cd540725ee4927f0db209006a4d55321baef959fb6bf4bdc0d6886f856d3937e61adc7a39c0b96f90327a4f4e5206735d0de24461cfa979e2905ea107393ee74"
+      },
+      "idempotencyKeyHash": "227cea05df3ab443aabb1e94d23c70228f64ff19a78bf4e0140130c1694eb851",
+      "status": "pending",
+      "createdAt": "2026-12-14T22:37:21.742Z",
+      "expiresAt": 1797374241742
     }
   ]
 }
