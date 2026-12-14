@@ -6017,6 +6017,23 @@
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-14T11:12:28.890Z",
       "activatedAt": "2026-12-14T11:13:48.866Z"
+    },
+    {
+      "id": "6dfa294a-acb3-4071-955d-00f0e5ae2d09",
+      "firstName": "Precious",
+      "lastName": "Nkechinyere",
+      "fullName": "Precious Nkechinyere",
+      "email": "preciousnkechinyere235@gmail.com",
+      "phone": "+23407061115716",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "presh01",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$c641b5868f4b82f3c1abeef3a52634f2$dc5171b2ccb325bae881a744ee50dbcbe083687186c40f0509e12492028326f69ff1b03c106ba5dd8954b95079c0d0cc29fe7f707138c847bae355b7f12c1204",
+      "registrationTokenHash": "49c30949be575f4e567c868293d3f788f71d818c9305442f2cea0260d7ab029a",
+      "status": "pending",
+      "createdAt": "2026-12-14T11:25:22.302Z",
+      "expiresAt": 1797333922302
     }
   ]
 }
