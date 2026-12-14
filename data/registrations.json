@@ -7156,6 +7156,29 @@
       "paymentId": "mt_1797284381945_462548c122dc62e1",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-14T21:39:43.668Z"
+    },
+    {
+      "id": "eee852fe-bdaa-4cfc-97cf-9825a0ef9463",
+      "firstName": "Bright",
+      "lastName": "Sambo",
+      "fullName": "Bright Sambo",
+      "email": "brightsambo739@gmail.com",
+      "phone": "+23409068929389",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Sambo",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$b904b2e81f6fb6dc026f85eae1e3df4a$bcc136f935fdfc407121d66ab50df8471bf69c9fd8757a3ae576f39b8210e912699013ede99e71fe7d12b1556fcfea708fc8d1e565cfcfca98d1f2f93df012af",
+      "registrationTokenHash": "795242c090b21fa0c61ce54baa2b15847eaeb2911ae57740f971e2458c60072b",
+      "encryptedRegistrationToken": {
+        "iv": "f7bb5227fdefdfa1969b32b7",
+        "tag": "d90837fece3f7024b369bd48108a05a6",
+        "data": "1c17dd1c962622338dcbe8d225a411ba44106fae582ca23a448f772b2cdaa1e7ee66ee9848d3d16f025b8ba045b2545ad191b32e42faea0655b22c247b7200a7"
+      },
+      "idempotencyKeyHash": "db18f0b94746fa86f3735ed7665e6e040dde1853857e4c0d04ac94ed6b723a16",
+      "status": "pending",
+      "createdAt": "2026-12-14T21:46:06.625Z",
+      "expiresAt": 1797371166625
     }
   ]
 }
