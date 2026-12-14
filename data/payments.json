@@ -2530,12 +2530,13 @@
       "bankName": "Paga",
       "feeKobo": 15000,
       "netKobo": 535000,
-      "status": "pending",
+      "status": "superseded",
       "statusTokenHash": "218ac562129cc699bccd258684282a7011adf60b6ec12ed26bab8a1c3b3af386",
       "activation": true,
       "createdAt": "2026-12-11T14:45:26.669Z",
       "processedAt": null,
-      "activationExpiresAt": "2026-12-11T15:15:26.000Z"
+      "activationExpiresAt": "2026-12-11T15:15:26.000Z",
+      "supersededAt": "2026-12-14T16:01:01.677Z"
     },
     {
       "id": "mt_1797001086806_b0c535920499f93c",
@@ -8532,6 +8533,36 @@
       "createdAt": "2026-12-14T15:59:56.866Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-14T16:29:56.000Z"
+    },
+    {
+      "id": "mt_1797264060102_bc9fe04ee81de112",
+      "registrationId": "3140113a-a94b-4437-b48a-5509dbfe346e",
+      "reference": "mt_1797264060102_04d5ee2444",
+      "customerName": "Amaka Augustine",
+      "firstName": "Amaka",
+      "lastName": "Augustine",
+      "email": "danladibala535@gmail.com",
+      "phone": "+23407077989585",
+      "username": "606060",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$bfc805d48bd2b1a748a53db67af11960$f9e46e267046077944b12fa68a977d2c1838b9d705446a368f028448736feb3b94291741898f8b5328e24e95a2760a1a25c0cae0728ddb00d736017a9bd2a1b4",
+      "packageId": "trial",
+      "amount": 3500,
+      "amountKobo": 350000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "0255664770",
+      "accountName": "MERRY PLC",
+      "bankName": "Paga",
+      "feeKobo": 7000,
+      "netKobo": 343000,
+      "status": "pending",
+      "statusTokenHash": "3333e989728ca8586818ceb35a096b7ffa90e11652f6470724aa4a76a742de96",
+      "activation": true,
+      "createdAt": "2026-12-14T16:01:01.677Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-14T16:31:01.000Z"
     }
   ]
 }
