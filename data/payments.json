@@ -8129,6 +8129,36 @@
       "createdAt": "2026-12-14T11:26:29.124Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-14T11:56:28.000Z"
+    },
+    {
+      "id": "mt_1797250379812_6b34ce9ee990e1ab",
+      "registrationId": "bcbc2853-6173-4545-a50e-c216175d5c0b",
+      "reference": "mt_1797250379812_02e8ca1dcd",
+      "customerName": "Ezeakalue Trinitas",
+      "firstName": "Ezeakalue",
+      "lastName": "Trinitas",
+      "email": "ezeakaluetrinitas@gmail.com",
+      "phone": "+23407071856219",
+      "username": "Trinitas",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$db0c3d9b822e45b5226602efc19b947a$e8905310a283e4f33e986780d6b4502a73165a6e131c8444e03763f5409258a5990971f038d6f08cd9072e9529d4100b20f3b5834b9da7d1179f96f5b8f4ec17",
+      "packageId": "trial",
+      "amount": 3500,
+      "amountKobo": 350000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "2944462025",
+      "accountName": "MERRY PLC",
+      "bankName": "Paga",
+      "feeKobo": 7000,
+      "netKobo": 343000,
+      "status": "pending",
+      "statusTokenHash": "393878b9571a264a7afa6eef2cfa0537f0da2fe87f3dfeac015442d6798d78ee",
+      "activation": true,
+      "createdAt": "2026-12-14T12:13:01.985Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-14T12:43:01.000Z"
     }
   ]
 }
