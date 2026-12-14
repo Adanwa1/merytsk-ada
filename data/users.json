@@ -919,6 +919,26 @@
       "referredBy": "Anniebless",
       "createdAt": "2026-12-14T21:50:46.750Z",
       "activatedAt": "2026-12-14T21:54:21.650Z"
+    },
+    {
+      "id": "mt_user_1797288472323_ee6a19f8bd9b",
+      "firstName": "Grace",
+      "lastName": "Samuel",
+      "fullName": "Grace Samuel",
+      "name": "Grace Samuel",
+      "email": "gracelight612@gmail.com",
+      "phone": "+23407063735822",
+      "username": "Gracelight",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$b97ffa652876565e85edbda1ad568c3a$3201a77be1790d6484f5082f3aad0e6c6fcc3d31a16beb259d732413adcc69e7da6c1c382cc3718831e4283bfe4ebe84dc34cc14843920856cf52b5aff2f836b",
+      "packageId": "master",
+      "activationAmount": 15500,
+      "status": "active",
+      "paymentId": "mt_1797288254064_ef49ce6444afbdb1",
+      "referredBy": "Anniebless",
+      "createdAt": "2026-12-14T22:44:09.050Z",
+      "activatedAt": "2026-12-14T22:47:52.323Z"
     }
   ]
 }
