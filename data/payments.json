@@ -1248,12 +1248,13 @@
       "bankName": "Paga",
       "feeKobo": 7000,
       "netKobo": 343000,
-      "status": "pending",
+      "status": "superseded",
       "statusTokenHash": "27aaeffc5932976de006763e6c022c2c18801f2c0cefa522d58beb8249c7e760",
       "activation": true,
       "createdAt": "2026-12-11T11:28:44.417Z",
       "processedAt": null,
-      "activationExpiresAt": "2026-12-11T11:58:44.000Z"
+      "activationExpiresAt": "2026-12-11T11:58:44.000Z",
+      "supersededAt": "2026-12-14T11:12:28.890Z"
     },
     {
       "id": "mt_1796988617716_2cd7eee2a9e145f4",
@@ -8063,6 +8064,36 @@
       "createdAt": "2026-12-14T11:04:47.021Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-14T11:34:46.000Z"
+    },
+    {
+      "id": "mt_1797246747703_0eda9cfb5b65499c",
+      "registrationId": "a7198931-bbd9-46f5-92a5-16c790f1e49d",
+      "reference": "mt_1797246747703_5302b7cef6",
+      "customerName": "Angelica Blue",
+      "firstName": "Angelica",
+      "lastName": "Blue",
+      "email": "angelicablue90@gmail.com",
+      "phone": "+23409021275926",
+      "username": "lixie5",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$aadce8c5c378c07f6c3b7616d32d3a84$c8a41e10b21150bead56bf291ebeb830cc78b414059e505bffdfb9f968aad754deec15071914f29d2eb55a9c9ca13471c67da031ecc9d5b0aa31376274b4a032",
+      "packageId": "trial",
+      "amount": 3500,
+      "amountKobo": 350000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "0988967962",
+      "accountName": "MERRY PLC",
+      "bankName": "Paga",
+      "feeKobo": 7000,
+      "netKobo": 343000,
+      "status": "pending",
+      "statusTokenHash": "bc85fb570aff1a98ad8157e7737e801d10c9d68998e996a66c55cdc213877553",
+      "activation": true,
+      "createdAt": "2026-12-14T11:12:28.890Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-14T11:42:28.000Z"
     }
   ]
 }
