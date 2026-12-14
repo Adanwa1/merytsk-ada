@@ -82,6 +82,19 @@
       "accountName": "Osueke Anita Ada",
       "status": "Pending",
       "createdAt": "2026-12-14T12:27:39.494Z"
+    },
+    {
+      "id": "MTP_1797277052367_6693660b",
+      "email": "coachcicidigitelle19@gmail.com",
+      "username": "Cicitelle",
+      "fullName": "CoachCici Digitelle",
+      "profileImage": "",
+      "amount": 6825,
+      "bank": "Guaranty Trust Bank",
+      "accountNumber": "0238297174",
+      "accountName": "Cindymarvis Chinonye Okafor",
+      "status": "Pending",
+      "createdAt": "2026-12-14T19:37:32.367Z"
     }
   ]
 }
