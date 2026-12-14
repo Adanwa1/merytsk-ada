@@ -839,6 +839,26 @@
       "referredBy": "Anniebless",
       "createdAt": "2026-12-14T17:03:31.329Z",
       "activatedAt": "2026-12-14T17:06:17.479Z"
+    },
+    {
+      "id": "mt_user_1797269981785_d831b0644471",
+      "firstName": "Chinedu",
+      "lastName": "Emmanuella",
+      "fullName": "Chinedu Emmanuella",
+      "name": "Chinedu Emmanuella",
+      "email": "chineduemmanuella0@gmail.com",
+      "phone": "+23408143824793",
+      "username": "Emmanuella",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$ca73f3e27ebfc16cb6bd5b580be7f4e3$c0ee1565ae9194eca4d671bdc770b55051777115a497e6f742404f947e2caa8fb5d448fff561b3bcb413977d3fdfeb14d0eafa629a49aa06cd571244981d5a9a",
+      "packageId": "novice",
+      "activationAmount": 5500,
+      "status": "active",
+      "paymentId": "mt_1797269916273_08e3c049e0ea189a",
+      "referredBy": "Anniebless",
+      "createdAt": "2026-12-14T17:38:30.499Z",
+      "activatedAt": "2026-12-14T17:39:41.785Z"
     }
   ]
 }
