@@ -6620,6 +6620,29 @@
       "paymentId": "mt_1797267006093_fa661ef5735844dc",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-14T16:50:15.204Z"
+    },
+    {
+      "id": "33669f07-6f02-484e-9008-0a2cc905ed85",
+      "firstName": "Nita",
+      "lastName": "Jesse",
+      "fullName": "Nita Jesse",
+      "email": "nitajesse14@gmail.com",
+      "phone": "+23409077331470",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "riaaxo",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$f6b1ba4a0ff9e2746c9d9188718531e6$58a4b245443e6bc35e8407d4cfc4440324b94310fb337c0168ceaf4d390954365ba3a3e5b2fe72947f7194e302663069976d0d2bd387c6a391900b00833228bc",
+      "registrationTokenHash": "bc775a4da2080dba3babc4370dd2a866fe004164c44d15efee5bd17443c4c32c",
+      "encryptedRegistrationToken": {
+        "iv": "2765eaf5d4c2663125bfff81",
+        "tag": "94be3d4749d8b1927408986652cb8543",
+        "data": "ed84bf46608d7f5c5701a09dec0b636b94985a12924b8f1bf431b6f9294ab3d29c41117d0f8cc277dba016d96335417f877a2a3c13a59ae250907a3946683f91"
+      },
+      "idempotencyKeyHash": "5773f159fb0c823a34de91fc52b034be6afec87c83caa26a87831e91e59e87c8",
+      "status": "pending",
+      "createdAt": "2026-12-14T16:54:08.043Z",
+      "expiresAt": 1797353648043
     }
   ]
 }
