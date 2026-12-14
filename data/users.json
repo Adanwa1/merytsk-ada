@@ -759,6 +759,26 @@
       "referredBy": "Anniebless",
       "createdAt": "2026-12-14T16:17:01.035Z",
       "activatedAt": "2026-12-14T16:18:25.460Z"
+    },
+    {
+      "id": "mt_user_1797265536604_f5e758f39b8c",
+      "firstName": "Ruth Sergeant",
+      "lastName": "Unyime",
+      "fullName": "Ruth Sergeant Unyime",
+      "name": "Ruth Sergeant Unyime",
+      "email": "linsyjr7@gmail.com",
+      "phone": "+23409077464623",
+      "username": "Serge01",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$13d08e43f07c9ec16b422a9c279f8405$94bbf21959161056d90a5120b4df3da674fc9b8cf61f0b01388d0309b97a11b9e29dd8f3adf45f260c493abc7d30f091b3fbf0659e5bbdc55807474b8af4c441",
+      "packageId": "novice",
+      "activationAmount": 5500,
+      "status": "active",
+      "paymentId": "mt_1797265493219_19f332a92fb70297",
+      "referredBy": "Anniebless",
+      "createdAt": "2026-12-14T16:24:45.056Z",
+      "activatedAt": "2026-12-14T16:25:36.604Z"
     }
   ]
 }
