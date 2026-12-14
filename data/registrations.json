@@ -5799,6 +5799,23 @@
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-13T22:35:19.313Z",
       "activatedAt": "2026-12-13T22:39:36.773Z"
+    },
+    {
+      "id": "0c4b49e1-6112-4c2d-93bc-0007fd6d60b0",
+      "firstName": "Festos",
+      "lastName": "Zee",
+      "fullName": "Festos Zee",
+      "email": "calebokeren@gmail.com",
+      "phone": "+23407073800118",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Calebzee",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$d3c8cdad0d2c249cd9bb82123a7d32ca$31e081365b2a30ca374669ee8bf68910a6c7fb073bd900f06b31d7b1213023f5a4a05e35ebf8e3aa580e78858e101bc1fa54cff81030b86d28e9ac9b796301a1",
+      "registrationTokenHash": "b63c3affb5d93ab57aca506b73182327862ef223a3506127fe3c06c7d8579c7f",
+      "status": "pending",
+      "createdAt": "2026-12-14T05:44:03.411Z",
+      "expiresAt": 1797313443411
     }
   ]
 }
