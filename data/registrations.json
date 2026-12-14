@@ -6819,13 +6819,14 @@
         "data": "036aa046e859bc1f130940e19f6236569cb53851cc077edf3456909dd0abf77a81b88afcaaf2a4965981e415443e1022efeb7ad7c17763cb018917d71877002e"
       },
       "idempotencyKeyHash": "9abe75e9390c7660ad09a6d11a0f38b2ec321dfc59aa08db3a0ee8a54f6b254a",
-      "status": "checkout_created",
+      "status": "activated",
       "createdAt": "2026-12-14T17:38:30.499Z",
       "expiresAt": 1797356310499,
       "selectedPackage": "novice",
       "paymentId": "mt_1797269916273_08e3c049e0ea189a",
       "paymentMethod": "dynamic_paga",
-      "updatedAt": "2026-12-14T17:38:38.139Z"
+      "updatedAt": "2026-12-14T17:38:38.139Z",
+      "activatedAt": "2026-12-14T17:39:41.785Z"
     }
   ]
 }
