@@ -7009,6 +7009,29 @@
       "status": "pending",
       "createdAt": "2026-12-14T21:31:17.210Z",
       "expiresAt": 1797370277210
+    },
+    {
+      "id": "66b4ff90-3d97-43e6-9ffb-4d8444952e5a",
+      "firstName": "Angel",
+      "lastName": "Angel",
+      "fullName": "Angel Angel",
+      "email": "angelangel@gmail.com",
+      "phone": "+23408123456432",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Angel123",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$c8d12c230a89743de58b1ecf3da34c14$859e1e3d5b007656795001273216bd44af496ed0aabe625b5c88b4b314338ecf4b99f8c864670264cd9fb6ceb6d2752373e8e30c601d13a2ac85e2587bbad0f9",
+      "registrationTokenHash": "289e4e58c43c38fb298f728823b5585f483175f8c1b6f15df8e27ed0d5cd492d",
+      "encryptedRegistrationToken": {
+        "iv": "5400b718845b0e8cce6b61b5",
+        "tag": "65e4295d65216d696278cf637a73fffd",
+        "data": "5fad9c362f3c3e9754f446186d2604cfb29fad61aff97f22beffca9a52ef95d001026e9a3153127b015df7018105993ef473d4c048a7e5b6a008613eee1f3c22"
+      },
+      "idempotencyKeyHash": "07067061fb2156a0588fb3a4bd547527b650999f4a15acede17d1717a7522c73",
+      "status": "pending",
+      "createdAt": "2026-12-14T21:31:46.332Z",
+      "expiresAt": 1797370306332
     }
   ]
 }
