@@ -6182,6 +6182,23 @@
       "paymentId": "mt_1797258057674_4f2e4a00db6f93b6",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-14T14:20:58.947Z"
+    },
+    {
+      "id": "44cb23c7-4398-45d3-a1ca-e5cd4b29ece7",
+      "firstName": "Chioma",
+      "lastName": "Chioma",
+      "fullName": "Chioma Chioma",
+      "email": "chiomaegeonu63@gmail.com",
+      "phone": "+23408148871437",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "oma",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$d70643da94c510002cd776d848647f86$91b85af202a4dd19a14b562101dc440113ffee0e936a93bd755ca80cfe539510b1b60a11d08b829eb8ffcd52058b2b23cd9c1bae6581feb2011f5cb8864aa0fe",
+      "registrationTokenHash": "b1450725546e4b16156038ed4db898760fe619fe21285178909cdbca78b848d3",
+      "status": "pending",
+      "createdAt": "2026-12-14T14:26:04.465Z",
+      "expiresAt": 1797344764465
     }
   ]
 }
