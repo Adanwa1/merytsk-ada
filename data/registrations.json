@@ -7320,6 +7320,29 @@
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-14T22:44:15.433Z",
       "activatedAt": "2026-12-14T22:47:52.323Z"
+    },
+    {
+      "id": "bfda1dcb-fba2-4fa5-906d-7c55d80cbe05",
+      "firstName": "Luka mbekiji",
+      "lastName": "Jennifer",
+      "fullName": "Luka mbekiji Jennifer",
+      "email": "lukambekijijennifer@gmail.com",
+      "phone": "+23408137756888",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Pinkybella",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$28c928c6057126042225156b98c23a59$b6360184bdb490bd7c35f4f2c4b7b6662e0d50552ffae3b2cbb4c35afffc934b53a9740dbb843523f055d7b93d5e4b532ef4a7ee5011e202a8c82283e78fa99e",
+      "registrationTokenHash": "f16c3450ee88cdf202416e46ab52a38a2dba9a005703514fd3d8c945785c55ac",
+      "encryptedRegistrationToken": {
+        "iv": "9d2264ae739ae0385f650a91",
+        "tag": "4103da8aa942ff66b5a14a43b7362068",
+        "data": "fd7d3e2e6c5c1ab7d4dd98d5b6a02c12ef1e007b800c1d492c52309e39f4eaba074e7632e30444de59a3707476837d9b55d3b5b4959f0f738b73976c9ba15825"
+      },
+      "idempotencyKeyHash": "87edfb54da98c36a38a3c522902faa7e1fd895bd4334028de3ca255ed119e014",
+      "status": "pending",
+      "createdAt": "2026-12-14T22:54:41.885Z",
+      "expiresAt": 1797375281885
     }
   ]
 }
