@@ -5915,6 +5915,23 @@
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-14T08:57:46.126Z",
       "activatedAt": "2026-12-14T09:06:35.873Z"
+    },
+    {
+      "id": "4e4df668-d7b1-4b4b-a5d7-05fecaef4f16",
+      "firstName": "Success",
+      "lastName": "Onyekachi",
+      "fullName": "Success Onyekachi",
+      "email": "successonyekachi074@gmai.com",
+      "phone": "+23407040420405",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Ezemoney",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$9ead2791873f6835392964bf7bdb91c8$1ab7dd77739a57dd4c0ed1f0ed11c81ef19d34758e990e245494726fb1241e8abf7472e6e27e5ceff031dcd2ac114d397658c8072552c47b84898a3c33f9f51c",
+      "registrationTokenHash": "8a7733a8692670be9bf6e3a32bd74381a353e514f505badb3a8f2b3c28439181",
+      "status": "pending",
+      "createdAt": "2026-12-14T10:32:09.409Z",
+      "expiresAt": 1797330729409
     }
   ]
 }
