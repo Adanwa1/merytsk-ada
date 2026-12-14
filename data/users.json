@@ -799,6 +799,26 @@
       "referredBy": "Anniebless",
       "createdAt": "2026-12-14T16:37:19.731Z",
       "activatedAt": "2026-12-14T16:40:15.379Z"
+    },
+    {
+      "id": "mt_user_1797267445502_27cf2fdd4145",
+      "firstName": "Saheed",
+      "lastName": "Habibat",
+      "fullName": "Saheed Habibat",
+      "name": "Saheed Habibat",
+      "email": "morenikejihabibat0@gmail.com",
+      "phone": "+23408157085652",
+      "username": "morenikeji",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$5a62ba6021b4a96e49896be3c34b1e11$a244a5be93fc510d658702349331f9e814cbef0aeee651b18085e5cce970e8e4cfbc3aaef106974dfa2d886c3e5911b5f379240daeccf06afcda3f765c2cf426",
+      "packageId": "master",
+      "activationAmount": 15500,
+      "status": "active",
+      "paymentId": "mt_1797267006093_fa661ef5735844dc",
+      "referredBy": "Anniebless",
+      "createdAt": "2026-12-14T16:50:00.904Z",
+      "activatedAt": "2026-12-14T16:57:25.502Z"
     }
   ]
 }
