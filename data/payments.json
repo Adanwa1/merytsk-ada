@@ -8159,6 +8159,36 @@
       "createdAt": "2026-12-14T12:13:01.985Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-14T12:43:01.000Z"
+    },
+    {
+      "id": "mt_1797251797834_0d2317ddb4ee2077",
+      "registrationId": "f98bfb96-362f-4440-bc4e-3aba135e19bd",
+      "reference": "mt_1797251797834_4a4a8c938b",
+      "customerName": "Mustapha Kasim",
+      "firstName": "Mustapha",
+      "lastName": "Kasim",
+      "email": "legendmusty112@gmail.com",
+      "phone": "+23408076560022",
+      "username": "Musty112",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$9a241867b8d0559f306f0b20d9b07e22$ba82d2e81d376aa25ea9f7fd73e729d8bdc9ce17942603f247916985edd363ccfadab42a33e819738cda4ce5f2aa3b79703166c9a4f3476af53bf700971cc72b",
+      "packageId": "trial",
+      "amount": 3500,
+      "amountKobo": 350000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "2325680497",
+      "accountName": "MERRY PLC",
+      "bankName": "Paga",
+      "feeKobo": 7000,
+      "netKobo": 343000,
+      "status": "pending",
+      "statusTokenHash": "207b4e1fc8d91ba947750ffa5ba671483f39466e6d860b2980a430338b704e4e",
+      "activation": true,
+      "createdAt": "2026-12-14T12:36:39.145Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-14T13:06:38.000Z"
     }
   ]
 }
