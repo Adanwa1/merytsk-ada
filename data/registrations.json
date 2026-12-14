@@ -6877,6 +6877,29 @@
       "status": "pending",
       "createdAt": "2026-12-14T18:38:35.379Z",
       "expiresAt": 1797359915379
+    },
+    {
+      "id": "8d0737bd-49e4-4e42-bcf9-6f95054496bc",
+      "firstName": "Henry",
+      "lastName": "Faith",
+      "fullName": "Henry Faith",
+      "email": "georginafrank764@gmail.com",
+      "phone": "+23408062871044",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "faithy18",
+      "referredBy": "",
+      "passwordHash": "scrypt$3eb54aa41727b4b8990724f962b185a5$3ee88fb09ae52f244964589e11382e7284ef7eb33809a2ab838fd2a305d660f27e69474ef04ddb522972b5d3b90b9112f028a5ba8acef80d0911f5a867a4cf3a",
+      "registrationTokenHash": "64aeaee9437b3b5d393d1eda4974e6c0e848f3e0a89cb0867b817db42fa15f9d",
+      "encryptedRegistrationToken": {
+        "iv": "b3d223a7d39dceee4f3030bb",
+        "tag": "ca5747855c38ddeffcb24edc3dc8b88b",
+        "data": "3eeb195e94530bdb95b492156e7203d928a5acd0d0423ad69619046109e3b2e24c37052b93142a797ee4c24ccaa07e6bbc06608940d11f8e1caf0e943982d81c"
+      },
+      "idempotencyKeyHash": "e09a441dd92815a691337e603100086a51c0d76693cb0e7d3681ebe2b5c8f1bd",
+      "status": "pending",
+      "createdAt": "2026-12-14T20:38:14.742Z",
+      "expiresAt": 1797367094742
     }
   ]
 }
