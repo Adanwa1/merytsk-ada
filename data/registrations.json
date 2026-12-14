@@ -6827,6 +6827,29 @@
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-14T17:38:38.139Z",
       "activatedAt": "2026-12-14T17:39:41.785Z"
+    },
+    {
+      "id": "a0d7acd8-86ce-4d7b-8f16-69c44cc4f33e",
+      "firstName": "Temiloluwa",
+      "lastName": "Esho",
+      "fullName": "Temiloluwa Esho",
+      "email": "temi7058@gmail.com",
+      "phone": "+23408149521777",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "temmytee",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$34edafbd95446252de493cdb717f5ecd$4ab31b4f1c70a56b96565818de6c92a330e5007f584493c1f39b563a97fdc6d8fc4cffd4fb0a56e1a90c7565e61814df08c9ec146b341eb2c10e68935e425eca",
+      "registrationTokenHash": "789463ca2f13f64f03b5edc8e3676d57fedb92d8d4c0a47dd78732220342f834",
+      "encryptedRegistrationToken": {
+        "iv": "3ca03ae8f0ca711a8358309b",
+        "tag": "123a8c5224db85f73ea949e21388f784",
+        "data": "9c548869af4963bf73123df726fc86064678075721449c93ab3218ecd1f614b4c65f1c00705e55883786317ac6e0102041473bf22fe4ef9a4a745a99162283a8"
+      },
+      "idempotencyKeyHash": "f0431ec0d7887d8c4cd731f928f869010886c8812ab50bccba7fbebcf7857331",
+      "status": "pending",
+      "createdAt": "2026-12-14T18:19:42.709Z",
+      "expiresAt": 1797358782709
     }
   ]
 }
