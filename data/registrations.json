@@ -5816,6 +5816,23 @@
       "status": "pending",
       "createdAt": "2026-12-14T05:44:03.411Z",
       "expiresAt": 1797313443411
+    },
+    {
+      "id": "d201a671-64dd-46b1-9873-14d1317c5fa0",
+      "firstName": "Eseigbe",
+      "lastName": "Gabriel",
+      "fullName": "Eseigbe Gabriel",
+      "email": "eseigbegabriel09@gmail.com",
+      "phone": "+23409125904301",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "yours",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$4a0af3312baf17420cf7c233e5312361$1261fc9bf52b4b54ec1ec617d6019831319796e46da2b27847300e61697c1bcdb4f533b710d9577741a8c1fe621df6c6848f0307a9cdaf9d9a8b13d99acc1c72",
+      "registrationTokenHash": "09cf3d876d16874385a8a62237fa79c7f4411e944701b0e787c5e45a094a3f15",
+      "status": "pending",
+      "createdAt": "2026-12-14T06:11:53.329Z",
+      "expiresAt": 1797315113329
     }
   ]
 }
