@@ -739,6 +739,26 @@
       "referredBy": "Anniebless",
       "createdAt": "2026-12-14T16:10:03.454Z",
       "activatedAt": "2026-12-14T16:11:00.385Z"
+    },
+    {
+      "id": "mt_user_1797265105460_b0491e0d0ad2",
+      "firstName": "Praise",
+      "lastName": "chukwunwike",
+      "fullName": "Praise chukwunwike",
+      "name": "Praise chukwunwike",
+      "email": "cherishfumya@gmail.com",
+      "phone": "+23409021408173",
+      "username": "praisey",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$01616791da22bc8c47b7cd8fdd4b8c66$12af4bb17b8e10c8d16c1cb36b8b260b22977a5c42a557dfd93f07b67c3573b71a92ab69a5cc3e842f9aff24913b480bc97fe53511ac9d24ef92b21288806fdd",
+      "packageId": "novice",
+      "activationAmount": 5500,
+      "status": "active",
+      "paymentId": "mt_1797265026125_57c9601ba54f4aa6",
+      "referredBy": "Anniebless",
+      "createdAt": "2026-12-14T16:17:01.035Z",
+      "activatedAt": "2026-12-14T16:18:25.460Z"
     }
   ]
 }
