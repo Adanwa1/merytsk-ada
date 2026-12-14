@@ -6593,6 +6593,29 @@
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-14T16:37:27.052Z",
       "activatedAt": "2026-12-14T16:40:15.379Z"
+    },
+    {
+      "id": "a7e60d23-c83c-4356-a191-9258085c03c0",
+      "firstName": "Saheed",
+      "lastName": "Habibat",
+      "fullName": "Saheed Habibat",
+      "email": "morenikejihabibat0@gmail.com",
+      "phone": "+23408157085652",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "morenikeji",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$5a62ba6021b4a96e49896be3c34b1e11$a244a5be93fc510d658702349331f9e814cbef0aeee651b18085e5cce970e8e4cfbc3aaef106974dfa2d886c3e5911b5f379240daeccf06afcda3f765c2cf426",
+      "registrationTokenHash": "bc0f810e97a1d3169e11ff8dd4cd55112f40345f66eea362d494662d4289835b",
+      "encryptedRegistrationToken": {
+        "iv": "d564be23f87ac602d7071b68",
+        "tag": "f56927a47fc748aff9c245a69fe5af4a",
+        "data": "6843de98a55385f284daf14cd2543e0d9f099fc29f5e2c711f29409e67bf6dcaf917d199d3d6ceab619d96b087fb72b656c8358b276696423ab20054871a33cb"
+      },
+      "idempotencyKeyHash": "3087e9088002e79bd9010e3e22cd4c827c2f314abad0fb29924fcd7e941d0f9f",
+      "status": "pending",
+      "createdAt": "2026-12-14T16:50:00.904Z",
+      "expiresAt": 1797353400904
     }
   ]
 }
