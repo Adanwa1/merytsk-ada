@@ -6123,6 +6123,23 @@
       "paymentId": "mt_1797252828085_81fb4e92ff2fae35",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-14T12:53:49.462Z"
+    },
+    {
+      "id": "f8c24db4-da31-4de1-b658-530dd1de76b0",
+      "firstName": "Samson",
+      "lastName": "Amos",
+      "fullName": "Samson Amos",
+      "email": "kingblessed379@gmail.com",
+      "phone": "+23409035592160",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "SamsonAmos",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$ee127656acacf53a21568c9099c8bb60$15b74985bf4fee873e498d29b7a6532320914bdcf433a68d49071f3242db87d5eab9cc9c8896ea9efd836352bb92bcad1218fa52f727c26901772eab9ec8f18c",
+      "registrationTokenHash": "b75b332d48be4dc3acdbcb4edf90793c11ee066333428793fe370b50f4c46a20",
+      "status": "pending",
+      "createdAt": "2026-12-14T13:19:37.546Z",
+      "expiresAt": 1797340777546
     }
   ]
 }
