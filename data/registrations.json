@@ -5953,6 +5953,23 @@
       "status": "pending",
       "createdAt": "2026-12-14T10:32:12.092Z",
       "expiresAt": 1797330732092
+    },
+    {
+      "id": "782c2caa-dc79-4cf9-a623-f40f1dda166b",
+      "firstName": "Victor",
+      "lastName": "Ebisike",
+      "fullName": "Victor Ebisike",
+      "email": "ebisikevictor6@gmail.com",
+      "phone": "+23409130038493",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Victor",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$c234c385815deff7a330556057ef0ade$b38b740f6d6242fa72014d2c62044f39ad6c5f7b7792b752e799a535940eb489a9f5150204ae2ad610edf2129fd47fea828b3f41fdf005b2fe11d0383e8194cc",
+      "registrationTokenHash": "884874c2bd5345e2d2ab9c5915eb47886083d80db6b977f25c548d123ada143d",
+      "status": "pending",
+      "createdAt": "2026-12-14T10:33:33.893Z",
+      "expiresAt": 1797330813893
     }
   ]
 }
