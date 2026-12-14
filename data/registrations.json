@@ -6515,6 +6515,29 @@
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-14T16:24:55.107Z",
       "activatedAt": "2026-12-14T16:25:36.604Z"
+    },
+    {
+      "id": "84aab559-7da3-410f-bbd4-848d17ab59b0",
+      "firstName": "Glory",
+      "lastName": "Obenwen",
+      "fullName": "Glory Obenwen",
+      "email": "glorygrace213@gmail.com",
+      "phone": "+23409043257643",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Glory56",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$34d960de6e5df9e32281ddbd265326bd$e5597678af548795409c553f07089e57c3a06abca1b503ccf79ddb1cda4df882a29abeae23f90796efa6f46d8259627cd5286c78383dfc254d844793b63bbba5",
+      "registrationTokenHash": "6ae8d7bb235afbbf4fc540510785ccb770002c575eba537ef407ac675c5fdeb8",
+      "encryptedRegistrationToken": {
+        "iv": "a7c92d422eade0beeb97ccd8",
+        "tag": "e244e8bc470905d8f5ed0a1c5fd5a0c6",
+        "data": "508dcfa7d3d30a7f56dc572cf86bf711de9ad1a9fe87c9998a4a2074a769f770c2987dab5c7471972b0bb1d0a22723d5e805eb1125d84d024287502ae54f01ec"
+      },
+      "idempotencyKeyHash": "6a924891d27dc6bce89ce6aa432e86989854e601e659a06e601e025227deec70",
+      "status": "pending",
+      "createdAt": "2026-12-14T16:27:42.904Z",
+      "expiresAt": 1797352062904
     }
   ]
 }
