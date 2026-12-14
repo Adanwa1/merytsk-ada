@@ -639,6 +639,26 @@
       "referredBy": "Anniebless",
       "createdAt": "2026-12-14T08:57:31.668Z",
       "activatedAt": "2026-12-14T09:06:35.873Z"
+    },
+    {
+      "id": "mt_user_1797243687064_c5ed9565a0e5",
+      "firstName": "Christabel",
+      "lastName": "Chisom",
+      "fullName": "Christabel Chisom",
+      "name": "Christabel Chisom",
+      "email": "christabelchisom704@gmail.com",
+      "phone": "+23409041964661",
+      "username": "christabel",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$087ed3ec59228b6e6ff9568df76de7ec$ff7170814fc8113d9647ad8d05b87641b773e9163620f3815213dc442b7dd641a9ffeeaf4bb341a1d24d3e50c7c4f12e880df8665c3d0218498a973cf5d94202",
+      "packageId": "trial",
+      "activationAmount": 3500,
+      "status": "active",
+      "paymentId": "mt_1797243530095_34fa8e26174665c7",
+      "referredBy": "",
+      "createdAt": "2026-12-13T20:10:26.830Z",
+      "activatedAt": "2026-12-14T10:21:27.064Z"
     }
   ]
 }
