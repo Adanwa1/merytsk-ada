@@ -9320,6 +9320,36 @@
       "createdAt": "2026-12-14T21:39:43.668Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-14T22:09:43.000Z"
+    },
+    {
+      "id": "mt_1797284784557_030c54b654dd1dda",
+      "registrationId": "eee852fe-bdaa-4cfc-97cf-9825a0ef9463",
+      "reference": "mt_1797284784557_e447b17684",
+      "customerName": "Bright Sambo",
+      "firstName": "Bright",
+      "lastName": "Sambo",
+      "email": "brightsambo739@gmail.com",
+      "phone": "+23409068929389",
+      "username": "Sambo",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$b904b2e81f6fb6dc026f85eae1e3df4a$bcc136f935fdfc407121d66ab50df8471bf69c9fd8757a3ae576f39b8210e912699013ede99e71fe7d12b1556fcfea708fc8d1e565cfcfca98d1f2f93df012af",
+      "packageId": "trial",
+      "amount": 3500,
+      "amountKobo": 350000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "1784192118",
+      "accountName": "MERRY PLC",
+      "bankName": "Paga",
+      "feeKobo": 7000,
+      "netKobo": 343000,
+      "status": "pending",
+      "statusTokenHash": "da2ba13deb6d1eae76412df613e63171688c756e0a8d3cab12b7280705ea66a3",
+      "activation": true,
+      "createdAt": "2026-12-14T21:46:26.087Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-14T22:16:25.000Z"
     }
   ]
 }
