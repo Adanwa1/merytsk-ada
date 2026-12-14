@@ -7312,13 +7312,14 @@
         "data": "4287952b154fe4a54754097cf0afc95dfe37ba32e35d2f55e6357b26ab6407c4d2bc39ef33369f974e9b40198beb51613cbc257dae657b93dcda813ac2128b8d"
       },
       "idempotencyKeyHash": "9ed58aecfe3f1e82fe0fa263cabe2572c127019fc03d47bbe6fa7493d00ebe9c",
-      "status": "checkout_created",
+      "status": "activated",
       "createdAt": "2026-12-14T22:44:09.050Z",
       "expiresAt": 1797374649050,
       "selectedPackage": "master",
       "paymentId": "mt_1797288254064_ef49ce6444afbdb1",
       "paymentMethod": "dynamic_paga",
-      "updatedAt": "2026-12-14T22:44:15.433Z"
+      "updatedAt": "2026-12-14T22:44:15.433Z",
+      "activatedAt": "2026-12-14T22:47:52.323Z"
     }
   ]
 }
