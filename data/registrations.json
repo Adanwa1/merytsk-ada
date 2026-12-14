@@ -7401,6 +7401,29 @@
       "paymentId": "mt_1797289706568_fc09f05290d7006b",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-14T23:08:27.889Z"
+    },
+    {
+      "id": "1c5cb826-b1d2-4059-8b2b-0508afaea8a2",
+      "firstName": "Allen",
+      "lastName": "Mercy",
+      "fullName": "Allen Mercy",
+      "email": "q011896@gmail.com",
+      "phone": "+23407069602069",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "baddie",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$cc1e96ae8cd92862d413573e0ffd40be$1c541d7512edd74435bc7a5d0ab5e76383840b42a5dde9553fa91f87f2bc76d13ad4a13d23074e6c0282f76a6b7fc1f7a5fcafa2155b278c67a8b974cdbba042",
+      "registrationTokenHash": "56cbe0c34c8856211cd0691468f6cb4b0d78a2ca7911e0591649450a0dc0afd4",
+      "encryptedRegistrationToken": {
+        "iv": "3373475f1ed7e9a9d6c5ece8",
+        "tag": "63d3cdea0a9ad77ddfd7357dc418ebc5",
+        "data": "f3363d21f91737c5bbd1f3619c207b3b15d9d233348af124b757490e0a61db56499172d9f391ae83f5799c95bdaae9453b23e4d07291ad1baba31867f1aee267"
+      },
+      "idempotencyKeyHash": "997e44c3c7793c0f711e7508713f782c086aab6353a04de9617f73d9d1964958",
+      "status": "pending",
+      "createdAt": "2026-12-14T23:22:13.865Z",
+      "expiresAt": 1797376933865
     }
   ]
 }
