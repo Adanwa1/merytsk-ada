@@ -6304,6 +6304,29 @@
       "status": "pending",
       "createdAt": "2026-12-14T15:58:31.343Z",
       "expiresAt": 1797350311343
+    },
+    {
+      "id": "f3fc7bd9-2845-46e3-9f94-b32fc749b84c",
+      "firstName": "Abiola",
+      "lastName": "franca",
+      "fullName": "Abiola franca",
+      "email": "abiolafranca20@gmail.com",
+      "phone": "+23409061889967",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Chigirl",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$efa33249866032fd1030e11084969037$4b4f477d0730f20a4f8d63a06dcb8cdca2ccb9f1feb3040d72fd8182d23ae67e363438aee53890dcd9f85ddcc1e8252763cb4fd20dc62e023c98ae257cce8aed",
+      "registrationTokenHash": "815d16e3d1c64088927da31921ac853c76016ade84e194e9c697e3cf3adc9457",
+      "encryptedRegistrationToken": {
+        "iv": "5fe110331bf85bcbe37b6da6",
+        "tag": "e53e9d566cce350c282c6100f08ac62a",
+        "data": "849636d975643d190a3ba39605609bad373c52cd67ec4f807626b9722b2372e58ab32211035cbcb9272bc8366af890e47be0375c544068d44565cb06b82040df"
+      },
+      "idempotencyKeyHash": "d68df59edc90ce72318f10e2ee912f2aa9fbab1913ad7c79324ec9536faa26a5",
+      "status": "pending",
+      "createdAt": "2026-12-14T15:59:05.426Z",
+      "expiresAt": 1797350345426
     }
   ]
 }
