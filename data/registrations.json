@@ -6745,10 +6745,10 @@
       "status": "checkout_created",
       "createdAt": "2026-12-14T17:22:34.664Z",
       "expiresAt": 1797355354664,
-      "selectedPackage": "creator",
-      "paymentId": "mt_1797269054098_61be91d3181eee2f",
+      "selectedPackage": "trial",
+      "paymentId": "mt_1797269109561_1fe9eaf4a24309f5",
       "paymentMethod": "dynamic_paga",
-      "updatedAt": "2026-12-14T17:24:15.367Z"
+      "updatedAt": "2026-12-14T17:25:10.707Z"
     }
   ]
 }
