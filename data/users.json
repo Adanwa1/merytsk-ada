@@ -859,6 +859,26 @@
       "referredBy": "Anniebless",
       "createdAt": "2026-12-14T17:38:30.499Z",
       "activatedAt": "2026-12-14T17:39:41.785Z"
+    },
+    {
+      "id": "mt_user_1797281778994_a1a65e4a6d37",
+      "firstName": "Ennie",
+      "lastName": "Richard",
+      "fullName": "Ennie Richard",
+      "name": "Ennie Richard",
+      "email": "richardajayi76@gmail.com",
+      "phone": "+23409158549899",
+      "username": "Ennie",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$7e3d9fb2e5e76733b3698f443b82a277$d0bc061fe1a8c39cdcf46879000e241b4ebc2b895f0e98bdf5d92eb37625b92347431ef46100b7356b1ce8646370dadeb141045919d79f49a34e874c5b44a12b",
+      "packageId": "novice",
+      "activationAmount": 5500,
+      "status": "active",
+      "paymentId": "mt_1797281690115_4a234952727a7531",
+      "referredBy": "Anniebless",
+      "createdAt": "2026-12-14T20:54:04.746Z",
+      "activatedAt": "2026-12-14T20:56:18.994Z"
     }
   ]
 }
