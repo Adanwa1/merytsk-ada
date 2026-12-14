@@ -699,6 +699,26 @@
       "referredBy": "Anniebless",
       "createdAt": "2026-12-14T12:33:44.481Z",
       "activatedAt": "2026-12-14T12:38:38.087Z"
+    },
+    {
+      "id": "mt_user_1797258519611_7bb08d839d79",
+      "firstName": "Kamsi",
+      "lastName": "Ezekwe",
+      "fullName": "Kamsi Ezekwe",
+      "name": "Kamsi Ezekwe",
+      "email": "kamsiezekw962@gmail.com",
+      "phone": "+23409076040114",
+      "username": "Kamsi",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$6079a6b2504616eec521c68a4b999bf0$2f44fa3709ade9bcd1845e67df417a98bbf8975528bb8ba9abe85c2f499bbaf690cea969581bef360d27b01c1e278a791a3ebe0aaf24db82c77017d9791edcdb",
+      "packageId": "trial",
+      "activationAmount": 3500,
+      "status": "active",
+      "paymentId": "mt_1797258057674_4f2e4a00db6f93b6",
+      "referredBy": "Anniebless",
+      "createdAt": "2026-12-14T14:20:49.493Z",
+      "activatedAt": "2026-12-14T14:28:39.611Z"
     }
   ]
 }
