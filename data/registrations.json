@@ -6695,6 +6695,29 @@
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-14T17:03:45.287Z",
       "activatedAt": "2026-12-14T17:06:17.479Z"
+    },
+    {
+      "id": "bda7959d-4a2f-4b94-91a2-80e5bcbfce31",
+      "firstName": "Hannah",
+      "lastName": "Ayeni",
+      "fullName": "Hannah Ayeni",
+      "email": "hannahayeni15@gmail.com",
+      "phone": "+23407062543173",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Hannah",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$99e55bb287a394b7d098a2a1b0766b38$c314d1eb47af2364c88eff0a4bfe016f22d4f6ed8ad88c097946c150304e7d8999a46bb3d9fe627b0d52089fe6bce4591bf0fdf7f31484a11fadbc61bae1bef3",
+      "registrationTokenHash": "38d2042fdeb9a3eac487f128f67c2372f230f9cbb5081b8638c6e785474e54f8",
+      "encryptedRegistrationToken": {
+        "iv": "c8d92eb691ac19f3086ff690",
+        "tag": "302c8c25fa5dfe17af871d1dab41f615",
+        "data": "be993e1ef2b7f1ddcb931add42669e5ed5a0f0bf5f426a4ca77d89a5aad49d5f117bf839187bfa95fa58305f58d8783df7bf727db77fb9f5397e56735e39fa58"
+      },
+      "idempotencyKeyHash": "01bd0d97144dd10f98ed44d54e4fd77b74b1876ae6d50792acb43ccc73e1fa22",
+      "status": "pending",
+      "createdAt": "2026-12-14T17:14:07.699Z",
+      "expiresAt": 1797354847699
     }
   ]
 }
