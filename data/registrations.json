@@ -5932,6 +5932,23 @@
       "status": "pending",
       "createdAt": "2026-12-14T10:32:09.409Z",
       "expiresAt": 1797330729409
+    },
+    {
+      "id": "4976602e-7321-473c-970c-edd0a5076f11",
+      "firstName": "Clara",
+      "lastName": "Daniels",
+      "fullName": "Clara Daniels",
+      "email": "claraokwuegbu@icloud.com",
+      "phone": "+23407076065643",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Maris",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$f63651c54d003494438128f0ab4372fc$093b1f0526b32d5a4b8c317b904d85608e8d929c33b0b33feb3182885122637d99e3aea71fb49d9da8fcb843c25e8e6fc69266ebd2ab32da21e2b06e2a6da69e",
+      "registrationTokenHash": "89863c55b977d67e21a072345e207a5eef0d79960ce6321aabee4451874617ed",
+      "status": "pending",
+      "createdAt": "2026-12-14T10:32:12.092Z",
+      "expiresAt": 1797330732092
     }
   ]
 }
