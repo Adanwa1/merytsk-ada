@@ -5850,6 +5850,23 @@
       "status": "pending",
       "createdAt": "2026-12-14T06:30:47.884Z",
       "expiresAt": 1797316247884
+    },
+    {
+      "id": "e78d4f1e-2e2a-4ae6-861c-c8fcc75d5007",
+      "firstName": "Endurance",
+      "lastName": "Joshua",
+      "fullName": "Endurance Joshua",
+      "email": "joshuaendurance594@gmail.com",
+      "phone": "+23409050304835",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "endurance",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$e004768cf86459fc1c597b4520c6c173$c547ef9a27f0c73f1378f8432e727888805040f7bc246de872c79849209cf406172ca4ab43608d18a0a1f983fd500db411c248f8e41cf8966490a187abd647c0",
+      "registrationTokenHash": "311a5edc541063aa05c00bd612ceb4f11238968d349b451060342cde856c0f41",
+      "status": "pending",
+      "createdAt": "2026-12-14T07:40:17.349Z",
+      "expiresAt": 1797320417349
     }
   ]
 }
