@@ -6200,6 +6200,29 @@
       "status": "pending",
       "createdAt": "2026-12-14T14:26:04.465Z",
       "expiresAt": 1797344764465
+    },
+    {
+      "id": "93ba5b5d-52c7-480f-a1c9-3fa8eec222f1",
+      "firstName": "Jsjsjssjh",
+      "lastName": "Ksksksj",
+      "fullName": "Jsjsjssjh Ksksksj",
+      "email": "wisoso@gmail.com",
+      "phone": "+23408131646790",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Skskwk",
+      "referredBy": "",
+      "passwordHash": "scrypt$1821ade8d29040048cb44640480d9949$d592721bf9ee12c44530df01d724213e8972074080e3d04ea86ea6992c2f03617d23f2daf2def1e65f132b98efa60ef7452c30da145ef0594ccee4994cd2fac1",
+      "registrationTokenHash": "db2235432c3f046c6fd99da83069dfbe2550a74126019f954c4a6da516c12d18",
+      "encryptedRegistrationToken": {
+        "iv": "070fbb28aef303c208b614b7",
+        "tag": "ce9a3e75d1cdbc6cb9d3d47aa1e9e09b",
+        "data": "1763acc11fbf3c3df4d7eafc0a24afbc641da1cb7506bf572b95da6c8d86ec7ca1ab02604b7a7eed2b46706cf272279415e517b6ef88f164a6a92377800fcdba"
+      },
+      "idempotencyKeyHash": "2fb6460fc666c5073cf7f0c262a9e2ff329e6fa79dc2d0d206450af98690b129",
+      "status": "pending",
+      "createdAt": "2026-12-14T14:57:36.262Z",
+      "expiresAt": 1797346656262
     }
   ]
 }
