@@ -6161,6 +6161,23 @@
       "paymentId": "mt_1797255647993_0772cbe7c081b410",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-14T13:40:49.297Z"
+    },
+    {
+      "id": "dfaef864-67a0-4c32-ada7-ac1fff59a019",
+      "firstName": "Kamsi",
+      "lastName": "Ezekwe",
+      "fullName": "Kamsi Ezekwe",
+      "email": "kamsiezekw962@gmail.com",
+      "phone": "+23409076040114",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Kamsi",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$6079a6b2504616eec521c68a4b999bf0$2f44fa3709ade9bcd1845e67df417a98bbf8975528bb8ba9abe85c2f499bbaf690cea969581bef360d27b01c1e278a791a3ebe0aaf24db82c77017d9791edcdb",
+      "registrationTokenHash": "f97b478754933f0948c00b0c9f86ae646af171c7a83c3da89bf39bbe719887a6",
+      "status": "pending",
+      "createdAt": "2026-12-14T14:20:49.493Z",
+      "expiresAt": 1797344449493
     }
   ]
 }
