@@ -7678,12 +7678,13 @@
       "bankName": "Paga",
       "feeKobo": 7000,
       "netKobo": 343000,
-      "status": "pending",
+      "status": "superseded",
       "statusTokenHash": "a1f1280d7b70318617a24a6701575258e534d1001638f30fe997a4b6b6d5e183",
       "activation": true,
       "createdAt": "2026-12-13T20:15:11.663Z",
       "processedAt": null,
-      "activationExpiresAt": "2026-12-13T20:45:11.000Z"
+      "activationExpiresAt": "2026-12-13T20:45:11.000Z",
+      "supersededAt": "2026-12-14T10:18:51.312Z"
     },
     {
       "id": "mt_1797197531972_2385de3ea7fed463",
@@ -7906,6 +7907,36 @@
       "webhookMode": "live",
       "webhookAmountKobo": 1550000,
       "webhookCurrency": "NGN"
+    },
+    {
+      "id": "mt_1797243530095_34fa8e26174665c7",
+      "registrationId": "270243ae-dd30-4970-b97b-d204c3cd159c",
+      "reference": "mt_1797243530095_813f10c331",
+      "customerName": "Christabel Chisom",
+      "firstName": "Christabel",
+      "lastName": "Chisom",
+      "email": "christabelchisom704@gmail.com",
+      "phone": "+23409041964661",
+      "username": "christabel",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$087ed3ec59228b6e6ff9568df76de7ec$ff7170814fc8113d9647ad8d05b87641b773e9163620f3815213dc442b7dd641a9ffeeaf4bb341a1d24d3e50c7c4f12e880df8665c3d0218498a973cf5d94202",
+      "packageId": "trial",
+      "amount": 3500,
+      "amountKobo": 350000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "0838470125",
+      "accountName": "MERRY PLC",
+      "bankName": "Paga",
+      "feeKobo": 7000,
+      "netKobo": 343000,
+      "status": "pending",
+      "statusTokenHash": "d0f85db0e3c7aa06ca6d700ed8ac6a10c3b94e065b0c1273065896ae66b37b53",
+      "activation": true,
+      "createdAt": "2026-12-14T10:18:51.312Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-14T10:48:51.000Z"
     }
   ]
 }
