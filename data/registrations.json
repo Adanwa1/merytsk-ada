@@ -7105,6 +7105,29 @@
       "status": "pending",
       "createdAt": "2026-12-14T21:35:13.310Z",
       "expiresAt": 1797370513310
+    },
+    {
+      "id": "f5578030-0154-4a6f-82dd-0c3003f4c32f",
+      "firstName": "Victoria",
+      "lastName": "Kaine",
+      "fullName": "Victoria Kaine",
+      "email": "kainevictoria66@gmail.com",
+      "phone": "+23408133815167",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "VICTORIA",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$5e685d5566076e7849a65f45afa7d0cc$2bd628a356b93cede814c1d52d369d071c0c367920100bf16e3013d0bdda5c9571d2d8faaa368574b7af1b09c6cb235f86aa42e46213a5de24049daed22fa40a",
+      "registrationTokenHash": "cba73604194a9495c7a25285816753b78106350db79dec605873aa6cbb3c1f74",
+      "encryptedRegistrationToken": {
+        "iv": "2808c54da75b8a710c700f45",
+        "tag": "488ad52a565a7cf4933d94e458f30c99",
+        "data": "b79d5c1ce839302a5c83122f747d4d6ff89348af668641d93acf07566eaf9af3480551cecb506bc0e0e48f5c84c2eecea5998c276bd226971faa69d8f07f8b89"
+      },
+      "idempotencyKeyHash": "ab7a2762daaa016199a31acccdccb61dd6dda7bd8b4825910681daa21c369407",
+      "status": "pending",
+      "createdAt": "2026-12-14T21:38:12.000Z",
+      "expiresAt": 1797370692000
     }
   ]
 }
