@@ -6081,6 +6081,23 @@
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-14T12:36:39.145Z",
       "activatedAt": "2026-12-14T12:38:38.087Z"
+    },
+    {
+      "id": "875570f4-e0d7-4c80-afd8-2612cab8cb9c",
+      "firstName": "Sarah",
+      "lastName": "Precious",
+      "fullName": "Sarah Precious",
+      "email": "sunkissed7@gmail.com",
+      "phone": "+23408107632448",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Sarahcovey",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$b52947ece939b51023ac093e3671c069$ad8310914bfc030fb1efbdaf4be3364143b9b10c299610e039ec3e76fa2375e15c843d058495eff4a58b6c7a536b18856cd4afb767cd9165905d503ae0b18cc0",
+      "registrationTokenHash": "84029b1cd4895593f38fec2f6cc7a79b62ec399a9057c47133b7c64f592e07a3",
+      "status": "pending",
+      "createdAt": "2026-12-14T12:46:42.215Z",
+      "expiresAt": 1797338802215
     }
   ]
 }
