@@ -5867,10 +5867,10 @@
       "status": "checkout_created",
       "createdAt": "2026-12-14T07:40:17.349Z",
       "expiresAt": 1797320417349,
-      "selectedPackage": "director",
-      "paymentId": "mt_1797234035259_20a9d815b87471e7",
+      "selectedPackage": "master",
+      "paymentId": "mt_1797234047754_e506f5f86c540cc4",
       "paymentMethod": "dynamic_paga",
-      "updatedAt": "2026-12-14T07:40:36.537Z"
+      "updatedAt": "2026-12-14T07:40:48.803Z"
     }
   ]
 }
