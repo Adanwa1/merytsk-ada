@@ -6931,6 +6931,29 @@
       "paymentId": "mt_1797281179782_6e9100c448f736d0",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-14T20:46:26.847Z"
+    },
+    {
+      "id": "9f4d1ecf-7b3a-4953-8e07-12c3c72dc631",
+      "firstName": "Emmanuel",
+      "lastName": "Chukwuma",
+      "fullName": "Emmanuel Chukwuma",
+      "email": "echukwuma022@gmail.com",
+      "phone": "+23408067645587",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "emmyawards",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$7c6b9bc50cad1d74e57872f8ed0d7dea$efc0d8e618106c2acd58cabc225f66ad034d6e37411dc59766d8b2a05adf77e4278aa8e70523349baaa308c55d479cf8a9ea85909c0976613b38d667bdca9b15",
+      "registrationTokenHash": "4e2139dafb90a1bc8b559274338240771c1c5aea7adc07e05bc0147295d204c2",
+      "encryptedRegistrationToken": {
+        "iv": "880d26fdb8db88cbeb2835a8",
+        "tag": "869dd7ad37f7d24d6d3001812ecbe4be",
+        "data": "33c8c47177676bc827dcfcf402a31a34164371a35208a3639ace7937333654daa82c985cf96db5bd20cce17079b45cd7e40823be22670368a28ce6112de8d7ff"
+      },
+      "idempotencyKeyHash": "f7d6b9f648155ca0088fb6812aa9e16446d9fc126178e0ed5d4b20accf86e5a8",
+      "status": "pending",
+      "createdAt": "2026-12-14T20:50:12.980Z",
+      "expiresAt": 1797367812980
     }
   ]
 }
