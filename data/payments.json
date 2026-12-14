@@ -6715,12 +6715,13 @@
       "bankName": "Paga",
       "feeKobo": 40000,
       "netKobo": 1010000,
-      "status": "pending",
+      "status": "superseded",
       "statusTokenHash": "b3fab0585a5db350d37079e249132abfbe10896947a5f03cf59e5d7d131418ab",
       "activation": true,
       "createdAt": "2026-12-12T12:26:00.964Z",
       "processedAt": null,
-      "activationExpiresAt": "2026-12-12T12:56:00.000Z"
+      "activationExpiresAt": "2026-12-12T12:56:00.000Z",
+      "supersededAt": "2026-12-14T21:33:57.921Z"
     },
     {
       "id": "mt_1797078690140_c657da757e8f9596",
@@ -9254,6 +9255,36 @@
       "createdAt": "2026-12-14T20:55:46.591Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-14T21:25:46.000Z"
+    },
+    {
+      "id": "mt_1797284034048_034421de29a10be7",
+      "registrationId": "f6acdfcb-d2e2-44db-8e41-ead3531ee4c2",
+      "reference": "mt_1797284034048_72713f9e61",
+      "customerName": "Anatogu ifunanya peculiar",
+      "firstName": "Anatogu",
+      "lastName": "ifunanya peculiar",
+      "email": "janeifunanya719@gmail.com",
+      "phone": "+23408142739664",
+      "username": "Peculiar17",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$27e2e903ea3b15aadc402436fc22f1af$9cb887b0beb10ba8c70982af89856f52bd93ca55f47468ba583b54ec8658dd299fcdc6b107f155c018c9b19cefd9a2fc71ace3561a3c86616490c43606fdd743",
+      "packageId": "director",
+      "amount": 10500,
+      "amountKobo": 1050000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "1303234668",
+      "accountName": "MERRY PLC",
+      "bankName": "Paga",
+      "feeKobo": 40000,
+      "netKobo": 1010000,
+      "status": "pending",
+      "statusTokenHash": "6670ac7b306dd799698f2029bc352c4e2eea134bcad63cb7ea65bb4fea03eeab",
+      "activation": true,
+      "createdAt": "2026-12-14T21:33:57.921Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-14T22:03:57.000Z"
     }
   ]
 }
