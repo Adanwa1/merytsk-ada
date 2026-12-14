@@ -879,6 +879,26 @@
       "referredBy": "Anniebless",
       "createdAt": "2026-12-14T20:54:04.746Z",
       "activatedAt": "2026-12-14T20:56:18.994Z"
+    },
+    {
+      "id": "mt_user_1797284497361_912eee149898",
+      "firstName": "Anatogu",
+      "lastName": "ifunanya peculiar",
+      "fullName": "Anatogu ifunanya peculiar",
+      "name": "Anatogu ifunanya peculiar",
+      "email": "janeifunanya719@gmail.com",
+      "phone": "+23408142739664",
+      "username": "Peculiar17",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$27e2e903ea3b15aadc402436fc22f1af$9cb887b0beb10ba8c70982af89856f52bd93ca55f47468ba583b54ec8658dd299fcdc6b107f155c018c9b19cefd9a2fc71ace3561a3c86616490c43606fdd743",
+      "packageId": "director",
+      "activationAmount": 10500,
+      "status": "active",
+      "paymentId": "mt_1797284034048_034421de29a10be7",
+      "referredBy": "Anniebless",
+      "createdAt": "2026-12-14T21:33:47.632Z",
+      "activatedAt": "2026-12-14T21:41:37.361Z"
     }
   ]
 }
