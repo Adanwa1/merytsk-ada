@@ -7374,6 +7374,29 @@
       "paymentId": "mt_1797289091683_c46b5a296b26ab76",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-14T22:58:13.304Z"
+    },
+    {
+      "id": "249bf4e1-cfb3-4262-ada1-c79d4c45242f",
+      "firstName": "Tochi",
+      "lastName": "Osueke",
+      "fullName": "Tochi Osueke",
+      "email": "misook093@gmail.com",
+      "phone": "+23407065072237",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Tochi20",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$21a4526606f0260b99c93d8703e57000$cf7da751b8c7abbdfb7c721a41d7905c6ba93bd396169180298ad2b0ccb4f2fe46f02b86a3fc7ff545d1ab452a00cd6240d31430bc502d61f9ffc183ef9b4cff",
+      "registrationTokenHash": "105871ce8961434f0f24692188cd6d65d3dd8e0caf5e67faebf60f27705afa29",
+      "encryptedRegistrationToken": {
+        "iv": "21bae8c5f9fc5786bfbaf044",
+        "tag": "04c19c654760e735de751fe048a46775",
+        "data": "5d4f50767ba156a0f49a89f28d288dfdb65e0eb8fc5ac14ad183616be02a97dba15301e73be92a769d7ad8555ac19739c398b0f958f34db5b80e8b028d5291b2"
+      },
+      "idempotencyKeyHash": "4b29c5e1291f24a38c1a19de6f81e4e532cd308c721a2ee531adea63755b2f29",
+      "status": "pending",
+      "createdAt": "2026-12-14T23:08:19.257Z",
+      "expiresAt": 1797376099257
     }
   ]
 }
