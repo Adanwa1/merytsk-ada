@@ -779,6 +779,26 @@
       "referredBy": "Anniebless",
       "createdAt": "2026-12-14T16:24:45.056Z",
       "activatedAt": "2026-12-14T16:25:36.604Z"
+    },
+    {
+      "id": "mt_user_1797266415379_546f8670c5c8",
+      "firstName": "Victory",
+      "lastName": "ogbebor",
+      "fullName": "Victory ogbebor",
+      "name": "Victory ogbebor",
+      "email": "victoriaogbebor@gmail.com",
+      "phone": "+23408123828256",
+      "username": "Vicky121",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$0fada264caa38df2616affbbe9ee7006$e720455be56c65fe63f0081cf5f36e51f49e2bde84316bd771d5814e7269cf5b559b3939d08a6f6847f8dea61296e00433df0401e9d9d94483a520954345fcd4",
+      "packageId": "director",
+      "activationAmount": 10500,
+      "status": "active",
+      "paymentId": "mt_1797266245150_cf717f2b829fa9fa",
+      "referredBy": "Anniebless",
+      "createdAt": "2026-12-14T16:37:19.731Z",
+      "activatedAt": "2026-12-14T16:40:15.379Z"
     }
   ]
 }
