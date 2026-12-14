@@ -7082,6 +7082,29 @@
       "paymentId": "mt_1797284034048_034421de29a10be7",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-14T21:33:57.921Z"
+    },
+    {
+      "id": "71c56b4f-c756-4753-bf3d-b8b717445771",
+      "firstName": "Juliet",
+      "lastName": "Amaeshi",
+      "fullName": "Juliet Amaeshi",
+      "email": "julietamaeshibest@gmail.com",
+      "phone": "+23408135264760",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "julieta",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$993a1c3868291873ceebed4b7f7d9356$3d1aa626627cf4ed72d0a644a35401dfc3a7966553e29b2d40dc234e2cc2fb74be36b3fcde26ebf4f8504cd963d06ff7896016e132b5be5ed0dcbc8a17ad9d8b",
+      "registrationTokenHash": "aab3807504460fc956641f3069208035a41cc15efc55fbd696a41cffd7c4f064",
+      "encryptedRegistrationToken": {
+        "iv": "a49e396118975daaf10f170b",
+        "tag": "97795d642a8fafa5504ae7c2881a763f",
+        "data": "6c3cc65071b9d7a2138fef32651b776fd97902ba57586e682a06c2e05573479a3d13f66ba8cb41236470bca016489f699d928b56db9bcfb8690f482e1c60dd92"
+      },
+      "idempotencyKeyHash": "54ca4b3ef29a22e944cdd43bb2b5efa5db1c85521f2ff56824ef7203281cf189",
+      "status": "pending",
+      "createdAt": "2026-12-14T21:35:13.310Z",
+      "expiresAt": 1797370513310
     }
   ]
 }
