@@ -6799,6 +6799,29 @@
       "status": "pending",
       "createdAt": "2026-12-14T17:34:23.086Z",
       "expiresAt": 1797356063086
+    },
+    {
+      "id": "9a4981a4-95a7-47ad-8643-379029d2f979",
+      "firstName": "Chinedu",
+      "lastName": "Emmanuella",
+      "fullName": "Chinedu Emmanuella",
+      "email": "chineduemmanuella0@gmail.com",
+      "phone": "+23408143824793",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Emmanuella",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$ca73f3e27ebfc16cb6bd5b580be7f4e3$c0ee1565ae9194eca4d671bdc770b55051777115a497e6f742404f947e2caa8fb5d448fff561b3bcb413977d3fdfeb14d0eafa629a49aa06cd571244981d5a9a",
+      "registrationTokenHash": "57d3700ad4d71a69f5b402cc12014712727f58def27a46c10fe7626723549194",
+      "encryptedRegistrationToken": {
+        "iv": "cfda1fe99265455ae6af30ec",
+        "tag": "5e37fa306341ff34ab3e8435bf8ead88",
+        "data": "036aa046e859bc1f130940e19f6236569cb53851cc077edf3456909dd0abf77a81b88afcaaf2a4965981e415443e1022efeb7ad7c17763cb018917d71877002e"
+      },
+      "idempotencyKeyHash": "9abe75e9390c7660ad09a6d11a0f38b2ec321dfc59aa08db3a0ee8a54f6b254a",
+      "status": "pending",
+      "createdAt": "2026-12-14T17:38:30.499Z",
+      "expiresAt": 1797356310499
     }
   ]
 }
