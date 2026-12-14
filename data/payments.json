@@ -8379,6 +8379,36 @@
       "createdAt": "2026-12-14T14:58:38.495Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-14T15:28:38.000Z"
+    },
+    {
+      "id": "mt_1797263703495_4d27f4fff2afed13",
+      "registrationId": "e65af6f2-4327-4135-b73f-e559f361aa24",
+      "reference": "mt_1797263703495_80d74ab4de",
+      "customerName": "Peace Ebokpo",
+      "firstName": "Peace",
+      "lastName": "Ebokpo",
+      "email": "peace.gbanza@gmail.com",
+      "phone": "+23408124829833",
+      "username": "Lindel",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$5e41d821e8aa3c458d5fd41ab3aa04e3$dc5ae1765cf72261a584b242b726914a8659a7e501fbea84204c3b883fad1d41bff2c7faa698277df30cf1d941d5289b8bad7f369d86cb3d11a7be299d60456e",
+      "packageId": "director",
+      "amount": 10500,
+      "amountKobo": 1050000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "1467971229",
+      "accountName": "MERRY PLC",
+      "bankName": "Paga",
+      "feeKobo": 40000,
+      "netKobo": 1010000,
+      "status": "pending",
+      "statusTokenHash": "70b184d9a9c41ec6bd2498b9a2ae4e9f54d2b67ec432c7397e4b485c3c5b7454",
+      "activation": true,
+      "createdAt": "2026-12-14T15:55:05.223Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-14T16:25:04.000Z"
     }
   ]
 }
