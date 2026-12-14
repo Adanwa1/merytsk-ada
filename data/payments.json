@@ -9285,6 +9285,36 @@
       "createdAt": "2026-12-14T21:33:57.921Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-14T22:03:57.000Z"
+    },
+    {
+      "id": "mt_1797284381945_462548c122dc62e1",
+      "registrationId": "cd9a5867-1ffb-4097-976f-5b4bf77bf12b",
+      "reference": "mt_1797284381945_e39ff16e4d",
+      "customerName": "Nssmmdm Kaksksks",
+      "firstName": "Nssmmdm",
+      "lastName": "Kaksksks",
+      "email": "dkakjhg@gmail.com",
+      "phone": "+23409049494949",
+      "username": "Lamamamsks",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$3b65becb3f02a527e8b28b65ada8c9ad$6ff0f13d8bf62849e6b4c9ac591f4b558932687644c2b7c66895792beabb8dca67edeca3d76a5dbabc93880ffdce5652d48a9e6c2247228fd2675033b44fe971",
+      "packageId": "trial",
+      "amount": 3500,
+      "amountKobo": 350000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "1590510498",
+      "accountName": "MERRY PLC",
+      "bankName": "Paga",
+      "feeKobo": 7000,
+      "netKobo": 343000,
+      "status": "pending",
+      "statusTokenHash": "0aea6703aff20271b71d2478756d60cac546b846c67544c0b3928f4c45acdfcd",
+      "activation": true,
+      "createdAt": "2026-12-14T21:39:43.668Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-14T22:09:43.000Z"
     }
   ]
 }
