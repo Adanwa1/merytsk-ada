@@ -9350,6 +9350,36 @@
       "createdAt": "2026-12-14T21:46:26.087Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-14T22:16:25.000Z"
+    },
+    {
+      "id": "mt_1797285062911_869a33034fb8e48d",
+      "registrationId": "8d00663c-0065-4afb-a2bc-33bcc43f2f35",
+      "reference": "mt_1797285062911_c5a3c4424f",
+      "customerName": "Blessing Gold",
+      "firstName": "Blessing",
+      "lastName": "Gold",
+      "email": "blessing@gmail.com",
+      "phone": "+23409046759861",
+      "username": "Blessing24",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$3b033a649382d225f9ef0b9d9b9c1cda$691426c01211c940483f8ee6a71e1b7cb4fe491e3f584c2e199e9f3feefd83e6ed9d3ff60d1cc26000d1853f75df36d6e628bedcfa6ffe605c19f12e781a1cd7",
+      "packageId": "novice",
+      "amount": 5500,
+      "amountKobo": 550000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "3502613507",
+      "accountName": "MERRY PLC",
+      "bankName": "Paga",
+      "feeKobo": 15000,
+      "netKobo": 535000,
+      "status": "pending",
+      "statusTokenHash": "d6c375bf708f684a122a24254b03c734ec352bbbd97d337dcdd48fbd4f92a2a7",
+      "activation": true,
+      "createdAt": "2026-12-14T21:51:04.568Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-14T22:21:04.000Z"
     }
   ]
 }
