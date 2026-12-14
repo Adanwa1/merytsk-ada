@@ -9188,6 +9188,36 @@
       "createdAt": "2026-12-14T20:50:36.185Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-14T21:20:35.000Z"
+    },
+    {
+      "id": "mt_1797281690115_4a234952727a7531",
+      "registrationId": "7b4d0b7c-a141-435a-9100-63c0351d391a",
+      "reference": "mt_1797281690115_75ff9bee03",
+      "customerName": "Ennie Richard",
+      "firstName": "Ennie",
+      "lastName": "Richard",
+      "email": "richardajayi76@gmail.com",
+      "phone": "+23409158549899",
+      "username": "Ennie",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$7e3d9fb2e5e76733b3698f443b82a277$d0bc061fe1a8c39cdcf46879000e241b4ebc2b895f0e98bdf5d92eb37625b92347431ef46100b7356b1ce8646370dadeb141045919d79f49a34e874c5b44a12b",
+      "packageId": "novice",
+      "amount": 5500,
+      "amountKobo": 550000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "2035387921",
+      "accountName": "MERRY PLC",
+      "bankName": "Paga",
+      "feeKobo": 15000,
+      "netKobo": 535000,
+      "status": "pending",
+      "statusTokenHash": "698d1473f5792a439fab0eec387107f8918f24789ac31ea1fa085b4885d1411f",
+      "activation": true,
+      "createdAt": "2026-12-14T20:54:51.637Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-14T21:24:51.000Z"
     }
   ]
 }
