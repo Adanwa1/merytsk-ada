@@ -6140,6 +6140,23 @@
       "status": "pending",
       "createdAt": "2026-12-14T13:19:37.546Z",
       "expiresAt": 1797340777546
+    },
+    {
+      "id": "89ed5ed0-ef1c-4f31-b606-b30386c943ee",
+      "firstName": "azubuike",
+      "lastName": "alaribe",
+      "fullName": "azubuike alaribe",
+      "email": "alaribezubby@gmail.com",
+      "phone": "+23408026956087",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "zeal26",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$d0198d51557a050d2404b48cb2052aff$9069061d17b49f321531d5447264d64716db3b197ff9f5efe6b766c862568b1bb8fa659e722d68a18d35ad52c9b6ece42544fef27e30c83f78218104359fc3b4",
+      "registrationTokenHash": "040d3bec4987be7622a69d1469663685abb24f7ffaf39e02caf117d00c099eb6",
+      "status": "pending",
+      "createdAt": "2026-12-14T13:40:25.203Z",
+      "expiresAt": 1797342025203
     }
   ]
 }
