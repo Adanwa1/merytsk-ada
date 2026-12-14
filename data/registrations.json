@@ -6436,6 +6436,29 @@
       "status": "pending",
       "createdAt": "2026-12-14T16:13:38.767Z",
       "expiresAt": 1797351218767
+    },
+    {
+      "id": "888674c4-99f0-48fb-93b4-c4b8c856b0bc",
+      "firstName": "Praise",
+      "lastName": "chukwunwike",
+      "fullName": "Praise chukwunwike",
+      "email": "cherishfumy@gmail.com",
+      "phone": "+23409021408170",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "praisey",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$b6633556eb642015e62318da813ad51d$d9337df1efbf6a20e3ef0948b4395c1316463843b07889509e54fd58dd256c6f4ba2397f2d59ae3c825a4ee45ef78a038603772cd3a3c919cb0d2cc3690ac04a",
+      "registrationTokenHash": "623d87eb3cce0c01d7c6a0fe7446d330b9471d00f038ede401cbef14d1f28ad0",
+      "encryptedRegistrationToken": {
+        "iv": "cbe95b0173b085fd0e261ae8",
+        "tag": "00d59ec92d9d0e5a056d84722613a492",
+        "data": "da7381adc06d826f7290a9add8ccdac7c412e305441ff25c82edb97b12f030845fe20d7b210692fc5161a0b4dc228724f81665b44610b46da1298e1d660e7dd8"
+      },
+      "idempotencyKeyHash": "406efc0ff3b96f2b1be0c498a09db7c437fe6f43f5bcbb6f0ed619e160a11496",
+      "status": "pending",
+      "createdAt": "2026-12-14T16:16:17.595Z",
+      "expiresAt": 1797351377595
     }
   ]
 }
