@@ -6538,6 +6538,29 @@
       "status": "pending",
       "createdAt": "2026-12-14T16:27:42.904Z",
       "expiresAt": 1797352062904
+    },
+    {
+      "id": "78bc1c6b-2975-4b3a-a686-718418e8a044",
+      "firstName": "victory",
+      "lastName": "ikechukwu",
+      "fullName": "victory ikechukwu",
+      "email": "hariswilliams39@gmail.com",
+      "phone": "+23409122750043",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "haris",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$9ad05c3bd3cd7c55a7270f65b219bcb5$dc733166b8b4c8a2c71b029c3e95f034297630b5902cc68c8747c614f8c619dc685dc9577afc054e1e9167faad73e6a03ca683f557d79b6f29fba3c1ecd996ba",
+      "registrationTokenHash": "611c0d8a9b7edea5786ad50c70bc99d2d304ed2a1021ef489418ac19071445ee",
+      "encryptedRegistrationToken": {
+        "iv": "8aad1bff42804d0f865104b1",
+        "tag": "95b820ea88cae4bfdf24306bf21a02e4",
+        "data": "4af3d24692bc43b76f67c536e3b44f242da9dd9ecdc5c1be91075552df471aea284adbd40a5a1bb4b64d36b6754d0f3e8b8ddf29006b86cfe73f9ef2e3af5ec6"
+      },
+      "idempotencyKeyHash": "cb5f9bfb9df1c21b6978cc14c3af2ac6f15fe8402f162ad8e18467ec7b24c2b7",
+      "status": "pending",
+      "createdAt": "2026-12-14T16:31:18.428Z",
+      "expiresAt": 1797352278428
     }
   ]
 }
