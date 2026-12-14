@@ -7238,6 +7238,29 @@
       "paymentId": "mt_1797285153041_06d4aab973b1c5b1",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-14T21:52:34.410Z"
+    },
+    {
+      "id": "037dfaed-43be-48bc-aa80-be5750caf27d",
+      "firstName": "Keke",
+      "lastName": "Solana",
+      "fullName": "Keke Solana",
+      "email": "oaiaj@gmail.com",
+      "phone": "+23409016484494",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Mamamakwsk",
+      "referredBy": "",
+      "passwordHash": "scrypt$35f1528ad3f7b75729310a046b8a1481$6e9c73af783ca656f4bd4c4d3c66f59cfd92848c11e06950d8fa56941e6053e0296bbbe6f921dce889d90404813057397aba0ca09aee145e3dfd98425fbe7d0a",
+      "registrationTokenHash": "c3ffa491336f349bb64a92e9a09287732e300b8c7522063b8f8f500bad44ac0f",
+      "encryptedRegistrationToken": {
+        "iv": "a8e96611b82ddd5da6cae5d0",
+        "tag": "d246a0650e8a81d45e6d069dd7317918",
+        "data": "272d9a2350434ee8873ce0d891f7870099f9bfc3a09238088c5e3eef8ad013908ae3b48f1facdc6032460bf49db0869d5062f2d79aa3d9fe2b40971de89651b7"
+      },
+      "idempotencyKeyHash": "f45cc0891bf0ac9e585a0a00a37e968f1fbefb92138a45087741d570b8376374",
+      "status": "pending",
+      "createdAt": "2026-12-14T22:13:59.661Z",
+      "expiresAt": 1797372839661
     }
   ]
 }
