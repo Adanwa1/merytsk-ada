@@ -2631,10 +2631,18 @@
           "type": "recommendation",
           "amount": 1050,
           "createdAt": "2026-12-14T20:13:52.237Z"
+        },
+        {
+          "id": "earn_upload_1797279380423_wmpl3eri1n",
+          "reference": "upload_2026-12-14_5",
+          "title": "Upload & Earn",
+          "type": "upload",
+          "amount": 1090,
+          "createdAt": "2026-12-14T20:16:22.213Z"
         }
       ],
-      "total": 8560,
-      "updatedAt": "2026-12-14T20:13:52.237Z"
+      "total": 9650,
+      "updatedAt": "2026-12-14T20:16:22.213Z"
     }
   }
 }
