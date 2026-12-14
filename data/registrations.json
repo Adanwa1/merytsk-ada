@@ -7055,6 +7055,29 @@
       "status": "pending",
       "createdAt": "2026-12-14T21:31:55.588Z",
       "expiresAt": 1797370315588
+    },
+    {
+      "id": "f6acdfcb-d2e2-44db-8e41-ead3531ee4c2",
+      "firstName": "Anatogu",
+      "lastName": "ifunanya peculiar",
+      "fullName": "Anatogu ifunanya peculiar",
+      "email": "janeifunanya719@gmail.com",
+      "phone": "+23408142739664",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Peculiar17",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$27e2e903ea3b15aadc402436fc22f1af$9cb887b0beb10ba8c70982af89856f52bd93ca55f47468ba583b54ec8658dd299fcdc6b107f155c018c9b19cefd9a2fc71ace3561a3c86616490c43606fdd743",
+      "registrationTokenHash": "aeef4ebd72bf10527c9371f0efe0621332ea8907f4b295260f7a645fd85d1800",
+      "encryptedRegistrationToken": {
+        "iv": "c19a0066b7cd4836f62a86bb",
+        "tag": "a0d66b7c78967a5596bebf85a8b33e05",
+        "data": "41bdcde4999d3b10e0a396275abdfe6203ff54ff1b8a9d45cb2b3fa8975823dbc1741697dd49d702201b5d9e82dcf35b67881c1dbbaaf475cb739894f8211ccc"
+      },
+      "idempotencyKeyHash": "1c1cd9c5038fdbe745bb08558caa08c603d1a87028acf146aebf34c58020d8c1",
+      "status": "pending",
+      "createdAt": "2026-12-14T21:33:47.632Z",
+      "expiresAt": 1797370427632
     }
   ]
 }
