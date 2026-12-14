@@ -6644,6 +6644,29 @@
       "status": "pending",
       "createdAt": "2026-12-14T16:54:08.043Z",
       "expiresAt": 1797353648043
+    },
+    {
+      "id": "8c240334-1d8d-4736-b514-4cfcf00a501d",
+      "firstName": "Victory",
+      "lastName": "ikechukwu",
+      "fullName": "Victory ikechukwu",
+      "email": "ikechukwuv928@gmail.com",
+      "phone": "+23408057037909",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Ikechukwu1",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$e6e1edd27eefef38cd1953070b56b739$ae0e1357c78e85d31df310a05064fe5f7c5084060ea783e6550667247650bc317e582440683a7e27d82338f158ae079f2553ea87ee35987255b3326a8f834b72",
+      "registrationTokenHash": "1e3e8cb1dbca8c236f3555ef579e17d0b3b191f7a4d6d0f3f5ed5a7f5f6acc9c",
+      "encryptedRegistrationToken": {
+        "iv": "875b8408bd4d0340cf90355e",
+        "tag": "3f57592452e5880d74c0f216d97ae7e3",
+        "data": "f623f635b17fbdf0c0c767e843e290d0d7ae8bdd068000ec75b61b741387d932345aaf2ee03282d7503713654a268138ad042f365e6d071bc7a6d94cd7602e60"
+      },
+      "idempotencyKeyHash": "1c25316bac8fb35f9e398358ea0fffc95f6c651de27462ea8cc6937e3daf769c",
+      "status": "pending",
+      "createdAt": "2026-12-14T17:02:28.991Z",
+      "expiresAt": 1797354148991
     }
   ]
 }
