@@ -6718,10 +6718,10 @@
       "status": "checkout_created",
       "createdAt": "2026-12-14T17:14:07.699Z",
       "expiresAt": 1797354847699,
-      "selectedPackage": "creator",
-      "paymentId": "mt_1797268461556_20853a755fc24e75",
+      "selectedPackage": "novice",
+      "paymentId": "mt_1797268494439_51e769712f765858",
       "paymentMethod": "dynamic_paga",
-      "updatedAt": "2026-12-14T17:14:23.214Z"
+      "updatedAt": "2026-12-14T17:14:55.719Z"
     }
   ]
 }
