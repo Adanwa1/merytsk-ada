@@ -6978,13 +6978,14 @@
         "data": "4ab0c16bfab48befefca3df34e4b334c6b3f4e20828f3d31797300a9b3be8950b4ff41cfa9a92496682082f6c113f744e6bac8774ba4e7dc0596f4239ef48dd6"
       },
       "idempotencyKeyHash": "ec33a899a87103bdd5d8c9f595255d7eaf7433f5bdeb49840d727d9c95a977d1",
-      "status": "checkout_created",
+      "status": "activated",
       "createdAt": "2026-12-14T20:54:04.746Z",
       "expiresAt": 1797368044746,
       "selectedPackage": "novice",
       "paymentId": "mt_1797281690115_4a234952727a7531",
       "paymentMethod": "dynamic_paga",
-      "updatedAt": "2026-12-14T20:54:51.637Z"
+      "updatedAt": "2026-12-14T20:54:51.637Z",
+      "activatedAt": "2026-12-14T20:56:18.994Z"
     }
   ]
 }
