@@ -899,6 +899,26 @@
       "referredBy": "Anniebless",
       "createdAt": "2026-12-14T21:33:47.632Z",
       "activatedAt": "2026-12-14T21:41:37.361Z"
+    },
+    {
+      "id": "mt_user_1797285261650_ccb46863bbd5",
+      "firstName": "Blessing",
+      "lastName": "Gold",
+      "fullName": "Blessing Gold",
+      "name": "Blessing Gold",
+      "email": "blessing@gmail.com",
+      "phone": "+23409046759861",
+      "username": "Blessing24",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$3b033a649382d225f9ef0b9d9b9c1cda$691426c01211c940483f8ee6a71e1b7cb4fe491e3f584c2e199e9f3feefd83e6ed9d3ff60d1cc26000d1853f75df36d6e628bedcfa6ffe605c19f12e781a1cd7",
+      "packageId": "novice",
+      "activationAmount": 5500,
+      "status": "active",
+      "paymentId": "mt_1797285062911_869a33034fb8e48d",
+      "referredBy": "Anniebless",
+      "createdAt": "2026-12-14T21:50:46.750Z",
+      "activatedAt": "2026-12-14T21:54:21.650Z"
     }
   ]
 }
