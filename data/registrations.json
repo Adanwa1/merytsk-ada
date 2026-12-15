@@ -7718,6 +7718,29 @@
       "status": "pending",
       "createdAt": "2026-12-15T07:36:29.745Z",
       "expiresAt": 1797406589745
+    },
+    {
+      "id": "24b1322f-8847-45ca-800e-fca607694c06",
+      "firstName": "Godwin",
+      "lastName": "Sunday",
+      "fullName": "Godwin Sunday",
+      "email": "sundaygodwin95301@gmail.com",
+      "phone": "+23409030390055",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "gwinsound",
+      "referredBy": "Coachnella",
+      "passwordHash": "scrypt$bc99ff9fe363aee61f825e493c5b1407$007044dd1d7c77612732e9ebdd11efea4065aba5588c8e76b3f4348de24a5aa0bde1a40eb744f6e0f703acb54ca6c25f8595db1c4e5997f0f0b4ab74e6feb748",
+      "registrationTokenHash": "cf53529e8066bbd2dcf47a739c48026f12e76cf8a0ce8ad5d3f0df5592895167",
+      "encryptedRegistrationToken": {
+        "iv": "727e4641c2f2cbc8bc88e70f",
+        "tag": "8177506627ab8b138d4a810444f9a66a",
+        "data": "5167006a87132754fce8eb16d674c03e4052f7dfb6811a6e51d59cc5435425b1b615204a5cf286967ad4c08ac1d056a576e1a0a4f35c880d6d6947d510952cf3"
+      },
+      "idempotencyKeyHash": "7c0d433edb7a37dada2832ab2eb157c08f5ac5745d8f590d3e339121bc8b2706",
+      "status": "pending",
+      "createdAt": "2026-12-15T07:37:27.579Z",
+      "expiresAt": 1797406647579
     }
   ]
 }
