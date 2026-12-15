@@ -3731,10 +3731,18 @@
           "type": "recommendation",
           "amount": 1050,
           "createdAt": "2026-12-15T23:05:51.083Z"
+        },
+        {
+          "id": "earn_upload_1797376000211_icfbihcwyd",
+          "reference": "upload_2026-12-16_1",
+          "title": "Upload & Earn",
+          "type": "upload",
+          "amount": 1090,
+          "createdAt": "2026-12-15T23:06:40.670Z"
         }
       ],
-      "total": 4280,
-      "updatedAt": "2026-12-15T23:05:51.083Z"
+      "total": 5370,
+      "updatedAt": "2026-12-15T23:06:40.670Z"
     },
     "mt_user_1797357192162_1b67501eb548": {
       "transactions": [
