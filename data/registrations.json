@@ -7933,6 +7933,29 @@
       "status": "pending",
       "createdAt": "2026-12-15T13:13:36.531Z",
       "expiresAt": 1797426816531
+    },
+    {
+      "id": "891d1f70-7a5d-4a50-83bf-26e8079c2ba5",
+      "firstName": "Chinedu",
+      "lastName": "Success",
+      "fullName": "Chinedu Success",
+      "email": "successchinedu57@gmail.com",
+      "phone": "+23408067741699",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Akpamugod",
+      "referredBy": "Coachnella",
+      "passwordHash": "scrypt$e2e5cca91ccaf4f4b379eda23d7948b4$7921fc3f3b8e281da15f018fc3a0960561d628941078f2ef31c35d16bbf349f3495794b6673e2cf6307ad1413a2a45ae0d31eac70c258868ca48e7af044883e2",
+      "registrationTokenHash": "2768c4e5893935b521a38977264fc412ca36cd2ce7c90fc13e8d8ee13cbeb42c",
+      "encryptedRegistrationToken": {
+        "iv": "1e2a572e093f213f14bd5151",
+        "tag": "125c70eba7ef807cac8a4bd9d36b5c7b",
+        "data": "d3f70bb3da4e1027c4836d325c3669dfc17539fba672501b34c47e59f0826c77e8159fd5acf02a75d03d5f9fe19558904b513f9789752c9a278a43cb57069143"
+      },
+      "idempotencyKeyHash": "77e9369dce25962a6f440380824c337feab87e4044971502753b1bce9c43bec4",
+      "status": "pending",
+      "createdAt": "2026-12-15T13:19:36.181Z",
+      "expiresAt": 1797427176181
     }
   ]
 }
