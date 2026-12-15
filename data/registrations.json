@@ -7979,6 +7979,29 @@
       "status": "pending",
       "createdAt": "2026-12-15T13:24:00.013Z",
       "expiresAt": 1797427440013
+    },
+    {
+      "id": "3f23580b-a391-440f-bebc-b0f26f221858",
+      "firstName": "edith",
+      "lastName": "kamal",
+      "fullName": "edith kamal",
+      "email": "edithkamal88@gmail.com",
+      "phone": "+23408025047095",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "edithkamal",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$15bb3ae728cd839425b09209f63e1e6a$f79c6946c9ee64cb0aa194b328bd94fa92c57dc06031fc4c9ae4e35aab1030be148cf01d3799c0f6923d371178a10ea0874cfcd629f67ffd712c989b3b300ed0",
+      "registrationTokenHash": "86ee157cff459c375e5fb28b35c9d86b548d1df6e18eccd015da890f50988cba",
+      "encryptedRegistrationToken": {
+        "iv": "d698c265dfaaebd696884d32",
+        "tag": "96030c328b1e876e485e8d0b9c2683f1",
+        "data": "5a0dc528f86c832c3d77537b57b566a780a394cfe4fda51295190963841c8640be3b8462cd3587b5fb1e1f88dab26246b2d3bc6d816745647abab0ed0ccace02"
+      },
+      "idempotencyKeyHash": "85a7d26352ac9ea31eebf55bb62e1d213ee83b5c34005e03537d0bc61fabdf23",
+      "status": "pending",
+      "createdAt": "2026-12-15T13:48:39.428Z",
+      "expiresAt": 1797428919428
     }
   ]
 }
