@@ -7544,6 +7544,29 @@
       "status": "pending",
       "createdAt": "2026-12-15T05:48:00.006Z",
       "expiresAt": 1797400080006
+    },
+    {
+      "id": "af4c6f0f-210f-42b7-a82d-ef51043c51f8",
+      "firstName": "Godwin",
+      "lastName": "James",
+      "fullName": "Godwin James",
+      "email": "godwinjames026@gmail.com",
+      "phone": "+23407012593810",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Godwin2026",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$8586e86a012015463860bdae31eeb681$7fd070ab418d133af658b6a44110998df4a735b2ef7e9793aed809c2f6fc6321256d121a4846c36d7fecce70d416e0a895e9614d42769e98fc5b89c9a9319f13",
+      "registrationTokenHash": "76a33a054ec806793397c4962bf341c770da13653eb67563ad8bd99e3a225bec",
+      "encryptedRegistrationToken": {
+        "iv": "5bd71bf329b4869a9e492b86",
+        "tag": "3d3a3170917b827f393d7870f78a6a76",
+        "data": "fadee1804d3a9479f08c9140aea275d26c5691a42f297680b760ffcd0465d685f888488bf34590611addb53b9e26f12d81d7268b7f0ead354337cc741503e90c"
+      },
+      "idempotencyKeyHash": "ebb5dc8ebcbc512ef8b0a4c1c1cd64b32462dd97607c2011c10617be46deda21",
+      "status": "pending",
+      "createdAt": "2026-12-15T06:12:27.310Z",
+      "expiresAt": 1797401547310
     }
   ]
 }
