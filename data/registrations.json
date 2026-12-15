@@ -7424,6 +7424,29 @@
       "status": "pending",
       "createdAt": "2026-12-14T23:22:13.865Z",
       "expiresAt": 1797376933865
+    },
+    {
+      "id": "935ee1af-fd83-4404-bf38-5480ec7642e8",
+      "firstName": "Faith",
+      "lastName": "Sanyaolu",
+      "fullName": "Faith Sanyaolu",
+      "email": "sanyaolufaith06@gmail.com",
+      "phone": "+23409037405884",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "daily",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$0d42b00c7fd99fa322ce114d875e6198$b0bc1efc4b4d0ba6d0486bf346d2ff96992c6b2ab81da13c8f9eb7fa5e21582ded03b3b0d9b228b0cb08c1f178a90b31252af5476d380d82bdca3e34cae312dd",
+      "registrationTokenHash": "7b9444c4be8c18f0b854992b27ade61351b0f87c1a78b2d2e96c7ee1babdce0a",
+      "encryptedRegistrationToken": {
+        "iv": "9849a79fa122c7163f2cdecf",
+        "tag": "0dfe72bffd43b3263c346824a7d45ac8",
+        "data": "d4e41356145de412ebed4466f9a0e4ea0c745d6e52ed2a08e537e70fed6ed3e98394ea8c89e316fd3ccdcb787e35e02bb68a9f9f82f31f94cdee83f4ea712b8a"
+      },
+      "idempotencyKeyHash": "38ba96ef559aeca3877162a81e6ba788ee858131d520128437b0eabc957551c9",
+      "status": "pending",
+      "createdAt": "2026-12-15T00:33:07.250Z",
+      "expiresAt": 1797381187250
     }
   ]
 }
