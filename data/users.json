@@ -1019,6 +1019,26 @@
       "referredBy": "coachnella",
       "createdAt": "2026-12-15T16:17:05.755Z",
       "activatedAt": "2026-12-15T16:20:22.451Z"
+    },
+    {
+      "id": "mt_user_1797357192162_1b67501eb548",
+      "firstName": "Nwobueze",
+      "lastName": "Happiness",
+      "fullName": "Nwobueze Happiness",
+      "name": "Nwobueze Happiness",
+      "email": "nwobuezehappiness5@gmail.com",
+      "phone": "+23409036803740",
+      "username": "nwobueze",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$ae126a1adb2fc260847fada63e226c74$d579650dabc5e846cf2312c96fd2623c3699115df6f5db34bb167b3d5d3bb11b919fa27daba63e87aa15f0895a7be9b665b258837ea8448c75808f3328a555ee",
+      "packageId": "trial",
+      "activationAmount": 3500,
+      "status": "active",
+      "paymentId": "mt_1797357031163_0824787211f9323f",
+      "referredBy": "anniebless",
+      "createdAt": "2026-12-15T17:50:31.163Z",
+      "activatedAt": "2026-12-15T17:53:12.162Z"
     }
   ]
 }
