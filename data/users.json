@@ -1039,6 +1039,26 @@
       "referredBy": "anniebless",
       "createdAt": "2026-12-15T17:50:31.163Z",
       "activatedAt": "2026-12-15T17:53:12.162Z"
+    },
+    {
+      "id": "mt_user_1797361446828_9e7ef675e2bf",
+      "firstName": "Mercy",
+      "lastName": "Kingsley",
+      "fullName": "Mercy Kingsley",
+      "name": "Mercy Kingsley",
+      "email": "kingsleyexcel009@gmail.com",
+      "phone": "+23408169753732",
+      "username": "Mercykay",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$7f5260f64062dff98ebe9ebb1ea8ef35$214f34bd4e05d0b97c854bc131509275d4bcd7dad60d38e5661cc21f3ac025ebec2053263db15e7db36974cba11b0a9557e1d1c285373a9248d3ffe39d140b58",
+      "packageId": "director",
+      "activationAmount": 10500,
+      "status": "active",
+      "paymentId": "mt_1797361304544_921a788282178018",
+      "referredBy": "coachnella",
+      "createdAt": "2026-12-15T19:01:44.544Z",
+      "activatedAt": "2026-12-15T19:04:06.828Z"
     }
   ]
 }
