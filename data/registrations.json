@@ -7641,13 +7641,14 @@
         "data": "e64d45afd9b7843ebef2ab95d932e584fa23ae43b3d68caedbee76671dc5f73adf77966e621047e464f144493437d6145894d742590c05965a6343a8ad99b429"
       },
       "idempotencyKeyHash": "008a83e771cc957c221f22e7369a01566d19577c68f4fb3fc382a00eef69a8c4",
-      "status": "checkout_created",
+      "status": "activated",
       "createdAt": "2026-12-15T06:47:42.110Z",
       "expiresAt": 1797403662110,
       "selectedPackage": "trial",
       "paymentId": "mt_1797317272173_5bf631bda08aa72b",
       "paymentMethod": "dynamic_paga",
-      "updatedAt": "2026-12-15T06:47:53.574Z"
+      "updatedAt": "2026-12-15T06:47:53.574Z",
+      "activatedAt": "2026-12-15T06:49:22.814Z"
     }
   ]
 }
