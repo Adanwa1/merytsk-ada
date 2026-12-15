@@ -7841,6 +7841,29 @@
       "status": "pending",
       "createdAt": "2026-12-15T12:39:17.799Z",
       "expiresAt": 1797424757799
+    },
+    {
+      "id": "e91610b0-200b-4e94-86f0-0d8a53238f9a",
+      "firstName": "Anita",
+      "lastName": "Osueke",
+      "fullName": "Anita Osueke",
+      "email": "anitaosue@gmail.com",
+      "phone": "+23409087874525",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Billsbok",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$eb33bad88204f41cdd85a3976df13757$c2f187bba11718161ee7131e7af97be5b7d00411c5ab6d775bc964c979b9769f6912b7de0f46d771d694c6c80a3bf448162650f9d85208419b5d434300f2597b",
+      "registrationTokenHash": "f42834be65b1d58bfb9675bc2c8ef40355ca504612fd112fc6e56e8744ea433e",
+      "encryptedRegistrationToken": {
+        "iv": "fe5a2fc0586331092480ab6b",
+        "tag": "0118f468d2144836238db94ba2ee976d",
+        "data": "acd450f83b3a6767caebb49ca1be0728cc1dd2c8bca459adaf1448c28cf82c8001f48cf5edefcaa877e9cc5990c7ad74ed11d35334c53b2d9eed7a23ff2deaba"
+      },
+      "idempotencyKeyHash": "b9177a2a65e68e6088920f5621a0d756b8d5822b314ff6810a37898a631c6a1b",
+      "status": "pending",
+      "createdAt": "2026-12-15T12:58:56.966Z",
+      "expiresAt": 1797425936966
     }
   ]
 }
