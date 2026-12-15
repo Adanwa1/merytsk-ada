@@ -7772,6 +7772,29 @@
       "paymentId": "mt_1797320912423_0ae6690eb9adee44",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-15T07:48:34.335Z"
+    },
+    {
+      "id": "bfec944b-5cbd-4754-ba18-d39f690823ee",
+      "firstName": "Grace",
+      "lastName": "Ajah",
+      "fullName": "Grace Ajah",
+      "email": "nkiruag355@gmail.com",
+      "phone": "+23409061800178",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Grace",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$0a1e4f5c0a8b5bcde27ee5b7290dc38f$b2f8090378cf28ca816cf1f0120959f0f2f75088739efc0b71ee07a245027fd1b2d8631def91b8ac22e330e5f63e461027e5c759b64c40ce1d5f7c846023a74b",
+      "registrationTokenHash": "373ee960157fbf3ade36bd4357e59483c3fa4d1ff71011ec9841a96f27b39e6d",
+      "encryptedRegistrationToken": {
+        "iv": "c5b735bb13a2e16dbb99c377",
+        "tag": "5097aa06a88aa49f26ccf6a17811b6fa",
+        "data": "6b27122e189d6d5727e05e44670743625853f0fee11a7b3b49efd2e6e421bfe5074119299f1ba7c299531f9584b14a748d7cd59f11094af38464c939ec1a2025"
+      },
+      "idempotencyKeyHash": "1590d74c8cdd414c292c09509747aa1b791e617539773b933d1b6e25c59da7ee",
+      "status": "pending",
+      "createdAt": "2026-12-15T12:35:02.886Z",
+      "expiresAt": 1797424502886
     }
   ]
 }
