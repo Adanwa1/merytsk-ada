@@ -7795,6 +7795,29 @@
       "status": "pending",
       "createdAt": "2026-12-15T12:35:02.886Z",
       "expiresAt": 1797424502886
+    },
+    {
+      "id": "678908ad-e547-4baf-9d67-362c785d9b71",
+      "firstName": "Blessed",
+      "lastName": "Bubu",
+      "fullName": "Blessed Bubu",
+      "email": "anitaosuek@gmail.com",
+      "phone": "+23408052520745",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Blessybbn",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$060b62e4996d24e11392519845ffc217$a9b9f738d95f51358928add8ba054d531b02898e3a064bcd941a2305bb0a8584887408b7bd7ab66984a04d2d2435e9dc529f48496e092a19d6f5a042f42a37e2",
+      "registrationTokenHash": "28a1cc26f66c0bdac4f469236edd1149fe58301771842d54c35c40d2e10ef172",
+      "encryptedRegistrationToken": {
+        "iv": "80465cf3146bf8209d1cf694",
+        "tag": "1ca1b1de8d998e182a63866c59f75e47",
+        "data": "7dee4688bfc45ca74abc6a639272f15638b52e841ea731be597bd1506e4aa598da5cbe0d8ffcfc367267e8400de02a646ecfa2ed1da9141eadc16ce8f41d7fc6"
+      },
+      "idempotencyKeyHash": "6ac40344e1275633023a6e325477f613da01dcf87cb975c805f45072383a1a5a",
+      "status": "pending",
+      "createdAt": "2026-12-15T12:36:47.686Z",
+      "expiresAt": 1797424607686
     }
   ]
 }
