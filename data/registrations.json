@@ -7887,6 +7887,29 @@
       "status": "pending",
       "createdAt": "2026-12-15T13:03:27.062Z",
       "expiresAt": 1797426207062
+    },
+    {
+      "id": "538d7092-6210-4f4b-b0e4-cfe331282a56",
+      "firstName": "Thomas",
+      "lastName": "Clara",
+      "fullName": "Thomas Clara",
+      "email": "thomasclara1272001@gmail.com",
+      "phone": "+23408152837881",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Thomas",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$d224fb457ed5b1814d08ea2fb64b211c$b9f417bca666965d780e6a8ff67311795c461b8107dfec046108166d9ba7f2f724aa4156f0570fcabad4b1e81c9471341e975fc3cdd8af1fa4411b63a09adfd0",
+      "registrationTokenHash": "063cb5074b5455082af916735bfc842e5269f61bba2b848e2e3ce67bb300f7b4",
+      "encryptedRegistrationToken": {
+        "iv": "dfb40513d3fc1ec665e7523b",
+        "tag": "86de225a5a41a266fc8bbab79e1c1d7a",
+        "data": "6fad9d10994f9e437827494649d57f8065acb9020b7903f306c02fa718f8656c4ecb9e8ce68092f9d2a711f20e84c7dd6c45546c8ad1f582d5b845b87c921f7d"
+      },
+      "idempotencyKeyHash": "9a1a567e8ba61a9339c5aad8b2f64404cb0a2745c4a0a0f5c4e125b0e2e6ccc9",
+      "status": "pending",
+      "createdAt": "2026-12-15T13:07:33.967Z",
+      "expiresAt": 1797426453967
     }
   ]
 }
