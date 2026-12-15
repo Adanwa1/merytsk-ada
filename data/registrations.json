@@ -7475,6 +7475,29 @@
       "status": "pending",
       "createdAt": "2026-12-15T02:04:29.749Z",
       "expiresAt": 1797386669749
+    },
+    {
+      "id": "10d90271-5343-4092-b6b9-3d7dc4d333fa",
+      "firstName": "Ademide",
+      "lastName": "Adefare",
+      "fullName": "Ademide Adefare",
+      "email": "ademideadefare1@gmail.com",
+      "phone": "+23407025887314",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Bellamhide",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$9416bdfe185f554ce46ce58280bb3ed3$56e662390fcc91b6425ad9cf11036c8ef7f26d67f3ad9497999d9eb7100facf040543edbe949712070b0cc007b27d4a2aa3034d6d5a0c33dd5369c2e4d16914e",
+      "registrationTokenHash": "df2d9319377b282c6564f1dc347792afa754a9106d8dc5295127c62a38863021",
+      "encryptedRegistrationToken": {
+        "iv": "223e26cf331e671cb1832e16",
+        "tag": "66cfe3776e0e10a750f5d9cc3ccee045",
+        "data": "169f82872e069193f2f2f55fb6f1d10c391c228fa3a9a639614f2bd33f5e63cf3d835151757d2e3551a58be6363073f479299d909b7a340b0a9c7bfe2fb1039f"
+      },
+      "idempotencyKeyHash": "98326d1e9283a0929c7d539a7deecc59b222817ad7c656e8e9ec12b5f0bd315d",
+      "status": "pending",
+      "createdAt": "2026-12-15T03:28:56.396Z",
+      "expiresAt": 1797391736396
     }
   ]
 }
