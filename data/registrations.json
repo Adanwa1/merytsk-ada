@@ -7695,6 +7695,29 @@
       "status": "pending",
       "createdAt": "2026-12-15T07:22:46.619Z",
       "expiresAt": 1797405766619
+    },
+    {
+      "id": "9259dade-9f17-42e9-8f60-c6f546052619",
+      "firstName": "Jemimah",
+      "lastName": "Eze",
+      "fullName": "Jemimah Eze",
+      "email": "ezesuccess885@gmail.com",
+      "phone": "+23408137070110",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "mimah002",
+      "referredBy": "Coachnella",
+      "passwordHash": "scrypt$afdf665cf107dfebeef264c0143f2869$e57e64ab8d0b24cb95e111cbd386f2efe5e813df81f33b9f7738a9c39cdfa18c5678986cafb04bdc7429fc7dcebccd6e13169a31e153131886a9d1c550484a46",
+      "registrationTokenHash": "75b1531c999df9b6fd57999793b39d4b06a863825bdf58f14f12de97e6b33da0",
+      "encryptedRegistrationToken": {
+        "iv": "5db5d8469cdd637cbdbd4047",
+        "tag": "37b161a9a765014ce9aadc3910d7db88",
+        "data": "658302fceef82624305e18f69b26a3b4879666cd77bb87648c60aaa83533397d07d4405fb5045b3324e6984fda6bfb528029c7e26ddcaaee9d8d659f43b09ec3"
+      },
+      "idempotencyKeyHash": "e1e8e0c3d96896876d560de948c39d597a386ddfc2cf7702a407270d94928108",
+      "status": "pending",
+      "createdAt": "2026-12-15T07:36:29.745Z",
+      "expiresAt": 1797406589745
     }
   ]
 }
