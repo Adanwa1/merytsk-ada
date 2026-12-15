@@ -7571,6 +7571,29 @@
       "paymentId": "mt_1797315216076_50f9725ff1399cd7",
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-15T06:13:37.267Z"
+    },
+    {
+      "id": "7f0a31ba-5bea-4037-a689-cb1f1d3355e0",
+      "firstName": "Benita",
+      "lastName": "Benjamin",
+      "fullName": "Benita Benjamin",
+      "email": "lucylucien081@gmail.com",
+      "phone": "+23407046801727",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "benita",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$3925ea8e1acffaebf7b16ffa181eb19d$e8f695d97c1773712469ef691a61243fb8f2b0d75ad36121f554a8e552d408b6d6f3611bce09902ef9920cc2eb63c9c3e9e8bdd533f4543eaf43064a79f706ab",
+      "registrationTokenHash": "af1acd67907c9d1ff06b1a4ec0dd31cabc53f0c32d3c70c80d560e88ce5ddf3d",
+      "encryptedRegistrationToken": {
+        "iv": "2f0f963a6e7ab7b3f72314e1",
+        "tag": "247661cfa86ae324ddb0569739c92103",
+        "data": "662d3067897f85a3f5d6ddc11aef3ec9abbcf3bf1496b8d8d1a78d665584290abbe48c5a2ec0de199bb437db6dec77799e89f5e43cb7f812d83f90011dd76155"
+      },
+      "idempotencyKeyHash": "ef0aa1296e386438810a3af5eb092e91573d09b16e745f6a9b30eae3119ee44b",
+      "status": "pending",
+      "createdAt": "2026-12-15T06:22:03.481Z",
+      "expiresAt": 1797402123481
     }
   ]
 }
