@@ -8002,6 +8002,29 @@
       "status": "pending",
       "createdAt": "2026-12-15T13:48:39.428Z",
       "expiresAt": 1797428919428
+    },
+    {
+      "id": "d42e5f95-ea29-4637-bab0-e85352414303",
+      "firstName": "Anita",
+      "lastName": "Grace",
+      "fullName": "Anita Grace",
+      "email": "anitaosueke9hhh@gmail.com",
+      "phone": "+23409052520563",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Bliss",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$7f1cf038dcd8470f27d57e6980098f53$cfaf6fe85ae3b3a88a4359fd191b2312db34585d1db9a57ac042a68c79f9feda77e34b3842394e5f74b5f336a57cacf09fdad8a6d13c0e58e40a51b84c509ddd",
+      "registrationTokenHash": "181c469ca516b1067fd13217095a5d0f6230a919e3ae9b59244a359592993b6a",
+      "encryptedRegistrationToken": {
+        "iv": "f7e147a947b7fad35ed6381e",
+        "tag": "9dd3cb5fc3e8295584e1b1f37bb511d1",
+        "data": "6c86e1cf8bc0a2967a35f1a2d21c77b74baad17ecc37211bbf970db4525c8efce298caad699aa7c333047e81e90359b87cfe0b9b4940dd2a02a76f4b57375fe9"
+      },
+      "idempotencyKeyHash": "35614e82be084ed8d00add9b790f2a9268eabab87ec47a02bdaf3420a7999dca",
+      "status": "pending",
+      "createdAt": "2026-12-15T13:54:12.062Z",
+      "expiresAt": 1797429252062
     }
   ]
 }
