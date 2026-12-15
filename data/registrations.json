@@ -7452,6 +7452,29 @@
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-15T00:34:48.768Z",
       "activatedAt": "2026-12-15T00:35:42.449Z"
+    },
+    {
+      "id": "b94c455e-b4ec-4b26-beb1-62d42f0886d0",
+      "firstName": "Emmanuel",
+      "lastName": "Boyikporo",
+      "fullName": "Emmanuel Boyikporo",
+      "email": "emmanuelboyikporo4@icloud.com",
+      "phone": "+23408109499496",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Beekay",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$72b57ec16b86100de62c745b047be1c1$9da831c60e768ad51cb2b965328293e76d1cc710a4ab777f28a4c76e7ab6322b5a92159a3ab0227f29dba892b3b813ee6d98f0bb8df0d2037e40cd286ac99003",
+      "registrationTokenHash": "0eaad46270e95fe2ada530850efa1c23f690000ed256686f898148f5c8a8d31e",
+      "encryptedRegistrationToken": {
+        "iv": "dc54254424d52cd0c5ae5e96",
+        "tag": "6e038d6e7d864d28845ecc503f7c40ef",
+        "data": "1588fac924ad3cf6411a90b9f3ccd6489173cd1ef45d9922330571e24b1937ef875083381a336658adf5c0a02a0da70a518265effe97c5ba97aa11a47494f1b2"
+      },
+      "idempotencyKeyHash": "9b78512fd501bfd3a4da2f97b56d0fe0fb2a3aa3a95809022daa5633cce8c467",
+      "status": "pending",
+      "createdAt": "2026-12-15T02:04:29.749Z",
+      "expiresAt": 1797386669749
     }
   ]
 }
