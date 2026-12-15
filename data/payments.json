@@ -517,12 +517,13 @@
       "bankName": "Paga",
       "feeKobo": 7000,
       "netKobo": 343000,
-      "status": "pending",
+      "status": "superseded",
       "statusTokenHash": "1077763c94acb4c4ce11a93f4dffb18e8ce0f324bfa0c389c621540745e131c4",
       "activation": true,
       "createdAt": "2026-12-11T10:32:17.263Z",
       "processedAt": null,
-      "activationExpiresAt": "2026-12-11T11:02:16.000Z"
+      "activationExpiresAt": "2026-12-11T11:02:16.000Z",
+      "supersededAt": "2026-12-15T17:50:31.163Z"
     },
     {
       "id": "mt_1796985468840_2a1ade7ecba07477",
@@ -10348,6 +10349,38 @@
       "createdAt": "2026-12-15T17:16:09.588Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-15T17:46:09.000Z"
+    },
+    {
+      "id": "mt_1797357031163_0824787211f9323f",
+      "reference": "mt_1797357029774_60309640ae",
+      "customerName": "Nwobueze Happiness",
+      "firstName": "Nwobueze",
+      "lastName": "Happiness",
+      "fullName": "Nwobueze Happiness",
+      "name": "Nwobueze Happiness",
+      "email": "nwobuezehappiness5@gmail.com",
+      "phone": "+23409036803740",
+      "username": "nwobueze",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$ae126a1adb2fc260847fada63e226c74$d579650dabc5e846cf2312c96fd2623c3699115df6f5db34bb167b3d5d3bb11b919fa27daba63e87aa15f0895a7be9b665b258837ea8448c75808f3328a555ee",
+      "referredBy": "anniebless",
+      "packageId": "trial",
+      "amount": 3500,
+      "amountKobo": 350000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "3449686518",
+      "accountName": "MERRY PLC",
+      "bankName": "Paga",
+      "feeKobo": 7000,
+      "netKobo": 343000,
+      "status": "pending",
+      "statusTokenHash": "25a8b45ecf517911584b562b7a54a3d3edaaea3823f2c3286955189376c5f6af",
+      "activation": true,
+      "createdAt": "2026-12-15T17:50:31.163Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-15T18:20:30.000Z"
     }
   ]
 }
