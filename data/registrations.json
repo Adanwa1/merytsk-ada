@@ -7594,6 +7594,29 @@
       "status": "pending",
       "createdAt": "2026-12-15T06:22:03.481Z",
       "expiresAt": 1797402123481
+    },
+    {
+      "id": "933a2f4a-3337-4ef0-ab87-8af07761a677",
+      "firstName": "Chiboy",
+      "lastName": "Chiboy",
+      "fullName": "Chiboy Chiboy",
+      "email": "teachiboy@gmail.com",
+      "phone": "+23408166444428",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "chiboy",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$b62e07c24684967b1783d14aac37e025$fd121251675daf6c685b6cb6c332f3e3b84a81b6af8dbffe6d3c0beff106f0a7349be919ab4bf5dd2fc1a72136171ad47546e6177a1434e651b7f878e88b19c1",
+      "registrationTokenHash": "a82a318962f9a17adf0754deff23ea5d441349cb93ef189ab809ba5c70b37177",
+      "encryptedRegistrationToken": {
+        "iv": "d0c513c53587c65ba3e89d3f",
+        "tag": "4630ec74575f727aaae36f6e3c05c3a8",
+        "data": "05c7c4a49df4c04c8954c208b480a7527b4a16771a8831925a533a0f5ca17cf55d5b144bf2f9f04f71316bc0f861803ab1e71c9ae7065fa6ed0a89ea57cb6989"
+      },
+      "idempotencyKeyHash": "c6e24ab2acc76f0cf25d548502933962d958524ebf03b67ad8ad32246a2025c0",
+      "status": "pending",
+      "createdAt": "2026-12-15T06:45:07.712Z",
+      "expiresAt": 1797403507712
     }
   ]
 }
