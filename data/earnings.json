@@ -2959,10 +2959,18 @@
           "type": "upload",
           "amount": 1090,
           "createdAt": "2026-12-15T01:42:24.957Z"
+        },
+        {
+          "id": "earn_upload_1797298966014_nj59jax316",
+          "reference": "upload_2026-12-15_3",
+          "title": "Upload & Earn",
+          "type": "upload",
+          "amount": 1090,
+          "createdAt": "2026-12-15T01:42:48.307Z"
         }
       ],
-      "total": 2180,
-      "updatedAt": "2026-12-15T01:42:24.957Z"
+      "total": 3270,
+      "updatedAt": "2026-12-15T01:42:48.307Z"
     }
   }
 }
