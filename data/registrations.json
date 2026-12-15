@@ -7864,6 +7864,29 @@
       "status": "pending",
       "createdAt": "2026-12-15T12:58:56.966Z",
       "expiresAt": 1797425936966
+    },
+    {
+      "id": "28258595-1782-4f9e-9488-b75ac79fc8a1",
+      "firstName": "Grace",
+      "lastName": "Osueke",
+      "fullName": "Grace Osueke",
+      "email": "gracewitch@gmail.com",
+      "phone": "+23408063635485",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Gracewitch",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$31aca8ed9f68f51faabf0103149ea2f7$e03a19dbfc8887f09ad1b61de96208079f05c8478d858e88ca074c886f29e8af21203a36eac0c0fe8573987f9cf937e9b3d76ad51fae2010a129b44b2d13581b",
+      "registrationTokenHash": "828ad054554ae3b60eff13e309c79e901525ca08020de1c4aa7ecc1f6033514e",
+      "encryptedRegistrationToken": {
+        "iv": "028e44b4fb7650f1dc6da903",
+        "tag": "ef74b5c272cb442fd2ac23263a58d89c",
+        "data": "12a172410809ff27eb4686a0030af3300ddb9ba983972609fea3cc56508749c2266efa18d6167568456efee4d3056b2ab77da8eb3c2a17eff22d8884c4db16fd"
+      },
+      "idempotencyKeyHash": "e8f34f1ddaf78d2ebd2df0342e50365b31d13af8d20628870f8d080ab50a346a",
+      "status": "pending",
+      "createdAt": "2026-12-15T13:03:27.062Z",
+      "expiresAt": 1797426207062
     }
   ]
 }
