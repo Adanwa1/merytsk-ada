@@ -8025,6 +8025,29 @@
       "status": "pending",
       "createdAt": "2026-12-15T13:54:12.062Z",
       "expiresAt": 1797429252062
+    },
+    {
+      "id": "6a2efdfb-ecbc-45e6-a13e-f1aefe484839",
+      "firstName": "Akpan prince",
+      "lastName": "Anthony",
+      "fullName": "Akpan prince Anthony",
+      "email": "pa0119820@gmail.com",
+      "phone": "+23408151320588",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "zikki001",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$36ce07d6ffb2fdd8c24565ab3818dbe7$6d4100623f4e27e979de0c24997928c2902f119f48dc379905acf47c4aecde27e8c158045b01e977ee32834453ace8a9b67503ff5d2dc89a0c3761080610face",
+      "registrationTokenHash": "5714bfde90ff1c9a934e2a8b6639034a3da477b331b14c3eea02018cb1e9bf15",
+      "encryptedRegistrationToken": {
+        "iv": "bce4f4d268b0b24a4e732c35",
+        "tag": "8f5ffb51f95ef0c4dde6869b366a835b",
+        "data": "724b6f03e3a660b7f69877cde5970585cf1c471225038616c174e53bf5a415692294941640c22423a6dfbc9e19168f10cf52f3129f3453736380d2c0f253ceaa"
+      },
+      "idempotencyKeyHash": "c2fe78da890b65f0630bfe8e13c5e3030d011accae002ac1037db12db0932eb4",
+      "status": "pending",
+      "createdAt": "2026-12-15T13:54:39.455Z",
+      "expiresAt": 1797429279455
     }
   ]
 }
