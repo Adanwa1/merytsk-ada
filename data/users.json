@@ -959,6 +959,26 @@
       "referredBy": "Anniebless",
       "createdAt": "2026-12-15T00:33:07.250Z",
       "activatedAt": "2026-12-15T00:35:42.449Z"
+    },
+    {
+      "id": "mt_user_1797317362814_980fcb6e3786",
+      "firstName": "Anita",
+      "lastName": "Faith",
+      "fullName": "Anita Faith",
+      "name": "Anita Faith",
+      "email": "anitahappiness34@gmail.com",
+      "phone": "+23407033322121",
+      "username": "Coachnella",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$80043648e3c72d9d503717ec5e347be2$c53f6e756919f0616cf0c72af15cf7e92da638725cdd17ec62327628fe3b44bc6fc341486b14b7ebf3522968438cab81b1cded4627c3c543194d59fb5b6cdf3b",
+      "packageId": "trial",
+      "activationAmount": 3500,
+      "status": "active",
+      "paymentId": "mt_1797317272173_5bf631bda08aa72b",
+      "referredBy": "Anniebless",
+      "createdAt": "2026-12-15T06:47:42.110Z",
+      "activatedAt": "2026-12-15T06:49:22.814Z"
     }
   ]
 }
