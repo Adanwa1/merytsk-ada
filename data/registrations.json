@@ -7956,6 +7956,29 @@
       "status": "pending",
       "createdAt": "2026-12-15T13:19:36.181Z",
       "expiresAt": 1797427176181
+    },
+    {
+      "id": "37701e0f-bdfb-40f0-9021-8643a69f80fc",
+      "firstName": "Ruth",
+      "lastName": "Odjegba",
+      "fullName": "Ruth Odjegba",
+      "email": "ruthodjegba733@gmail.com",
+      "phone": "+23408117115894",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "melody33",
+      "referredBy": "",
+      "passwordHash": "scrypt$eabbb05371ec1c2ba0eb44e694f6c120$ca8882787b510dff40e09b79dd7b9a211b49459298aff352eed86a3f81ec66cc9e84ea43311484c02b3988cf247566280e6712f30eab5c279f1ccbb71ee12afe",
+      "registrationTokenHash": "cb64db3c152a4c346d69801420eea4ed0a908153d4bbf73085caecb3525849f0",
+      "encryptedRegistrationToken": {
+        "iv": "857a411819c07caf36ae2a98",
+        "tag": "974356bf1956f2da787e03ef11672dab",
+        "data": "86992ae69ac33b2806569d3ded64ee798fd06e124cf09fdd7c0bdddaa259cc825eaecb99d9a7c587c5e56fb74ec0b3fb9c95358896969d374c30b3a76e3064e0"
+      },
+      "idempotencyKeyHash": "69cf07f4885159f1ebde40bf2be422930ffc576a3ecad9ed21b97a5e528520ac",
+      "status": "pending",
+      "createdAt": "2026-12-15T13:24:00.013Z",
+      "expiresAt": 1797427440013
     }
   ]
 }
