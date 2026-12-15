@@ -7649,6 +7649,29 @@
       "paymentMethod": "dynamic_paga",
       "updatedAt": "2026-12-15T06:47:53.574Z",
       "activatedAt": "2026-12-15T06:49:22.814Z"
+    },
+    {
+      "id": "109e274c-1103-4faa-877e-9949101aac2c",
+      "firstName": "Amowie",
+      "lastName": "Oghogho",
+      "fullName": "Amowie Oghogho",
+      "email": "amowieoghogho@gmail.com",
+      "phone": "+23409053520732",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "prexxy2233",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$236e2555e0ff14fd39d6bdf7f3941cb6$48b5303b8db2539d8194a409f1a87e7de1dbad88edb162e6655fc901bfa015bca2e463ebb9ada44d7f109cfeafc65d8adc15a58b12553f0687ad3b9e29dedada",
+      "registrationTokenHash": "1edab71537c924e04c59f6d3f2693e54416e658fe1df2e0d4f1cf2e08d6d5385",
+      "encryptedRegistrationToken": {
+        "iv": "735a583c18c5b0d9f2e93949",
+        "tag": "78d9e29935a47d02416e45d58c462e15",
+        "data": "6707221aa4a4aabf591a506214fd2ced217cff0f9a3eabcdaead938e75c7fa578b5a9acf39fc75ffcead1e6758021b68423729aa3beef668960d6d63c64028fd"
+      },
+      "idempotencyKeyHash": "0c73e6e70da2a4e285d6dd011d0ee87705389467eddb2f63dc19956b0480e26e",
+      "status": "pending",
+      "createdAt": "2026-12-15T06:50:24.319Z",
+      "expiresAt": 1797403824319
     }
   ]
 }
