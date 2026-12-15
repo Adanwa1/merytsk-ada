@@ -747,10 +747,18 @@
           "type": "recommendation",
           "amount": 1050,
           "createdAt": "2026-12-15T07:53:45.152Z"
+        },
+        {
+          "id": "earn_upload_1797321268758_kisgnutip8",
+          "reference": "upload_2026-12-15_1",
+          "title": "Upload & Earn",
+          "type": "upload",
+          "amount": 1090,
+          "createdAt": "2026-12-15T07:54:42.765Z"
         }
       ],
-      "total": 42800,
-      "updatedAt": "2026-12-15T07:53:45.152Z"
+      "total": 43890,
+      "updatedAt": "2026-12-15T07:54:42.765Z"
     },
     "mt_user_1796988740727_5b01a3705830": {
       "transactions": [
