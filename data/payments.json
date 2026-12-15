@@ -9763,6 +9763,36 @@
       "createdAt": "2026-12-15T06:45:28.720Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-15T07:15:28.000Z"
+    },
+    {
+      "id": "mt_1797317272173_5bf631bda08aa72b",
+      "registrationId": "0172e7d6-70d1-4e89-b59d-7d320e329fe8",
+      "reference": "mt_1797317272173_efe8746262",
+      "customerName": "Anita Faith",
+      "firstName": "Anita",
+      "lastName": "Faith",
+      "email": "anitahappiness34@gmail.com",
+      "phone": "+23407033322121",
+      "username": "Coachnella",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$80043648e3c72d9d503717ec5e347be2$c53f6e756919f0616cf0c72af15cf7e92da638725cdd17ec62327628fe3b44bc6fc341486b14b7ebf3522968438cab81b1cded4627c3c543194d59fb5b6cdf3b",
+      "packageId": "trial",
+      "amount": 3500,
+      "amountKobo": 350000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "0035190699",
+      "accountName": "MERRY PLC",
+      "bankName": "Paga",
+      "feeKobo": 7000,
+      "netKobo": 343000,
+      "status": "pending",
+      "statusTokenHash": "5b58d4d74d153a962a5b47c878c31b7e0a62b8d776d96e742d3f97915af11849",
+      "activation": true,
+      "createdAt": "2026-12-15T06:47:53.574Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-15T07:17:53.000Z"
     }
   ]
 }
