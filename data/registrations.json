@@ -7910,6 +7910,29 @@
       "status": "pending",
       "createdAt": "2026-12-15T13:07:33.967Z",
       "expiresAt": 1797426453967
+    },
+    {
+      "id": "5c01c916-5fdc-450a-ad65-988baa205ff8",
+      "firstName": "Anita",
+      "lastName": "Blissfully",
+      "fullName": "Anita Blissfully",
+      "email": "ghanitaosueke9@gmail.com",
+      "phone": "+23409065658745",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Gracebli",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$660b8764ae0072e5051cbd8e000e1f1f$4958419d2c628f894314c5d800bc3c5bb93eaabf972d969b16115dea222f949d791ee8799399e97802934ee8e7ec5f096daf94825469fdc5df3016c8d89de7e1",
+      "registrationTokenHash": "9f91e1b7ed898be2ebfde84b55947e8711ffc59ddff68a389c5e02301fabf545",
+      "encryptedRegistrationToken": {
+        "iv": "1078f7a5219e6074399a1df0",
+        "tag": "0f7d06ab41ef0f18711f647fe576760f",
+        "data": "b5244023ebd3d6ecccdf5398f29e3375503ffdb65590eebfa89dc3f514e5ff79ff453899cf0848d04d2305644f4eade86f2a98003c54751c14e6b0cb82910caf"
+      },
+      "idempotencyKeyHash": "a0de5477dc93c5eede6f45d1bb6c3adb7bd84f9a4599c5bdcebd5e4057909e57",
+      "status": "pending",
+      "createdAt": "2026-12-15T13:13:36.531Z",
+      "expiresAt": 1797426816531
     }
   ]
 }
