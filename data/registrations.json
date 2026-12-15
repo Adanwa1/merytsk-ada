@@ -7672,6 +7672,29 @@
       "status": "pending",
       "createdAt": "2026-12-15T06:50:24.319Z",
       "expiresAt": 1797403824319
+    },
+    {
+      "id": "df7e22ff-cec2-4341-bc35-49af8987f2bf",
+      "firstName": "Mammals",
+      "lastName": "Osksksks",
+      "fullName": "Mammals Osksksks",
+      "email": "laka@gmail.com",
+      "phone": "+23409046461191",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Kakakwwk",
+      "referredBy": "",
+      "passwordHash": "scrypt$fdbfb07f89522f85692ac1ca98b70b16$c1e05208494275d8f585ed15f1e7006b1bd47b8028b3828a7e5e09456cedb61b6e57aa81c3380370c5f39362c0f6ae4c8d58119192c29b9969bf8ca72d5b29e1",
+      "registrationTokenHash": "fd0f94d631c1fcd19e92fcb75e657f53d2cfbf3f27230a1931f276890d367080",
+      "encryptedRegistrationToken": {
+        "iv": "566b4804ebd41e8427a2f781",
+        "tag": "a0c51d4b42ef8dd028faf87b3e047ff5",
+        "data": "bdd68fffee41f7bed319606b88d69f38df0a87dbf8bd453dcbe135dc0214687daa663cad6bc88dc71a0eb0c36c934de0201d8dec510614e47d76154dd62c3f2a"
+      },
+      "idempotencyKeyHash": "e05c9535617df9e4fc9a9f9df0ff39e2d121dbf46feeaab30e78d8d4affc8a67",
+      "status": "pending",
+      "createdAt": "2026-12-15T07:22:46.619Z",
+      "expiresAt": 1797405766619
     }
   ]
 }
