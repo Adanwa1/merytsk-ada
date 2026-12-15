@@ -7521,6 +7521,29 @@
       "status": "pending",
       "createdAt": "2026-12-15T04:05:19.729Z",
       "expiresAt": 1797393919729
+    },
+    {
+      "id": "68866688-ab1d-47a5-85b7-27cb4cdae09a",
+      "firstName": "Kehinde",
+      "lastName": "Ehigiator",
+      "fullName": "Kehinde Ehigiator",
+      "email": "ehigiatorkehinde796@gmail.com",
+      "phone": "+23409034011762",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "Kehinde121",
+      "referredBy": "Blesmod",
+      "passwordHash": "scrypt$a7c7c8d56654a21075db153f362f4b15$5b84d9e53ab516f254e54bd64debbb4d3034639d90e9b97a2c6d2031144f62ea86c65813ab4c5d91256b326f911161421d02653373118d59a8c1c373a3fa22c9",
+      "registrationTokenHash": "65230163b0c66d77531571d7c449db2125ab9a2a9525bb43276cc57938aa313b",
+      "encryptedRegistrationToken": {
+        "iv": "c15388e4fe94f40544497acf",
+        "tag": "ce101654cac91653f3c0d86c10b50263",
+        "data": "8ac0f33ee4e8359f009a0eef6bf8a4749bcb04add8f9992785803aa0159c6e9687a3101d71efa5737d70a135cda1f7661a1b300052ecdef0cd19dde13e7195e8"
+      },
+      "idempotencyKeyHash": "1ed1f4aaa7e342d864a47ac7b6bb8f9d72fba967a3216870fb31e65059bb870e",
+      "status": "pending",
+      "createdAt": "2026-12-15T05:48:00.006Z",
+      "expiresAt": 1797400080006
     }
   ]
 }
