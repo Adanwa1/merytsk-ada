@@ -7498,6 +7498,29 @@
       "status": "pending",
       "createdAt": "2026-12-15T03:28:56.396Z",
       "expiresAt": 1797391736396
+    },
+    {
+      "id": "4b2577ca-f3c3-4b98-aee8-e1190bb60223",
+      "firstName": "Joseph",
+      "lastName": "Inyang",
+      "fullName": "Joseph Inyang",
+      "email": "jj6628080@gmail.com",
+      "phone": "+23409133608733",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "username": "josephiny",
+      "referredBy": "Anniebless",
+      "passwordHash": "scrypt$60cf5eb8b1a1da35a2a6ec5781c5c432$67f2edec997cdb4049ef2dab2e067641ddec86e3544a93c6591ffdb0c397dddd9b326840c28ffa016f863fecd748fec38a36c33eab4e536a418ab58a9f43277f",
+      "registrationTokenHash": "55f84534bb694498e309468fff7f9ccfd1fa626f3a48d4377160ae5970950e6c",
+      "encryptedRegistrationToken": {
+        "iv": "ca3254d9636fb20783d64303",
+        "tag": "b12b17f7136dc390212579c6009259de",
+        "data": "bec43734efa4ffbb725b0b5b0c1a9d12662268d8b26d36c4f06b72cc192cbad07e8f6fc4fac0e9345b59ba91a7d84c41a677cecfc87dfcb0cd10ce2d3d40838f"
+      },
+      "idempotencyKeyHash": "9281f5a0361edac8e20000357abf287eac9442138fb3f62bf84ac000a69155c4",
+      "status": "pending",
+      "createdAt": "2026-12-15T04:05:19.729Z",
+      "expiresAt": 1797393919729
     }
   ]
 }
