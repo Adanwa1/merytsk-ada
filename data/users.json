@@ -999,6 +999,26 @@
       "referredBy": "anniebless",
       "createdAt": "2026-12-15T15:53:50.641Z",
       "activatedAt": "2026-12-15T15:57:17.843Z"
+    },
+    {
+      "id": "mt_user_1797351622451_f6e4a9883d23",
+      "firstName": "Uju",
+      "lastName": "Theresa",
+      "fullName": "Uju Theresa",
+      "name": "Uju Theresa",
+      "email": "ujutessy95@gmail.com",
+      "phone": "+23408038628612",
+      "username": "Tessy",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$24462730863e2ad80c1ffee724b7bc67$38b9df634bfd25ba3ac58a4ba61cd410c77ca41d9d73987cd5be91a87dc0745fc57a61e727aa766e5e6d9053ffe625e04e39b82d65d9e5e12ebc05a89826b115",
+      "packageId": "trial",
+      "activationAmount": 3500,
+      "status": "active",
+      "paymentId": "mt_1797351425755_235a5ceee37c5a34",
+      "referredBy": "coachnella",
+      "createdAt": "2026-12-15T16:17:05.755Z",
+      "activatedAt": "2026-12-15T16:20:22.451Z"
     }
   ]
 }
