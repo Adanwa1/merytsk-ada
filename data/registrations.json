@@ -7818,6 +7818,29 @@
       "status": "pending",
       "createdAt": "2026-12-15T12:36:47.686Z",
       "expiresAt": 1797424607686
+    },
+    {
+      "id": "eaf3d084-4ed5-4468-9939-53f52ff6f6f2",
+      "firstName": "Martin",
+      "lastName": "Amededanhoue",
+      "fullName": "Martin Amededanhoue",
+      "email": "delemartins54@gmail.com",
+      "phone": "+2290196835420",
+      "country": "Benin",
+      "countryCode": "+229",
+      "username": "Martineze1",
+      "referredBy": "Coachnella",
+      "passwordHash": "scrypt$f97e464bb20b0dacd398ea4bdd11e57a$309d0f3115e9b08577c1b212050a519e79de2f87ce7ba3e25925e87d16699edddd282b17d049a30e393bcf0205d0ad9f720d073ea00d4a8c451f13c84d375568",
+      "registrationTokenHash": "cf18093e9343607078e4f741e64194315346806f30edfd39421e56c01708bb37",
+      "encryptedRegistrationToken": {
+        "iv": "b62b0800f950e78e900a137b",
+        "tag": "a2e5056736a176324ca234f01a2d3105",
+        "data": "8f370a947a7be6760c0844b3638691cf3266dc87129e64c6b575c7f345cd10c7965f405c2e811d6d36353def1fed82b7464cf55c7365fb7e35d0f5109a191947"
+      },
+      "idempotencyKeyHash": "8952a8faee9974436ac413a732ba76d6f8ed02e551688c21b1484d5961e8884c",
+      "status": "pending",
+      "createdAt": "2026-12-15T12:39:17.799Z",
+      "expiresAt": 1797424757799
     }
   ]
 }
