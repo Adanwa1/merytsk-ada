@@ -979,6 +979,26 @@
       "referredBy": "Anniebless",
       "createdAt": "2026-12-15T06:47:42.110Z",
       "activatedAt": "2026-12-15T06:49:22.814Z"
+    },
+    {
+      "id": "mt_user_1797350237843_a7a6d16a9044",
+      "firstName": "Rhoda",
+      "lastName": "Tolulope",
+      "fullName": "Rhoda Tolulope",
+      "name": "Rhoda Tolulope",
+      "email": "opeyemibidemi150@gmail.com",
+      "phone": "+23407053223454",
+      "username": "BIDEMI",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$95f7b1d429bb19cd4545460e9262a699$fbf8238b56e8756e12c5d64d09685da697428c6079497436e83dcd0e2298308f2e0d4a9234848c294ff7164027ca09391d0cbc35d1a2ad9c322e48b274a75edf",
+      "packageId": "novice",
+      "activationAmount": 5500,
+      "status": "active",
+      "paymentId": "mt_1797350030641_8859b00022d68422",
+      "referredBy": "anniebless",
+      "createdAt": "2026-12-15T15:53:50.641Z",
+      "activatedAt": "2026-12-15T15:57:17.843Z"
     }
   ]
 }
