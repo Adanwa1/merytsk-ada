@@ -10412,12 +10412,13 @@
       "bankName": "Paga",
       "feeKobo": 7000,
       "netKobo": 343000,
-      "status": "pending",
+      "status": "superseded",
       "statusTokenHash": "cd9e7833a6d2bdefd6c6c71a45fb12ae283324b3938f1580abd4fa980a7b7f44",
       "activation": true,
       "createdAt": "2026-12-15T18:12:38.855Z",
       "processedAt": null,
-      "activationExpiresAt": "2026-12-15T18:42:38.000Z"
+      "activationExpiresAt": "2026-12-15T18:42:38.000Z",
+      "supersededAt": "2026-12-16T06:57:24.424Z"
     },
     {
       "id": "mt_1797361304544_921a788282178018",
@@ -10716,6 +10717,38 @@
       "createdAt": "2026-12-16T05:24:08.537Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-16T05:54:08.000Z"
+    },
+    {
+      "id": "mt_1797404244424_dcaab7e580c71cca",
+      "reference": "mt_1797404243123_bcf929bee8",
+      "customerName": "Ezekiel Daniel",
+      "firstName": "Ezekiel",
+      "lastName": "Daniel",
+      "fullName": "Ezekiel Daniel",
+      "name": "Ezekiel Daniel",
+      "email": "d66194653@gmail.com",
+      "phone": "+23408161152916",
+      "username": "danny",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$f35f122614841a1406f76ab3c9b380aa$1cd400977e0e43727ed2812604088182dbf05e16b12dab322945e4069fc0f4b3b222949d902932d2bb89da7b8db650ff35fbb42caf7f1eff969a7015a3879f49",
+      "referredBy": "anniebless",
+      "packageId": "trial",
+      "amount": 3500,
+      "amountKobo": 350000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "2552106834",
+      "accountName": "MERRY PLC",
+      "bankName": "Paga",
+      "feeKobo": 7000,
+      "netKobo": 343000,
+      "status": "pending",
+      "statusTokenHash": "6eae8fc9f0b77fba805f0c04f7cf88fa7f9e10c4d8a3cb2e760b443d7c57a6d3",
+      "activation": true,
+      "createdAt": "2026-12-16T06:57:24.424Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-16T07:27:24.000Z"
     }
   ]
 }
