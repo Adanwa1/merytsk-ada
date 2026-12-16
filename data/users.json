@@ -1259,6 +1259,26 @@
       "referredBy": "anniebless",
       "createdAt": "2026-12-16T19:53:04.926Z",
       "activatedAt": "2026-12-16T19:57:10.257Z"
+    },
+    {
+      "id": "mt_user_1797451184303_a45ec9d56448",
+      "firstName": "Oreva dominion",
+      "lastName": "Ideghu",
+      "fullName": "Oreva dominion Ideghu",
+      "name": "Oreva dominion Ideghu",
+      "email": "dcpounds628@gmail.com",
+      "phone": "+23409039226706",
+      "username": "dcpounds",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$d17778cc52ed4e9b4887f3396a453461$0b60ac6687412f1f3e61442ed8ed448c43c84ffb4f32a64b2b4d4dd987be42d65e823e5b90985f5752b5c6777b315fe8a7b942d534916653cd8a2595b42a4e0b",
+      "packageId": "trial",
+      "activationAmount": 3500,
+      "status": "active",
+      "paymentId": "mt_1797451076246_c311b07d8eddc86d",
+      "referredBy": "anniebless",
+      "createdAt": "2026-12-16T19:57:56.246Z",
+      "activatedAt": "2026-12-16T19:59:44.303Z"
     }
   ]
 }
