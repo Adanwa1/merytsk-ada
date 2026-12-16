@@ -1838,12 +1838,13 @@
       "bankName": "Paga",
       "feeKobo": 40000,
       "netKobo": 1010000,
-      "status": "pending",
+      "status": "superseded",
       "statusTokenHash": "f8802b7f64561ec915607e19428d8702ec3dbb17065a472441841403f4416fce",
       "activation": true,
       "createdAt": "2026-12-11T12:57:06.641Z",
       "processedAt": null,
-      "activationExpiresAt": "2026-12-11T13:27:06.000Z"
+      "activationExpiresAt": "2026-12-11T13:27:06.000Z",
+      "supersededAt": "2026-12-16T15:42:40.008Z"
     },
     {
       "id": "mt_1796993972006_e18900a837a7e413",
@@ -11213,6 +11214,38 @@
       "createdAt": "2026-12-16T15:42:12.436Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-16T16:12:12.000Z"
+    },
+    {
+      "id": "mt_1797435760008_6f7c6211fb12a750",
+      "reference": "mt_1797435758709_687ad725e7",
+      "customerName": "Nwabikwu Merit",
+      "firstName": "Nwabikwu",
+      "lastName": "Merit",
+      "fullName": "Nwabikwu Merit",
+      "name": "Nwabikwu Merit",
+      "email": "lilllannwa9@gmail.com",
+      "phone": "+23409139078764",
+      "username": "MhizMerit1",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$f4a50f2a6ac1b06724369c1a9e8ab103$2bd1058a01268becb781e9c4f5f5d4178aba83e4f85d681e6d21ff82243f15aa7f1218d3edbd18a77d2a6882c57ee36faddced16cb1dd62786c7e86c4754e9ad",
+      "referredBy": "anniebless",
+      "packageId": "creator",
+      "amount": 20500,
+      "amountKobo": 2050000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "3794491609",
+      "accountName": "MERRY PLC",
+      "bankName": "Paga",
+      "feeKobo": 40000,
+      "netKobo": 2010000,
+      "status": "pending",
+      "statusTokenHash": "79de93a8eca92146f7cb2b881603fb70cf16957d493b03753de7ad7d37163ce2",
+      "activation": true,
+      "createdAt": "2026-12-16T15:42:40.008Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-16T16:12:39.000Z"
     }
   ]
 }
