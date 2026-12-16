@@ -1119,6 +1119,26 @@
       "referredBy": "anniebless",
       "createdAt": "2026-12-16T09:05:59.653Z",
       "activatedAt": "2026-12-16T09:20:59.270Z"
+    },
+    {
+      "id": "mt_user_1797413429180_2e27d94093dc",
+      "firstName": "Bella",
+      "lastName": "Baby",
+      "fullName": "Bella Baby",
+      "name": "Bella Baby",
+      "email": "mb1648682@gmail.com",
+      "phone": "+23407040367839",
+      "username": "085236",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$8d9f27eefad6e23cac0f93fb13a01ea5$6772bd817c1750ea9f6bf2d93b328c148b0b0b6599286ba613cda8db53590a9754f70f255b79523d3c849323b03ecb03904e207428c853ee26c7af14b71a9b59",
+      "packageId": "trial",
+      "activationAmount": 3500,
+      "status": "active",
+      "paymentId": "mt_1797413009292_4958f5d00d613979",
+      "referredBy": "coachnella",
+      "createdAt": "2026-12-16T09:23:29.292Z",
+      "activatedAt": "2026-12-16T09:30:29.180Z"
     }
   ]
 }
