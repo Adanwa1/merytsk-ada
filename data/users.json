@@ -1159,6 +1159,26 @@
       "referredBy": "anniebless",
       "createdAt": "2026-12-16T15:42:40.008Z",
       "activatedAt": "2026-12-16T15:47:29.181Z"
+    },
+    {
+      "id": "mt_user_1797439138576_99456580c50a",
+      "firstName": "Sunday",
+      "lastName": "Rita",
+      "fullName": "Sunday Rita",
+      "name": "Sunday Rita",
+      "email": "mammiefavour8@gmail.com",
+      "phone": "+23408148936136",
+      "username": "sundayrita",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$5407b7ecb09e90cb75fa664e5bcce636$297e70e42d874b711fb37db05f845d583ecfbf96de29b6114a3c014f4598a15e60cd932167f7f80635d3357103dcfabbc4cc744fa343f6d420aca02a08d8d7a8",
+      "packageId": "creator",
+      "activationAmount": 20500,
+      "status": "active",
+      "paymentId": "mt_1797438842798_b61798ebf7f44206",
+      "referredBy": "anniebless",
+      "createdAt": "2026-12-16T16:34:02.798Z",
+      "activatedAt": "2026-12-16T16:38:58.576Z"
     }
   ]
 }
