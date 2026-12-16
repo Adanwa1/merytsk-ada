@@ -1345,12 +1345,13 @@
       "bankName": "Paga",
       "feeKobo": 40000,
       "netKobo": 1010000,
-      "status": "pending",
+      "status": "superseded",
       "statusTokenHash": "2dfee9a3c3b35d9681be264e2c0e5b5549a2592447b7c2c6ed3bac68b3930ee9",
       "activation": true,
       "createdAt": "2026-12-11T11:42:36.809Z",
       "processedAt": null,
-      "activationExpiresAt": "2026-12-11T12:12:36.000Z"
+      "activationExpiresAt": "2026-12-11T12:12:36.000Z",
+      "supersededAt": "2026-12-16T20:33:48.245Z"
     },
     {
       "id": "mt_1796989618537_378215fe9b303bf5",
@@ -11774,6 +11775,38 @@
       "webhookMode": "live",
       "webhookAmountKobo": 350000,
       "webhookCurrency": "NGN"
+    },
+    {
+      "id": "mt_1797453228245_8ca5a5e22f4bd74e",
+      "reference": "mt_1797453226996_96e8dade2a",
+      "customerName": "Ruth ugboma",
+      "firstName": "Ruth",
+      "lastName": "ugboma",
+      "fullName": "Ruth ugboma",
+      "name": "Ruth ugboma",
+      "email": "adar02456@gmail.com",
+      "phone": "+23408135684841",
+      "username": "odaiche",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$b434ef2cf74be1380d504f54bd469b44$19b70770951cbedb4a605ad6deeee50942676d7932e792e7a7e0f90a6c9cca8faf87c2867147431fd9e9e1023fcb74686309a4cbe116c2eef19ddbe985946621",
+      "referredBy": "anniebless",
+      "packageId": "master",
+      "amount": 15500,
+      "amountKobo": 1550000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "0186001444",
+      "accountName": "MERRY PLC",
+      "bankName": "Paga",
+      "feeKobo": 40000,
+      "netKobo": 1510000,
+      "status": "pending",
+      "statusTokenHash": "b6bd51e0a5ecd8e63e72c525b21f657a2b5ec05b4bb9d2e6819a88960c0d9024",
+      "activation": true,
+      "createdAt": "2026-12-16T20:33:48.245Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-16T21:03:48.000Z"
     }
   ]
 }
