@@ -1179,6 +1179,26 @@
       "referredBy": "anniebless",
       "createdAt": "2026-12-16T16:34:02.798Z",
       "activatedAt": "2026-12-16T16:38:58.576Z"
+    },
+    {
+      "id": "mt_user_1797448263886_127881fd1500",
+      "firstName": "Lilian",
+      "lastName": "Praise",
+      "fullName": "Lilian Praise",
+      "name": "Lilian Praise",
+      "email": "meritnwabikwu@gmail.com",
+      "phone": "+23409133715623",
+      "username": "mhizGreat",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$6a0970e24cd03ffea18a32c57a9d953e$6e61edc487e8cacfb342c60389a0651e9b0db85492c859407a738f377e091d17277abfd7aff3b83b1db7c4db962102316eff657bf203703c03d5f0ae50aab9f2",
+      "packageId": "novice",
+      "activationAmount": 5500,
+      "status": "active",
+      "paymentId": "mt_1797447874723_4c504fe7fa587b56",
+      "referredBy": "anniebless",
+      "createdAt": "2026-12-16T19:04:34.723Z",
+      "activatedAt": "2026-12-16T19:11:03.886Z"
     }
   ]
 }
