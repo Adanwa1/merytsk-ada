@@ -3311,10 +3311,18 @@
           "type": "recommendation",
           "amount": 1050,
           "createdAt": "2026-12-16T07:23:36.571Z"
+        },
+        {
+          "id": "earn_recommendation_1797405822437_3t0coinoox",
+          "reference": "recommendation_2026-12-16_2026-12-16-product-83-160",
+          "title": "Which product would you choose?",
+          "type": "recommendation",
+          "amount": 1050,
+          "createdAt": "2026-12-16T07:23:49.847Z"
         }
       ],
-      "total": 21400,
-      "updatedAt": "2026-12-16T07:23:36.571Z"
+      "total": 22450,
+      "updatedAt": "2026-12-16T07:23:49.847Z"
     },
     "mt_user_1797243687064_c5ed9565a0e5": {
       "transactions": [
