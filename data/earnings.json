@@ -4773,10 +4773,18 @@
           "type": "upload",
           "amount": 1090,
           "createdAt": "2026-12-16T15:58:39.873Z"
+        },
+        {
+          "id": "earn_upload_1797436729290_nbloox96hc",
+          "reference": "upload_2026-12-16_2",
+          "title": "Upload & Earn",
+          "type": "upload",
+          "amount": 1090,
+          "createdAt": "2026-12-16T15:59:05.716Z"
         }
       ],
-      "total": 9490,
-      "updatedAt": "2026-12-16T15:58:39.873Z"
+      "total": 10580,
+      "updatedAt": "2026-12-16T15:59:05.716Z"
     }
   }
 }
