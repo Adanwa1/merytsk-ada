@@ -1219,6 +1219,26 @@
       "referredBy": "anniebless",
       "createdAt": "2026-12-16T19:29:38.049Z",
       "activatedAt": "2026-12-16T19:31:23.783Z"
+    },
+    {
+      "id": "mt_user_1797450500288_a357bd358546",
+      "firstName": "Best",
+      "lastName": "Kate",
+      "fullName": "Best Kate",
+      "name": "Best Kate",
+      "email": "babyblackheart5@gmail.com",
+      "phone": "+23408124686664",
+      "username": "kate56",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$54596235eca0b90516ed88a7074316ba$e1ae3c40e8148c945963abb41ef681099d2446fd7dcfb3cd973e4eb150fe9c909ca67c155fb9521a5e2866d6a2420068943720ced0e20d883c918fd41c991e04",
+      "packageId": "trial",
+      "activationAmount": 3500,
+      "status": "active",
+      "paymentId": "mt_1797450378899_9a5abbaa7a9915cc",
+      "referredBy": "anniebless",
+      "createdAt": "2026-12-16T19:46:18.899Z",
+      "activatedAt": "2026-12-16T19:48:20.288Z"
     }
   ]
 }
