@@ -1379,6 +1379,26 @@
       "referredBy": "anniebless",
       "createdAt": "2026-12-16T21:08:17.533Z",
       "activatedAt": "2026-12-16T21:14:20.986Z"
+    },
+    {
+      "id": "mt_user_1797458499326_3ecd78fef3c6",
+      "firstName": "Zainab",
+      "lastName": "musa",
+      "fullName": "Zainab musa",
+      "name": "Zainab musa",
+      "email": "zmusa7270@gmail.com",
+      "phone": "+23407044162032",
+      "username": "Zainab",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$52c18e1b12008a55cd21386065a2ce76$c6421d4ae82fc990ee3ad58bcbb49f4458f68828a98692a1bb061d1bba5e76e0c23b80efcede34fa7f2686e2e53a56fbbb2d62c1e06de82935034cafe8635229",
+      "packageId": "trial",
+      "activationAmount": 3500,
+      "status": "active",
+      "paymentId": "mt_1797458312776_20379e82d40b4ae2",
+      "referredBy": "anniebless",
+      "createdAt": "2026-12-16T21:58:32.776Z",
+      "activatedAt": "2026-12-16T22:01:39.326Z"
     }
   ]
 }
