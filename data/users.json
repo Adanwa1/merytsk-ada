@@ -1279,6 +1279,26 @@
       "referredBy": "anniebless",
       "createdAt": "2026-12-16T19:57:56.246Z",
       "activatedAt": "2026-12-16T19:59:44.303Z"
+    },
+    {
+      "id": "mt_user_1797452551210_0d0b85def0c2",
+      "firstName": "Kemi",
+      "lastName": "Ojeaga",
+      "fullName": "Kemi Ojeaga",
+      "name": "Kemi Ojeaga",
+      "email": "kemiojeaga89@gmail.com",
+      "phone": "+23409131550266",
+      "username": "Gift",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$d182c5b8352c0b28e5e64750a32a8fa4$781543150ae919b5f6f3fb176cdddbf28401389d62c632b57792ce11416fa4752635bcc491fe38967858087ddc4c3c1353bd3bd8557e5293330e73b634634a21",
+      "packageId": "novice",
+      "activationAmount": 5500,
+      "status": "active",
+      "paymentId": "mt_1797452465847_7ada016cbec2cc8f",
+      "referredBy": "anniebless",
+      "createdAt": "2026-12-16T20:21:05.847Z",
+      "activatedAt": "2026-12-16T20:22:31.209Z"
     }
   ]
 }
