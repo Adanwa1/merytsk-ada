@@ -1239,6 +1239,26 @@
       "referredBy": "anniebless",
       "createdAt": "2026-12-16T19:46:18.899Z",
       "activatedAt": "2026-12-16T19:48:20.288Z"
+    },
+    {
+      "id": "mt_user_1797451030257_ce10feb68f3c",
+      "firstName": "Mmesoma",
+      "lastName": "favour",
+      "fullName": "Mmesoma favour",
+      "name": "Mmesoma favour",
+      "email": "nkulumemmmesoma@gmail.com",
+      "phone": "+23408167068992",
+      "username": "mmechi",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$9241e4c437fd637ffb1369cece594846$d1a251cb3cd96292211ee5cc118998ee3b8d8e93182b52edb858bbffa9a4d4f50f977dbdc37528d327725807beefa06cee8732ae7c9d038f2f744421cbd257da",
+      "packageId": "trial",
+      "activationAmount": 3500,
+      "status": "active",
+      "paymentId": "mt_1797450784926_a13979d0fc993ee1",
+      "referredBy": "anniebless",
+      "createdAt": "2026-12-16T19:53:04.926Z",
+      "activatedAt": "2026-12-16T19:57:10.257Z"
     }
   ]
 }
