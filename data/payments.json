@@ -10279,12 +10279,13 @@
       "bankName": "Paga",
       "feeKobo": 15000,
       "netKobo": 535000,
-      "status": "pending",
+      "status": "superseded",
       "statusTokenHash": "702a5836dd50796e028d9c2a0b09f09f3e7113637df97f5ea5412c2112018581",
       "activation": true,
       "createdAt": "2026-12-15T16:48:26.221Z",
       "processedAt": null,
-      "activationExpiresAt": "2026-12-15T17:18:26.000Z"
+      "activationExpiresAt": "2026-12-15T17:18:26.000Z",
+      "supersededAt": "2026-12-16T09:05:59.653Z"
     },
     {
       "id": "mt_1797354514524_80f38936e28e07ce",
@@ -10754,6 +10755,38 @@
       "webhookMode": "live",
       "webhookAmountKobo": 350000,
       "webhookCurrency": "NGN"
+    },
+    {
+      "id": "mt_1797411959653_e1af1aea134e321c",
+      "reference": "mt_1797411958453_69bb315f10",
+      "customerName": "princess opuaril",
+      "firstName": "princess",
+      "lastName": "opuaril",
+      "fullName": "princess opuaril",
+      "name": "princess opuaril",
+      "email": "dicksonken338@gmail.com",
+      "phone": "+23408143818202",
+      "username": "Nolyprince",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$a88dd659e81227e5ebdc7f557cea8369$1568ba0b7eef8e1b4be151b375d977653ee2ce4f8fd568db4f049c79f8d3830860118be043b418784e8d9c99a01237a387d62f0d63dc341537bb993259e29e82",
+      "referredBy": "anniebless",
+      "packageId": "trial",
+      "amount": 3500,
+      "amountKobo": 350000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "2076453638",
+      "accountName": "MERRY PLC",
+      "bankName": "Paga",
+      "feeKobo": 7000,
+      "netKobo": 343000,
+      "status": "pending",
+      "statusTokenHash": "6db322b812fed8df17fe82283f38a49a1bb5b827dd1042fcbbc52cfad4c3c697",
+      "activation": true,
+      "createdAt": "2026-12-16T09:05:59.653Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-16T09:35:59.000Z"
     }
   ]
 }
