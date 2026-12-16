@@ -1359,6 +1359,26 @@
       "referredBy": "anniebless",
       "createdAt": "2026-12-16T21:06:37.420Z",
       "activatedAt": "2026-12-16T21:09:33.805Z"
+    },
+    {
+      "id": "mt_user_1797455660986_77d21cadd229",
+      "firstName": "Deborah",
+      "lastName": "ifeayinwa okechukwu",
+      "fullName": "Deborah ifeayinwa okechukwu",
+      "name": "Deborah ifeayinwa okechukwu",
+      "email": "ifeyinwadeborah07@gmail.com",
+      "phone": "+23407066922932",
+      "username": "Debby30",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$4dae5941beb59ac5c20e6bc30f676ec3$92640120cf9b814d7b363bda5748a41b9a2bc9b3f77e8a609f891b8040a28881c8a05c66010a4fff2d90649d62fb1f952a3893c21bf4b9c1bd4ba378606717f8",
+      "packageId": "novice",
+      "activationAmount": 5500,
+      "status": "active",
+      "paymentId": "mt_1797455297533_205c0f53554631b4",
+      "referredBy": "anniebless",
+      "createdAt": "2026-12-16T21:08:17.533Z",
+      "activatedAt": "2026-12-16T21:14:20.986Z"
     }
   ]
 }
