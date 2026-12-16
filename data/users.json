@@ -1319,6 +1319,26 @@
       "referredBy": "anniebless",
       "createdAt": "2026-12-16T20:21:14.248Z",
       "activatedAt": "2026-12-16T20:24:13.213Z"
+    },
+    {
+      "id": "mt_user_1797455116667_f757b97403b2",
+      "firstName": "Anointed",
+      "lastName": "Temitope",
+      "fullName": "Anointed Temitope",
+      "name": "Anointed Temitope",
+      "email": "temitopeanointed22@gmail.com",
+      "phone": "+23409047913390",
+      "username": "temitopean",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$150f407eb73f65b944fbd2b8fc1cdfe0$4d2b8de4210aec7a663771022f104983bedf4ed131b193e4d561e8108a942109d7ec44b261f05178c0c698119f4a36005850dfabc806d7eb5dde1fcafdb156a2",
+      "packageId": "trial",
+      "activationAmount": 3500,
+      "status": "active",
+      "paymentId": "mt_1797454790102_76e63a5ba273c3c8",
+      "referredBy": "anniebless",
+      "createdAt": "2026-12-16T20:59:50.102Z",
+      "activatedAt": "2026-12-16T21:05:16.667Z"
     }
   ]
 }
