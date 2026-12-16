@@ -1199,6 +1199,26 @@
       "referredBy": "anniebless",
       "createdAt": "2026-12-16T19:04:34.723Z",
       "activatedAt": "2026-12-16T19:11:03.886Z"
+    },
+    {
+      "id": "mt_user_1797449483783_f64af8d4f9a5",
+      "firstName": "Daniel",
+      "lastName": "Sunday",
+      "fullName": "Daniel Sunday",
+      "name": "Daniel Sunday",
+      "email": "marcosprince344@gmail.com",
+      "phone": "+23407038020173",
+      "username": "Daniel",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$a92c8be521b44a0f9340a35cf100fc9f$1249020c2109e6f878a877ec713aefef541e27e51fae7cf4b8ebcfed7811b90bb08709799e416c656f88b0229a7a4c7460bebdcf6f5328edcc56dd3299aced5d",
+      "packageId": "novice",
+      "activationAmount": 5500,
+      "status": "active",
+      "paymentId": "mt_1797449378048_996edd9c0156947b",
+      "referredBy": "anniebless",
+      "createdAt": "2026-12-16T19:29:38.049Z",
+      "activatedAt": "2026-12-16T19:31:23.783Z"
     }
   ]
 }
