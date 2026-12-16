@@ -1079,6 +1079,26 @@
       "referredBy": "anniebless",
       "createdAt": "2026-12-16T05:01:06.871Z",
       "activatedAt": "2026-12-16T05:09:49.153Z"
+    },
+    {
+      "id": "mt_user_1797404345097_b661614a32b6",
+      "firstName": "Ezekiel",
+      "lastName": "Daniel",
+      "fullName": "Ezekiel Daniel",
+      "name": "Ezekiel Daniel",
+      "email": "d66194653@gmail.com",
+      "phone": "+23408161152916",
+      "username": "danny",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$f35f122614841a1406f76ab3c9b380aa$1cd400977e0e43727ed2812604088182dbf05e16b12dab322945e4069fc0f4b3b222949d902932d2bb89da7b8db650ff35fbb42caf7f1eff969a7015a3879f49",
+      "packageId": "trial",
+      "activationAmount": 3500,
+      "status": "active",
+      "paymentId": "mt_1797404244424_dcaab7e580c71cca",
+      "referredBy": "anniebless",
+      "createdAt": "2026-12-16T06:57:24.424Z",
+      "activatedAt": "2026-12-16T06:59:05.097Z"
     }
   ]
 }
