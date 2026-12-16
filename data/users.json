@@ -1299,6 +1299,26 @@
       "referredBy": "anniebless",
       "createdAt": "2026-12-16T20:21:05.847Z",
       "activatedAt": "2026-12-16T20:22:31.209Z"
+    },
+    {
+      "id": "mt_user_1797452653213_c4f4309d5eb2",
+      "firstName": "Princess",
+      "lastName": "England",
+      "fullName": "Princess England",
+      "name": "Princess England",
+      "email": "opuarilprincess@gmail.com",
+      "phone": "+23409116924851",
+      "username": "Happy",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$df3fa504a6d392c0bc9e19c8d4153fce$b8e2088f4d897dfe45dc8fb10704a5c21b7780c20df7993339bff774c6bf26a6d505901ff4d347b6730dbec6918da20a67c316b4aa44635d429f3ca99407e743",
+      "packageId": "trial",
+      "activationAmount": 3500,
+      "status": "active",
+      "paymentId": "mt_1797452474248_28b540ea3e97d120",
+      "referredBy": "anniebless",
+      "createdAt": "2026-12-16T20:21:14.248Z",
+      "activatedAt": "2026-12-16T20:24:13.213Z"
     }
   ]
 }
