@@ -122,8 +122,9 @@
       "bank": "OPay",
       "accountNumber": "7033322121",
       "accountName": "Ibhariale Anita happiness",
-      "status": "Pending",
-      "createdAt": "2026-12-17T13:00:03.548Z"
+      "status": "Approved",
+      "createdAt": "2026-12-17T13:00:03.548Z",
+      "processedAt": "2026-12-17T14:15:44.477Z"
     },
     {
       "id": "MTP_1797514978246_cf83e318",
