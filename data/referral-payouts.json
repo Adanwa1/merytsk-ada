@@ -136,8 +136,9 @@
       "bank": "OPay",
       "accountNumber": "9160286785",
       "accountName": "Osueke Jennifer",
-      "status": "Pending",
-      "createdAt": "2026-12-17T13:42:58.246Z"
+      "status": "Approved",
+      "createdAt": "2026-12-17T13:42:58.246Z",
+      "processedAt": "2026-12-17T14:15:53.798Z"
     }
   ]
 }
