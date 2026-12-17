@@ -1839,6 +1839,26 @@
       "referredBy": "anniebless",
       "createdAt": "2026-12-17T20:22:47.067Z",
       "activatedAt": "2026-12-17T20:26:58.954Z"
+    },
+    {
+      "id": "mt_user_1797539988127_6df2f2d9f730",
+      "firstName": "Chioma",
+      "lastName": "Nkemjika",
+      "fullName": "Chioma Nkemjika",
+      "name": "Chioma Nkemjika",
+      "email": "chiomankemjika5@gmail.com",
+      "phone": "+23408068276021",
+      "username": "Chioma",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$b92906c32ba1bf8d8d7d6ae9e0250f90$d6c7e9ad0d06f5f06a633d05ca2c23bcb82bb87ec0778646cc44ad217d46ed6bde189a7747e635e20c2c1bed6f7e1e395c6846f218c20877dc41d7cc1db6c21e",
+      "packageId": "trial",
+      "activationAmount": 3500,
+      "status": "active",
+      "paymentId": "mt_1797539867849_1291ac41b62766a7",
+      "referredBy": "anniebless",
+      "createdAt": "2026-12-17T20:37:47.849Z",
+      "activatedAt": "2026-12-17T20:39:48.127Z"
     }
   ]
 }
