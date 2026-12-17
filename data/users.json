@@ -1559,6 +1559,26 @@
       "referredBy": "jennifer",
       "createdAt": "2026-12-17T11:27:19.121Z",
       "activatedAt": "2026-12-17T11:28:54.232Z"
+    },
+    {
+      "id": "mt_user_1797507159389_5ca299347f4d",
+      "firstName": "JEMIMAH",
+      "lastName": "OLU-AMOO",
+      "fullName": "JEMIMAH OLU-AMOO",
+      "name": "JEMIMAH OLU-AMOO",
+      "email": "jemimahaderoju@gmail.com",
+      "phone": "+23407048745858",
+      "username": "Jemimah",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$1f06d97a50d0a86308e181ee77a3ba6a$1fa2f589d38fc7d76ca31b2b8f8ff61ea1223f023f47d26e1a5970fa1b6b0caee8935f714fe64493c4d32e743595ed9419254ef75cbee01115d855aa7f991808",
+      "packageId": "director",
+      "activationAmount": 10500,
+      "status": "active",
+      "paymentId": "mt_1797506986145_2894ddbac6421ac7",
+      "referredBy": "anniebless",
+      "createdAt": "2026-12-17T11:29:46.145Z",
+      "activatedAt": "2026-12-17T11:32:39.389Z"
     }
   ]
 }
