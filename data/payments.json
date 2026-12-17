@@ -10959,12 +10959,13 @@
       "bankName": "Paga",
       "feeKobo": 7000,
       "netKobo": 343000,
-      "status": "pending",
+      "status": "superseded",
       "statusTokenHash": "7ef113a0415f6840dd8d9ed1aec8f453fa790ce6b6632b44a2db804beb62e735",
       "activation": true,
       "createdAt": "2026-12-16T10:54:41.593Z",
       "processedAt": null,
-      "activationExpiresAt": "2026-12-16T11:24:41.000Z"
+      "activationExpiresAt": "2026-12-16T11:24:41.000Z",
+      "supersededAt": "2026-12-17T09:15:38.697Z"
     },
     {
       "id": "mt_1797420437627_17c8d54b562b1486",
@@ -12544,6 +12545,38 @@
       "createdAt": "2026-12-17T08:46:42.249Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-17T09:16:42.000Z"
+    },
+    {
+      "id": "mt_1797498938697_3da385b4678717a1",
+      "reference": "mt_1797498937442_56317ce315",
+      "customerName": "Jennifer Osueke",
+      "firstName": "Jennifer",
+      "lastName": "Osueke",
+      "fullName": "Jennifer Osueke",
+      "name": "Jennifer Osueke",
+      "email": "jenniferosueke2003@gmail.com",
+      "phone": "+23409160286785",
+      "username": "Jennifer",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$c255b6f87710439b9a335d04a84f99e6$3e43926457cbcdf1aeaf8e3c44999dce0287ef937cac39a1657763a146599acc69518f9f1f84bcaeaade23d98415e33598a2ad248c98ded54cfdf3ae44611875",
+      "referredBy": "anniebless",
+      "packageId": "trial",
+      "amount": 3500,
+      "amountKobo": 350000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "0777753442",
+      "accountName": "MERRY PLC",
+      "bankName": "Paga",
+      "feeKobo": 7000,
+      "netKobo": 343000,
+      "status": "pending",
+      "statusTokenHash": "6842db3d47474db5d1f037020f1f4754c0f4925d76654fd1a59c2d29dc950aad",
+      "activation": true,
+      "createdAt": "2026-12-17T09:15:38.697Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-17T09:45:38.000Z"
     }
   ]
 }
