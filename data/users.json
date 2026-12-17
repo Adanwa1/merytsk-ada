@@ -1739,6 +1739,26 @@
       "referredBy": "anniebless",
       "createdAt": "2026-12-17T16:32:36.724Z",
       "activatedAt": "2026-12-17T16:37:54.190Z"
+    },
+    {
+      "id": "mt_user_1797532890169_04e8d39ed6f2",
+      "firstName": "Obadiah",
+      "lastName": "Saleh",
+      "fullName": "Obadiah Saleh",
+      "name": "Obadiah Saleh",
+      "email": "tikedoctobed@gmail.com",
+      "phone": "+23408094461545",
+      "username": "obadiah2",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$6ddeaba09848f6450e23b2cd6a807292$8a96271f4ae1e7b3d28aefcfed6d680ca996a376beaa16932e8be0939fe95b28bb3e36b234f900813cfba04e60ac4aeb437c8b0577299a3a47225fc0b507d7cc",
+      "packageId": "director",
+      "activationAmount": 10500,
+      "status": "active",
+      "paymentId": "mt_1797532750399_1de200af0c018c05",
+      "referredBy": "anniebless",
+      "createdAt": "2026-12-17T18:39:10.399Z",
+      "activatedAt": "2026-12-17T18:41:30.169Z"
     }
   ]
 }
