@@ -1799,6 +1799,26 @@
       "referredBy": "anniebless",
       "createdAt": "2026-12-17T19:27:05.408Z",
       "activatedAt": "2026-12-17T19:29:20.484Z"
+    },
+    {
+      "id": "mt_user_1797537955157_1bfd006cb691",
+      "firstName": "Miriam",
+      "lastName": "Achiebah",
+      "fullName": "Miriam Achiebah",
+      "name": "Miriam Achiebah",
+      "email": "ugochimiriam36@gmail.com",
+      "phone": "+23407039221225",
+      "username": "Mimi",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$75c4f765cab6d9eb554e18ca8f3bb0b0$ef2054396fe66d19739f330947693da4b29b8074040f44bc382f294ee033975531be83cc2a199bd4df7ec858d887caa0abe6da069cbba8e3f9823f3ed5fed089",
+      "packageId": "master",
+      "activationAmount": 15500,
+      "status": "active",
+      "paymentId": "mt_1797537530211_41523128a4390ede",
+      "referredBy": "anniebless",
+      "createdAt": "2026-12-17T19:58:50.211Z",
+      "activatedAt": "2026-12-17T20:05:55.157Z"
     }
   ]
 }
