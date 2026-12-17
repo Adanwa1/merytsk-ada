@@ -1599,6 +1599,26 @@
       "referredBy": "anniebless",
       "createdAt": "2026-12-17T11:36:15.693Z",
       "activatedAt": "2026-12-17T11:38:05.746Z"
+    },
+    {
+      "id": "mt_user_1797509494074_c4da57d90cab",
+      "firstName": "Abanim",
+      "lastName": "Favour",
+      "fullName": "Abanim Favour",
+      "name": "Abanim Favour",
+      "email": "abanimfavour2022@gmail.com",
+      "phone": "+23408123591686",
+      "username": "Favy23",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$5471a32197547d5b4673df17db7a9567$99eda4de3e9195d7adfb6fdcfbf135bd511567a16357f2043373aeadc4cf578c0c3fba13bd41c1cb58f32a860bf6e86a0461436fa211555f6d200047f6bf21bb",
+      "packageId": "master",
+      "activationAmount": 15500,
+      "status": "active",
+      "paymentId": "mt_1797509350711_ca8a0f06eac19380",
+      "referredBy": "jennifer",
+      "createdAt": "2026-12-17T12:09:10.711Z",
+      "activatedAt": "2026-12-17T12:11:34.074Z"
     }
   ]
 }
