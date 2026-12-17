@@ -9641,12 +9641,13 @@
       "bankName": "Paga",
       "feeKobo": 7000,
       "netKobo": 343000,
-      "status": "pending",
+      "status": "superseded",
       "statusTokenHash": "d9f05f8a7d9acf905d68ac951eab64508a22bec1a7b3d22eaf83c307bb49e64c",
       "activation": true,
       "createdAt": "2026-12-14T22:58:13.304Z",
       "processedAt": null,
-      "activationExpiresAt": "2026-12-14T23:28:13.000Z"
+      "activationExpiresAt": "2026-12-14T23:28:13.000Z",
+      "supersededAt": "2026-12-17T14:53:52.259Z"
     },
     {
       "id": "mt_1797289706568_fc09f05290d7006b",
@@ -15024,6 +15025,38 @@
       "createdAt": "2026-12-17T14:50:27.663Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-17T15:20:27.000Z"
+    },
+    {
+      "id": "mt_1797519232259_a80e7d0227875c11",
+      "reference": "mt_1797519231097_f425d41d06",
+      "customerName": "odinakachi Melody",
+      "firstName": "odinakachi",
+      "lastName": "Melody",
+      "fullName": "odinakachi Melody",
+      "name": "odinakachi Melody",
+      "email": "melodyodinakachi52@gmail.com",
+      "phone": "+23408162286368",
+      "username": "Mel2007ody",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$99c3fba7af49072c26fd6f81eb071b9e$7b313500c286a11f8d7e5235eb84959afeecade064b2f38a854bac4a354984cb89af603a598e362d949bf091124a9df2c0df07278e966a05a85441ae043b3e70",
+      "referredBy": "anniebless",
+      "packageId": "master",
+      "amount": 15500,
+      "amountKobo": 1550000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "1159795821",
+      "accountName": "MERRY PLC",
+      "bankName": "Paga",
+      "feeKobo": 40000,
+      "netKobo": 1510000,
+      "status": "pending",
+      "statusTokenHash": "f69d5bafc721f97bdb83c0ce0d23f39e33c4ca193e393619c9c41ad0d78f183c",
+      "activation": true,
+      "createdAt": "2026-12-17T14:53:52.259Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-17T15:23:52.000Z"
     }
   ]
 }
