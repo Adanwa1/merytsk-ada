@@ -489,10 +489,18 @@
           "type": "recommendation",
           "amount": 1050,
           "createdAt": "2026-12-17T06:45:07.537Z"
+        },
+        {
+          "id": "earn_recommendation_1797489910072_45eg7437d5",
+          "reference": "recommendation_2026-12-17_2026-12-17-product-66-148",
+          "title": "Which product would you choose?",
+          "type": "recommendation",
+          "amount": 1050,
+          "createdAt": "2026-12-17T06:45:13.669Z"
         }
       ],
-      "total": 65450,
-      "updatedAt": "2026-12-17T06:45:07.537Z"
+      "total": 66500,
+      "updatedAt": "2026-12-17T06:45:13.669Z"
     },
     "mt_user_1796984735483_bc84711aa9cb": {
       "transactions": [
