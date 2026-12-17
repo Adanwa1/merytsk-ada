@@ -1579,6 +1579,26 @@
       "referredBy": "anniebless",
       "createdAt": "2026-12-17T11:29:46.145Z",
       "activatedAt": "2026-12-17T11:32:39.389Z"
+    },
+    {
+      "id": "mt_user_1797507485746_a85332590d6d",
+      "firstName": "blessing",
+      "lastName": "Peter",
+      "fullName": "blessing Peter",
+      "name": "blessing Peter",
+      "email": "rafybpeter605@gmail.com",
+      "phone": "+23408067481935",
+      "username": "RafyPeter",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$5cfd6921a6e75fe6a8563746720fed27$12af3453f04be62fd85e91ff6483b1380b31e97f8b60428a608bb95bbe8ce7bb7eda2dd3b0baa2011c03d01f53b508be915d64057ab63ec853740bd6b4bae1fd",
+      "packageId": "creator",
+      "activationAmount": 20500,
+      "status": "active",
+      "paymentId": "mt_1797507375693_68c2c46be9c2c7fa",
+      "referredBy": "anniebless",
+      "createdAt": "2026-12-17T11:36:15.693Z",
+      "activatedAt": "2026-12-17T11:38:05.746Z"
     }
   ]
 }
