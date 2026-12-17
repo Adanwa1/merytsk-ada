@@ -1619,6 +1619,26 @@
       "referredBy": "jennifer",
       "createdAt": "2026-12-17T12:09:10.711Z",
       "activatedAt": "2026-12-17T12:11:34.074Z"
+    },
+    {
+      "id": "mt_user_1797514097276_7fc7742b969d",
+      "firstName": "Amarachi",
+      "lastName": "Eze",
+      "fullName": "Amarachi Eze",
+      "name": "Amarachi Eze",
+      "email": "ab671473@gmail.com",
+      "phone": "+23408101792741",
+      "username": "Ammylove",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$f9f5976413154c5e9e3c2691814ec093$b8db5d01fc56dbd745c58b39a1b5c30250e0ac2643b0eb3a6ecfe60e2c59af427d6f8f1093d70d40947a87e31f544500c05a31d7d68e86f4bf5d957498c2d552",
+      "packageId": "director",
+      "activationAmount": 10500,
+      "status": "active",
+      "paymentId": "mt_1797514012779_620be429a79a81d0",
+      "referredBy": "jennifer",
+      "createdAt": "2026-12-17T13:26:52.779Z",
+      "activatedAt": "2026-12-17T13:28:17.276Z"
     }
   ]
 }
