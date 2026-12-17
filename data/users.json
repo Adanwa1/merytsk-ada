@@ -1699,6 +1699,26 @@
       "referredBy": "anniebless",
       "createdAt": "2026-12-17T16:04:10.296Z",
       "activatedAt": "2026-12-17T16:14:41.099Z"
+    },
+    {
+      "id": "mt_user_1797525456914_acf4b66e1918",
+      "firstName": "loveth",
+      "lastName": "Linus",
+      "fullName": "loveth Linus",
+      "name": "loveth Linus",
+      "email": "lovethlinus124@gmail.co",
+      "phone": "+23409068992861",
+      "username": "loveth",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$1d588efe9cb1f520609515314d6a26b5$81984600f0e82b11c181d0bb680e48d3d03be84bbf245517eb83cb7cfa5dbb95b51dd4b26de23e47a797852b965c96859c3d5e242fcbf6916801445231b531fa",
+      "packageId": "trial",
+      "activationAmount": 3500,
+      "status": "active",
+      "paymentId": "mt_1797525174010_1a595504f382bc2f",
+      "referredBy": "anniebless",
+      "createdAt": "2026-12-17T16:32:54.010Z",
+      "activatedAt": "2026-12-17T16:37:36.914Z"
     }
   ]
 }
