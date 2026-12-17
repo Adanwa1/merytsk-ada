@@ -1519,6 +1519,26 @@
       "referredBy": "jennifer",
       "createdAt": "2026-12-17T09:54:51.328Z",
       "activatedAt": "2026-12-17T09:57:22.209Z"
+    },
+    {
+      "id": "mt_user_1797504688823_802c869c65d6",
+      "firstName": "olamide",
+      "lastName": "Mary",
+      "fullName": "olamide Mary",
+      "name": "olamide Mary",
+      "email": "olayorimary31@gmail.com",
+      "phone": "+23409050631658",
+      "username": "Mary",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$bd1f25d26898e150a4128964639b70dc$22679e1ddee443a2086c0162379a7f1d536e85de9ea49a2387bdab221898861edf39beb3fa84ad994ec0072986704ffb880435da11204027ddc7f1f505fc99f6",
+      "packageId": "novice",
+      "activationAmount": 5500,
+      "status": "active",
+      "paymentId": "mt_1797504501057_40a575fad94df4de",
+      "referredBy": "anniebless",
+      "createdAt": "2026-12-17T10:48:21.058Z",
+      "activatedAt": "2026-12-17T10:51:28.823Z"
     }
   ]
 }
