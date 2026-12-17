@@ -6817,10 +6817,18 @@
           "type": "recommendation",
           "amount": 1050,
           "createdAt": "2026-12-17T20:55:26.623Z"
+        },
+        {
+          "id": "earn_recommendation_1797540929378_sgged9afbi",
+          "reference": "recommendation_2026-12-17_2026-12-17-product-103-120",
+          "title": "Which product would you choose?",
+          "type": "recommendation",
+          "amount": 1050,
+          "createdAt": "2026-12-17T20:55:29.987Z"
         }
       ],
-      "total": 4320,
-      "updatedAt": "2026-12-17T20:55:26.623Z"
+      "total": 5370,
+      "updatedAt": "2026-12-17T20:55:29.987Z"
     }
   }
 }
