@@ -1719,6 +1719,26 @@
       "referredBy": "anniebless",
       "createdAt": "2026-12-17T16:32:54.010Z",
       "activatedAt": "2026-12-17T16:37:36.914Z"
+    },
+    {
+      "id": "mt_user_1797525474190_8b105015771c",
+      "firstName": "Kelechi",
+      "lastName": "Juliana",
+      "fullName": "Kelechi Juliana",
+      "name": "Kelechi Juliana",
+      "email": "kelechijuliana4@gmail.com",
+      "phone": "+23408159959645",
+      "username": "juli",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$ea3e1026fed345a8bfbaf95239a430a9$a57e79d3a1c4f52bec5ffeb63f8ffbf417aa5d7f5d1d7960b8e968e9460404213db46f73accb376bb05b864b24eacab72150698cdd5092b038d1b680e4f1ea8e",
+      "packageId": "trial",
+      "activationAmount": 3500,
+      "status": "active",
+      "paymentId": "mt_1797525156724_630357c5ed9a8329",
+      "referredBy": "anniebless",
+      "createdAt": "2026-12-17T16:32:36.724Z",
+      "activatedAt": "2026-12-17T16:37:54.190Z"
     }
   ]
 }
