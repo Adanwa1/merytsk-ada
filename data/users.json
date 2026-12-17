@@ -1779,6 +1779,26 @@
       "referredBy": "anniebless",
       "createdAt": "2026-12-17T19:03:00.191Z",
       "activatedAt": "2026-12-17T19:04:46.577Z"
+    },
+    {
+      "id": "mt_user_1797535760484_4b3424a54a59",
+      "firstName": "John",
+      "lastName": "blessing",
+      "fullName": "John blessing",
+      "name": "John blessing",
+      "email": "lilllannwa96@gmail.com",
+      "phone": "+23408126019578",
+      "username": "bless24",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$bac8e7e27b24b0afb1e68ab28ccfc972$53ac13615319dd70f82373e4244a8a9be158a3bbcf032cb7dacfd11d3ed1f8d4a875bb5a7cda268e3f9ad285a00f93767aa100c04b27c802c2c493a4f9364587",
+      "packageId": "director",
+      "activationAmount": 10500,
+      "status": "active",
+      "paymentId": "mt_1797535625407_5b98c196445c2238",
+      "referredBy": "anniebless",
+      "createdAt": "2026-12-17T19:27:05.408Z",
+      "activatedAt": "2026-12-17T19:29:20.484Z"
     }
   ]
 }
