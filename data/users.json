@@ -1819,6 +1819,26 @@
       "referredBy": "anniebless",
       "createdAt": "2026-12-17T19:58:50.211Z",
       "activatedAt": "2026-12-17T20:05:55.157Z"
+    },
+    {
+      "id": "mt_user_1797539218954_ef1a0f280fb6",
+      "firstName": "Sassy",
+      "lastName": "Jide",
+      "fullName": "Sassy Jide",
+      "name": "Sassy Jide",
+      "email": "willfernd25@gmail.com",
+      "phone": "+23409050419751",
+      "username": "sassyjide",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$1184a8fa27cc8f36f51f75046d943392$ff88d06dc5e99f6c2c105f2dac69a6f0ebc73b9559455fd0c7af358a7d1689419418cd4196547037cdd4a7ba314ff2696762ae3b327cf18cc9b48aabe4ffd375",
+      "packageId": "trial",
+      "activationAmount": 3500,
+      "status": "active",
+      "paymentId": "mt_1797538967067_96ca1d3444d1825f",
+      "referredBy": "anniebless",
+      "createdAt": "2026-12-17T20:22:47.067Z",
+      "activatedAt": "2026-12-17T20:26:58.954Z"
     }
   ]
 }
