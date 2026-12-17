@@ -13709,12 +13709,13 @@
       "bankName": "Paga",
       "feeKobo": 40000,
       "netKobo": 2010000,
-      "status": "pending",
+      "status": "superseded",
       "statusTokenHash": "7c263f3b6fce5344867a33c92c1b32aca0b955c7f11d437f64979d1368518726",
       "activation": true,
       "createdAt": "2026-12-17T10:42:39.071Z",
       "processedAt": null,
-      "activationExpiresAt": "2026-12-17T11:12:38.000Z"
+      "activationExpiresAt": "2026-12-17T11:12:38.000Z",
+      "supersededAt": "2026-12-17T18:18:37.188Z"
     },
     {
       "id": "mt_1797504225146_40c5fb47de711de3",
@@ -15667,6 +15668,38 @@
       "createdAt": "2026-12-17T17:55:49.365Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-17T18:25:49.000Z"
+    },
+    {
+      "id": "mt_1797531517188_bc63ce4587096b71",
+      "reference": "mt_1797531515802_6ef6500a84",
+      "customerName": "Tifeoluwa Mercy",
+      "firstName": "Tifeoluwa",
+      "lastName": "Mercy",
+      "fullName": "Tifeoluwa Mercy",
+      "name": "Tifeoluwa Mercy",
+      "email": "mercytifeoluwaolotu955@gmail.com",
+      "phone": "+23409017034016",
+      "username": "tifeoluwa",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$a2a360f228bea46847c83a056ea5e293$c41ff4bd47a523a1eaa921b734a86f5302c056757154ec73addcbf3e97eec2e8d04db36f5d3689b25b2b7e61dd511bcc72cd2ae5838fa9cb7e649d049d3072ba",
+      "referredBy": "jennifer",
+      "packageId": "trial",
+      "amount": 3500,
+      "amountKobo": 350000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "0769016616",
+      "accountName": "MERRY PLC",
+      "bankName": "Paga",
+      "feeKobo": 7000,
+      "netKobo": 343000,
+      "status": "pending",
+      "statusTokenHash": "394142060cc033418d6653e633e8caa4b95955442edf3ddda4dda6248d5283d7",
+      "activation": true,
+      "createdAt": "2026-12-17T18:18:37.188Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-17T18:48:36.000Z"
     }
   ]
 }
