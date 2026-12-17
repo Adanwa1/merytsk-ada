@@ -6017,10 +6017,18 @@
           "type": "upload",
           "amount": 1090,
           "createdAt": "2026-12-17T10:17:26.457Z"
+        },
+        {
+          "id": "earn_upload_1797502672916_woyebpjbja",
+          "reference": "upload_2026-12-17_3",
+          "title": "Upload & Earn",
+          "type": "upload",
+          "amount": 1090,
+          "createdAt": "2026-12-17T10:17:53.728Z"
         }
       ],
-      "total": 2180,
-      "updatedAt": "2026-12-17T10:17:26.457Z"
+      "total": 3270,
+      "updatedAt": "2026-12-17T10:17:53.728Z"
     }
   }
 }
