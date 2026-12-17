@@ -6445,6 +6445,20 @@
       ],
       "total": 3190,
       "updatedAt": "2026-12-17T13:49:09.419Z"
+    },
+    "mt_user_1797519402415_148a22831083": {
+      "transactions": [
+        {
+          "id": "earn_upload_1797521803444_tyman0dkzq",
+          "reference": "upload_2026-12-17_1",
+          "title": "Upload & Earn",
+          "type": "upload",
+          "amount": 1090,
+          "createdAt": "2026-12-17T15:36:46.306Z"
+        }
+      ],
+      "total": 1090,
+      "updatedAt": "2026-12-17T15:36:46.306Z"
     }
   }
 }
