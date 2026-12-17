@@ -1499,6 +1499,26 @@
       "referredBy": "anniebless",
       "createdAt": "2026-12-17T09:32:47.571Z",
       "activatedAt": "2026-12-17T09:35:26.929Z"
+    },
+    {
+      "id": "mt_user_1797501442209_ea4ddd6dcaad",
+      "firstName": "Chidera",
+      "lastName": "Juliet",
+      "fullName": "Chidera Juliet",
+      "name": "Chidera Juliet",
+      "email": "emmanuelchiderajuliet7@gmail.com",
+      "phone": "+23408130700142",
+      "username": "646202",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$e47c9d57ae2df41cfce252c4d6c8a55a$83fb1eb6d9d9e694152e3c46e4dd21294d4f1cf4c7c26618bc963614bf668011ec0aa4f49c22220b16a6b764b4815df2fdee0124d61502b040bc20c2cc9f34b5",
+      "packageId": "trial",
+      "activationAmount": 3500,
+      "status": "active",
+      "paymentId": "mt_1797501291328_9ad6afbd32c22b8b",
+      "referredBy": "jennifer",
+      "createdAt": "2026-12-17T09:54:51.328Z",
+      "activatedAt": "2026-12-17T09:57:22.209Z"
     }
   ]
 }
