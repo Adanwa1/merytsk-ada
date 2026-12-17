@@ -1419,6 +1419,26 @@
       "referredBy": "",
       "createdAt": "2026-12-17T03:03:52.900Z",
       "activatedAt": "2026-12-17T03:04:48.606Z"
+    },
+    {
+      "id": "mt_user_1797493027145_1b3a95392e10",
+      "firstName": "Ekelechukwu",
+      "lastName": "Victoria",
+      "fullName": "Ekelechukwu Victoria",
+      "name": "Ekelechukwu Victoria",
+      "email": "ekelechukwuvictoria@gmail.com",
+      "phone": "+23408107809913",
+      "username": "nnenna3035",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$d229f84a76f754052ae2c0b986fb4691$e27057686e29ce0238d7ad36d5d65366e0d31c6253e44686558fef8da1cebc79e938cf1303836bdee526d98473dd9fc50cf243f5882aae5c666e636664c94116",
+      "packageId": "novice",
+      "activationAmount": 5500,
+      "status": "active",
+      "paymentId": "mt_1797492848674_83cf80cb51ee51ca",
+      "referredBy": "coachnella",
+      "createdAt": "2026-12-17T07:34:08.674Z",
+      "activatedAt": "2026-12-17T07:37:07.145Z"
     }
   ]
 }
