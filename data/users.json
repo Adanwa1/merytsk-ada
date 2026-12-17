@@ -1859,6 +1859,26 @@
       "referredBy": "anniebless",
       "createdAt": "2026-12-17T20:37:47.849Z",
       "activatedAt": "2026-12-17T20:39:48.127Z"
+    },
+    {
+      "id": "mt_user_1797540013836_7473efb29cc0",
+      "firstName": "Sunday idowu",
+      "lastName": "Aminu",
+      "fullName": "Sunday idowu Aminu",
+      "name": "Sunday idowu Aminu",
+      "email": "adeosunfolashade18@gmail.com",
+      "phone": "+23409168017080",
+      "username": "Aminu",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$fe188fab89f67d1adbf6bfa81626d0af$d4e2cd76451c110f4bb726f010b8be0bb5d6f423695c1243789eac244e0754888cb6565c43f5fadd0ca5563ad6135c66f4513e2a89e70bbee011314cffd7960a",
+      "packageId": "trial",
+      "activationAmount": 3500,
+      "status": "active",
+      "paymentId": "mt_1797539656940_a07cf99f8976d338",
+      "referredBy": "anniebless",
+      "createdAt": "2026-12-17T20:34:16.940Z",
+      "activatedAt": "2026-12-17T20:40:13.836Z"
     }
   ]
 }
