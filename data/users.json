@@ -1639,6 +1639,26 @@
       "referredBy": "jennifer",
       "createdAt": "2026-12-17T13:26:52.779Z",
       "activatedAt": "2026-12-17T13:28:17.276Z"
+    },
+    {
+      "id": "mt_user_1797519402415_148a22831083",
+      "firstName": "odinakachi",
+      "lastName": "Melody",
+      "fullName": "odinakachi Melody",
+      "name": "odinakachi Melody",
+      "email": "melodyodinakachi52@gmail.com",
+      "phone": "+23408162286368",
+      "username": "Mel2007ody",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$99c3fba7af49072c26fd6f81eb071b9e$7b313500c286a11f8d7e5235eb84959afeecade064b2f38a854bac4a354984cb89af603a598e362d949bf091124a9df2c0df07278e966a05a85441ae043b3e70",
+      "packageId": "master",
+      "activationAmount": 15500,
+      "status": "active",
+      "paymentId": "mt_1797519232259_a80e7d0227875c11",
+      "referredBy": "anniebless",
+      "createdAt": "2026-12-17T14:53:52.259Z",
+      "activatedAt": "2026-12-17T14:56:42.415Z"
     }
   ]
 }
