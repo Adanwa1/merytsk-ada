@@ -1399,6 +1399,26 @@
       "referredBy": "anniebless",
       "createdAt": "2026-12-16T21:58:32.776Z",
       "activatedAt": "2026-12-16T22:01:39.326Z"
+    },
+    {
+      "id": "mt_user_1797476688606_223d338bc810",
+      "firstName": "Uiii",
+      "lastName": "Kjjjv",
+      "fullName": "Uiii Kjjjv",
+      "name": "Uiii Kjjjv",
+      "email": "nnhvkhuy@gmail.com",
+      "phone": "+23409168732658",
+      "username": "Kococico",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$5961f625609a4d5327fbb26ba0165bc1$8585487c350b833fba10a3417b07c7e3fe51457c9135baaf30c10175a0f2538f91c4f9b129b355db6ce07d2008c0d0461d72ff1ed2e4b3d8a76fb9db7237f38e",
+      "packageId": "creator",
+      "activationAmount": 20500,
+      "status": "active",
+      "paymentId": "mt_1797476632900_2ce7f5ead4856a71",
+      "referredBy": "",
+      "createdAt": "2026-12-17T03:03:52.900Z",
+      "activatedAt": "2026-12-17T03:04:48.606Z"
     }
   ]
 }
