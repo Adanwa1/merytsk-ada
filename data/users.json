@@ -1459,6 +1459,26 @@
       "referredBy": "anniebless",
       "createdAt": "2026-12-17T07:58:47.049Z",
       "activatedAt": "2026-12-17T08:00:11.615Z"
+    },
+    {
+      "id": "mt_user_1797499034107_b15e9bc86ab9",
+      "firstName": "Jennifer",
+      "lastName": "Osueke",
+      "fullName": "Jennifer Osueke",
+      "name": "Jennifer Osueke",
+      "email": "jenniferosueke2003@gmail.com",
+      "phone": "+23409160286785",
+      "username": "Jennifer",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$c255b6f87710439b9a335d04a84f99e6$3e43926457cbcdf1aeaf8e3c44999dce0287ef937cac39a1657763a146599acc69518f9f1f84bcaeaade23d98415e33598a2ad248c98ded54cfdf3ae44611875",
+      "packageId": "trial",
+      "activationAmount": 3500,
+      "status": "active",
+      "paymentId": "mt_1797498938697_3da385b4678717a1",
+      "referredBy": "anniebless",
+      "createdAt": "2026-12-17T09:15:38.697Z",
+      "activatedAt": "2026-12-17T09:17:14.107Z"
     }
   ]
 }
