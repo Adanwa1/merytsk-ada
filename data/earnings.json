@@ -4929,10 +4929,18 @@
           "type": "recommendation",
           "amount": 1050,
           "createdAt": "2026-12-16T04:41:32.013Z"
+        },
+        {
+          "id": "earn_recommendation_1797492384966_1jropipssl",
+          "reference": "recommendation_2026-12-17_2026-12-17-product-113-14",
+          "title": "Which product would you choose?",
+          "type": "recommendation",
+          "amount": 1050,
+          "createdAt": "2026-12-17T07:26:25.896Z"
         }
       ],
-      "total": 14780,
-      "updatedAt": "2026-12-16T04:41:32.013Z"
+      "total": 15830,
+      "updatedAt": "2026-12-17T07:26:25.896Z"
     },
     "mt_user_1797294942449_0b885cafabaa": {
       "transactions": [
