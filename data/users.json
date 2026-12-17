@@ -1759,6 +1759,26 @@
       "referredBy": "anniebless",
       "createdAt": "2026-12-17T18:39:10.399Z",
       "activatedAt": "2026-12-17T18:41:30.169Z"
+    },
+    {
+      "id": "mt_user_1797534286578_d9a246521119",
+      "firstName": "Chinaza",
+      "lastName": "aina",
+      "fullName": "Chinaza aina",
+      "name": "Chinaza aina",
+      "email": "appolive34@gmail.com",
+      "phone": "+23409015929885",
+      "username": "Naza207",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$4c436447326e9f4f3f8aa175d330f88e$be64085193ad3682f3985ef073688d3630eed5e562eaa77f32ca1c3290aec90a0a536550b0e88ddc49df01b6581b1648310394ae60a1a6b1fa59c7464cd44bb1",
+      "packageId": "novice",
+      "activationAmount": 5500,
+      "status": "active",
+      "paymentId": "mt_1797534180191_6a46d824d1c9d200",
+      "referredBy": "anniebless",
+      "createdAt": "2026-12-17T19:03:00.191Z",
+      "activatedAt": "2026-12-17T19:04:46.577Z"
     }
   ]
 }
