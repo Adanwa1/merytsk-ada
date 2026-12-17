@@ -1439,6 +1439,26 @@
       "referredBy": "coachnella",
       "createdAt": "2026-12-17T07:34:08.674Z",
       "activatedAt": "2026-12-17T07:37:07.145Z"
+    },
+    {
+      "id": "mt_user_1797494411615_153e373f5a49",
+      "firstName": "Adegbola",
+      "lastName": "Samuel",
+      "fullName": "Adegbola Samuel",
+      "name": "Adegbola Samuel",
+      "email": "boluwatifesam931@gmail.com",
+      "phone": "+23407043194185",
+      "username": "boluwatife",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$c82b44941218e828a7ffe4fc8c7e60d7$140fa36714f7036fc3ab88c2888e1ba47c61fa0611ad69c5ccf36859ee9b8a186830ff4bc00f6149e7e957c6a7e2fe943ef7ee3ca722525e1c5dd60028c2b3c6",
+      "packageId": "trial",
+      "activationAmount": 3500,
+      "status": "active",
+      "paymentId": "mt_1797494327049_d68c7e9a34225bf9",
+      "referredBy": "anniebless",
+      "createdAt": "2026-12-17T07:58:47.049Z",
+      "activatedAt": "2026-12-17T08:00:11.615Z"
     }
   ]
 }
