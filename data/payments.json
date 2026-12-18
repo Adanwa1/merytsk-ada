@@ -16386,12 +16386,13 @@
       "bankName": "Paga",
       "feeKobo": 40000,
       "netKobo": 1510000,
-      "status": "pending",
+      "status": "superseded",
       "statusTokenHash": "51e2410de833793e27c912e8f5896c141113c2aeb104a678a580d664a61996cb",
       "activation": true,
       "createdAt": "2026-12-17T19:54:38.167Z",
       "processedAt": null,
-      "activationExpiresAt": "2026-12-17T20:24:37.000Z"
+      "activationExpiresAt": "2026-12-17T20:24:37.000Z",
+      "supersededAt": "2026-12-18T21:28:01.562Z"
     },
     {
       "id": "mt_1797537530211_41523128a4390ede",
@@ -18900,6 +18901,38 @@
       "createdAt": "2026-12-18T21:10:51.109Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-18T21:40:50.000Z"
+    },
+    {
+      "id": "mt_1797629281562_3585fa737da7554a",
+      "reference": "mt_1797629274737_c18608ade8",
+      "customerName": "Adewole Omolola",
+      "firstName": "Adewole",
+      "lastName": "Omolola",
+      "fullName": "Adewole Omolola",
+      "name": "Adewole Omolola",
+      "email": "lawpoma@gmail.com",
+      "phone": "+23409058148621",
+      "username": "peace",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$beec6bf043b1329bc00f5cd5483b41c6$690db602ead2aa6075db0f202d2298c818bfe75bbb32470dd2e2ff212a8fcb9dcaca3220aef2c18548e1f6445d59a884d3532e141241b87e3e46fde01e7ee565",
+      "referredBy": "anniebless",
+      "packageId": "creator",
+      "amount": 20500,
+      "amountKobo": 2050000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "2500219661",
+      "accountName": "MERRY PLC",
+      "bankName": "Paga",
+      "feeKobo": 40000,
+      "netKobo": 2010000,
+      "status": "pending",
+      "statusTokenHash": "1b26aa23be121e195c6a8e5cc452dcb5aa2a493aaf6dd5935b2d67b073ece227",
+      "activation": true,
+      "createdAt": "2026-12-18T21:28:01.562Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-18T21:57:59.000Z"
     }
   ]
 }
