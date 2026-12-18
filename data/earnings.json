@@ -8733,10 +8733,18 @@
           "type": "upload",
           "amount": 1090,
           "createdAt": "2026-12-18T23:06:01.177Z"
+        },
+        {
+          "id": "earn_upload_1797635167735_kdkght380e",
+          "reference": "upload_2026-12-19_4",
+          "title": "Upload & Earn",
+          "type": "upload",
+          "amount": 1090,
+          "createdAt": "2026-12-18T23:06:08.288Z"
         }
       ],
-      "total": 26610,
-      "updatedAt": "2026-12-18T23:06:01.177Z"
+      "total": 27700,
+      "updatedAt": "2026-12-18T23:06:08.288Z"
     }
   }
 }
