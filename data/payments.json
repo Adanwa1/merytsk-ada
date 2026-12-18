@@ -6343,12 +6343,13 @@
       "bankName": "Paga",
       "feeKobo": 7000,
       "netKobo": 343000,
-      "status": "pending",
+      "status": "superseded",
       "statusTokenHash": "631376591895fce2358803aee8e89a0d4d73cb6f21b5331308c49c15bb060800",
       "activation": true,
       "createdAt": "2026-12-12T08:55:08.082Z",
       "processedAt": null,
-      "activationExpiresAt": "2026-12-12T09:25:07.000Z"
+      "activationExpiresAt": "2026-12-12T09:25:07.000Z",
+      "supersededAt": "2026-12-18T00:28:57.432Z"
     },
     {
       "id": "mt_1797066236935_92adbd377ab7d875",
@@ -17383,6 +17384,38 @@
       "createdAt": "2026-12-17T23:08:48.958Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-17T23:38:48.000Z"
+    },
+    {
+      "id": "mt_1797553737432_484c1b004d057120",
+      "reference": "mt_1797553736153_48258e3cd5",
+      "customerName": "Chisimdi Emmanuel",
+      "firstName": "Chisimdi",
+      "lastName": "Emmanuel",
+      "fullName": "Chisimdi Emmanuel",
+      "name": "Chisimdi Emmanuel",
+      "email": "killyjr03@gmail.com",
+      "phone": "+23408116568254",
+      "username": "killy",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$6be5aae0d47443a56979b2907d60bea5$637d6626053be6912e83ee15d0e10c4ebe56a922c546dba15959b7bed134dbe039e46fa43d388b5495f79aefbe9149136d8b987157343231ba03330956979f3f",
+      "referredBy": "anniebless",
+      "packageId": "creator",
+      "amount": 20500,
+      "amountKobo": 2050000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "1607793050",
+      "accountName": "MERRY PLC",
+      "bankName": "Paga",
+      "feeKobo": 40000,
+      "netKobo": 2010000,
+      "status": "pending",
+      "statusTokenHash": "7ce29f6480c91229696ae4f3c2ff48af5e27478db742158b98ea80717254fe05",
+      "activation": true,
+      "createdAt": "2026-12-18T00:28:57.432Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-18T00:58:57.000Z"
     }
   ]
 }
