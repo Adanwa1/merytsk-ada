@@ -1959,6 +1959,26 @@
       "referredBy": "jennifer",
       "createdAt": "2026-12-18T06:43:51.195Z",
       "activatedAt": "2026-12-18T06:45:17.022Z"
+    },
+    {
+      "id": "mt_user_1797577697586_8a7ac379d10a",
+      "firstName": "Adewuni",
+      "lastName": "Adeyera",
+      "fullName": "Adewuni Adeyera",
+      "name": "Adewuni Adeyera",
+      "email": "omoade935@gmail.com",
+      "phone": "+23407064256321",
+      "username": "larrybabe",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$37a384f31d6942c40ef6f1bd66db05a6$9405cf3fbe67bfd9c9b2ee535f0e28f5a71118f4ee484625ff143101675ed4704d2deb2724045e0f39d7acbb15ae48eb1b014dc29ec70738ce0729799892e08d",
+      "packageId": "novice",
+      "activationAmount": 5500,
+      "status": "active",
+      "paymentId": "mt_1797577595186_7ee2dfb2dacabf57",
+      "referredBy": "anniebless",
+      "createdAt": "2026-12-18T07:06:35.186Z",
+      "activatedAt": "2026-12-18T07:08:17.586Z"
     }
   ]
 }
