@@ -18201,12 +18201,13 @@
       "bankName": "Paga",
       "feeKobo": 15000,
       "netKobo": 535000,
-      "status": "pending",
+      "status": "superseded",
       "statusTokenHash": "1790ea05f9b9330f2be82d355427badbbc25d9fe26991c4e2c29d1add787c86a",
       "activation": true,
       "createdAt": "2026-12-18T13:18:38.448Z",
       "processedAt": null,
-      "activationExpiresAt": "2026-12-18T13:48:38.000Z"
+      "activationExpiresAt": "2026-12-18T13:48:38.000Z",
+      "supersededAt": "2026-12-18T13:48:54.666Z"
     },
     {
       "id": "mt_1797600751678_210869636c2b5f8e",
@@ -18239,6 +18240,38 @@
       "createdAt": "2026-12-18T13:32:31.678Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-18T14:02:31.000Z"
+    },
+    {
+      "id": "mt_1797601734666_bcfe2bf382919eec",
+      "reference": "mt_1797601733384_a60d6a0d01",
+      "customerName": "Rume Egigba",
+      "firstName": "Rume",
+      "lastName": "Egigba",
+      "fullName": "Rume Egigba",
+      "name": "Rume Egigba",
+      "email": "rumzylight@gmail.com",
+      "phone": "+23409074646206",
+      "username": "Light",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$5bef71a03595baac69fc5630aaeeeeaa$6dd273f12d164b20406860e1029fa4cdc84d83481cbc5c4f57017c0247cbd6ba139568a7d9e6c149ea1b736adbdd104a93b01db28dc6cb77a76b9deeec7997a8",
+      "referredBy": "anniebless",
+      "packageId": "trial",
+      "amount": 3500,
+      "amountKobo": 350000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "1251130768",
+      "accountName": "MERRY PLC",
+      "bankName": "Paga",
+      "feeKobo": 7000,
+      "netKobo": 343000,
+      "status": "pending",
+      "statusTokenHash": "62ac2bdda91f47617aa0f3a174cedbb665bc754e85fafbd1528ab2c7ebda70d3",
+      "activation": true,
+      "createdAt": "2026-12-18T13:48:54.666Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-18T14:18:54.000Z"
     }
   ]
 }
