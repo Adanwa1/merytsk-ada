@@ -2119,6 +2119,26 @@
       "referredBy": "anniebless",
       "createdAt": "2026-12-18T22:32:14.059Z",
       "activatedAt": "2026-12-18T22:35:19.376Z"
+    },
+    {
+      "id": "mt_user_1797637113653_2bd526d4bbd7",
+      "firstName": "Presider",
+      "lastName": "Sokoh",
+      "fullName": "Presider Sokoh",
+      "name": "Presider Sokoh",
+      "email": "irenesokoh2@gmail.com",
+      "phone": "+23408132670746",
+      "username": "Irene",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$61de5e96779db4cd490588d77c6d4243$345aafec15e9686ccd2ca4a84612c267fc5993e9c5a822c7fe6b51194442f96b6d50712a6ab11890eb6f354c757fefbcb93fc40ec7ba84817cd44cb0f29a3da8",
+      "packageId": "creator",
+      "activationAmount": 20500,
+      "status": "active",
+      "paymentId": "mt_1797637061678_2b96e944ac501498",
+      "referredBy": "anniebless",
+      "createdAt": "2026-12-18T23:37:41.678Z",
+      "activatedAt": "2026-12-18T23:38:33.653Z"
     }
   ]
 }
