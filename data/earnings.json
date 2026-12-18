@@ -8303,10 +8303,18 @@
           "type": "recommendation",
           "amount": 1050,
           "createdAt": "2026-12-18T16:06:27.075Z"
+        },
+        {
+          "id": "earn_upload_1797610770986_rzprk813au",
+          "reference": "upload_2026-12-18_1",
+          "title": "Upload & Earn",
+          "type": "upload",
+          "amount": 1090,
+          "createdAt": "2026-12-18T16:19:34.305Z"
         }
       ],
-      "total": 1050,
-      "updatedAt": "2026-12-18T16:06:27.075Z"
+      "total": 2140,
+      "updatedAt": "2026-12-18T16:19:34.305Z"
     }
   }
 }
