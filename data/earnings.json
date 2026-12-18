@@ -5099,10 +5099,18 @@
           "type": "upload",
           "amount": 1090,
           "createdAt": "2026-12-17T07:52:36.283Z"
+        },
+        {
+          "id": "earn_upload_1797586829493_riylen44sp",
+          "reference": "upload_2026-12-18_1",
+          "title": "Upload & Earn",
+          "type": "upload",
+          "amount": 1090,
+          "createdAt": "2026-12-18T09:40:30.416Z"
         }
       ],
-      "total": 4360,
-      "updatedAt": "2026-12-17T07:52:36.283Z"
+      "total": 5450,
+      "updatedAt": "2026-12-18T09:40:30.416Z"
     },
     "mt_user_1797269981785_d831b0644471": {
       "transactions": [
