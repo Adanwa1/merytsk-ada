@@ -7169,10 +7169,18 @@
           "type": "upload",
           "amount": 1090,
           "createdAt": "2026-12-18T06:17:41.462Z"
+        },
+        {
+          "id": "earn_upload_1797637462988_gwopl229po",
+          "reference": "upload_2026-12-19_1",
+          "title": "Upload & Earn",
+          "type": "upload",
+          "amount": 1090,
+          "createdAt": "2026-12-18T23:44:23.937Z"
         }
       ],
-      "total": 3270,
-      "updatedAt": "2026-12-18T06:17:41.462Z"
+      "total": 4360,
+      "updatedAt": "2026-12-18T23:44:23.937Z"
     },
     "mt_user_1797455116667_f757b97403b2": {
       "transactions": [
