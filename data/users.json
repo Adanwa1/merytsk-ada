@@ -2019,6 +2019,26 @@
       "referredBy": "anniebless",
       "createdAt": "2026-12-18T08:38:38.454Z",
       "activatedAt": "2026-12-18T08:39:47.458Z"
+    },
+    {
+      "id": "mt_user_1797601878684_b0d81cba818f",
+      "firstName": "Rume",
+      "lastName": "Egigba",
+      "fullName": "Rume Egigba",
+      "name": "Rume Egigba",
+      "email": "rumzylight@gmail.com",
+      "phone": "+23409074646206",
+      "username": "Light",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$5bef71a03595baac69fc5630aaeeeeaa$6dd273f12d164b20406860e1029fa4cdc84d83481cbc5c4f57017c0247cbd6ba139568a7d9e6c149ea1b736adbdd104a93b01db28dc6cb77a76b9deeec7997a8",
+      "packageId": "trial",
+      "activationAmount": 3500,
+      "status": "active",
+      "paymentId": "mt_1797601734666_bcfe2bf382919eec",
+      "referredBy": "anniebless",
+      "createdAt": "2026-12-18T13:48:54.666Z",
+      "activatedAt": "2026-12-18T13:51:18.683Z"
     }
   ]
 }
