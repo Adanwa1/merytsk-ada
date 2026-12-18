@@ -2059,6 +2059,26 @@
       "referredBy": "anniebless",
       "createdAt": "2026-12-18T15:36:29.660Z",
       "activatedAt": "2026-12-18T15:42:12.375Z"
+    },
+    {
+      "id": "mt_user_1797609829277_6781e6a8a663",
+      "firstName": "Faith",
+      "lastName": "Ifeanyi",
+      "fullName": "Faith Ifeanyi",
+      "name": "Faith Ifeanyi",
+      "email": "osademefaith14@gmail.com",
+      "phone": "+23408100130366",
+      "username": "Osademe",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$6c6c16aa06d62b982e18604d7bbd79fb$a5e1cc18a258ff6dc575ba8bb6e068d9c06dd7c6ed44a8b2aa84095aeb86c9a91f65e11a23055cc34b49f27856bd5645f386958315d424fc5566f510b3c61fd4",
+      "packageId": "novice",
+      "activationAmount": 5500,
+      "status": "active",
+      "paymentId": "mt_1797609490680_627f266056f7a4dc",
+      "referredBy": "coachnella",
+      "createdAt": "2026-12-18T15:58:10.681Z",
+      "activatedAt": "2026-12-18T16:03:49.277Z"
     }
   ]
 }
