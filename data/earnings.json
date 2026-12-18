@@ -5585,16 +5585,24 @@
           "createdAt": "2026-12-18T21:06:31.324Z"
         },
         {
-          "id": "earn_upload_1797628002039_i1xzgxcblk",
-          "reference": "upload_2026-12-18_5",
+          "id": "earn_upload_1797627997404_c3aldooym8",
+          "reference": "upload_2026-12-18_4",
           "title": "Upload & Earn",
           "type": "upload",
           "amount": 1090,
-          "createdAt": "2026-12-18T21:06:40.764Z"
+          "createdAt": "2026-12-18T21:06:36.781Z"
+        },
+        {
+          "id": "earn_recommendation_1797628007193_o6rbejx4yh",
+          "reference": "recommendation_2026-12-18_2026-12-18-product-8-181",
+          "title": "Which product would you choose?",
+          "type": "recommendation",
+          "amount": 1050,
+          "createdAt": "2026-12-18T21:06:46.106Z"
         }
       ],
-      "total": 41910,
-      "updatedAt": "2026-12-18T21:06:40.764Z"
+      "total": 42960,
+      "updatedAt": "2026-12-18T21:06:46.106Z"
     },
     "mt_user_1797281778994_a1a65e4a6d37": {
       "transactions": [
