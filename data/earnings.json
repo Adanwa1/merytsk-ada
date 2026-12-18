@@ -8083,10 +8083,18 @@
           "type": "recommendation",
           "amount": 1050,
           "createdAt": "2026-12-18T17:38:20.497Z"
+        },
+        {
+          "id": "earn_recommendation_1797615506799_1f8e4m7kff",
+          "reference": "recommendation_2026-12-18_2026-12-18-product-194-31",
+          "title": "Which product would you choose?",
+          "type": "recommendation",
+          "amount": 1050,
+          "createdAt": "2026-12-18T17:38:27.639Z"
         }
       ],
-      "total": 11670,
-      "updatedAt": "2026-12-18T17:38:20.497Z"
+      "total": 12720,
+      "updatedAt": "2026-12-18T17:38:27.639Z"
     },
     "mt_user_1797540545242_3878efa98a77": {
       "transactions": [
