@@ -1939,6 +1939,26 @@
       "referredBy": "anniebless",
       "createdAt": "2026-12-17T21:42:49.890Z",
       "activatedAt": "2026-12-17T21:44:37.367Z"
+    },
+    {
+      "id": "mt_user_1797576317022_9fba86b0ea8b",
+      "firstName": "Oyema",
+      "lastName": "Precious",
+      "fullName": "Oyema Precious",
+      "name": "Oyema Precious",
+      "email": "oyemaprecious25@icloud.com",
+      "phone": "+23407045436306",
+      "username": "Precious",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$bece159c0cf6d98685f134cc8cd4bcd2$f0ecb231178ee0488766520ba87bbc7ce6bf08988e7957d29d375ec0ce26b3a76e641362190217c0656da8a7ff942b2d9d7f0b9dec4dafcb7dc853537c8c9ec0",
+      "packageId": "trial",
+      "activationAmount": 3500,
+      "status": "active",
+      "paymentId": "mt_1797576231195_cb58c28b67dd178d",
+      "referredBy": "jennifer",
+      "createdAt": "2026-12-18T06:43:51.195Z",
+      "activatedAt": "2026-12-18T06:45:17.022Z"
     }
   ]
 }
