@@ -15026,12 +15026,13 @@
       "bankName": "Paga",
       "feeKobo": 7000,
       "netKobo": 343000,
-      "status": "pending",
+      "status": "superseded",
       "statusTokenHash": "acd68df93e9c7922f061393f25f2504a4def5d182f820c5dd28691abad2fe6f2",
       "activation": true,
       "createdAt": "2026-12-17T14:50:27.663Z",
       "processedAt": null,
-      "activationExpiresAt": "2026-12-17T15:20:27.000Z"
+      "activationExpiresAt": "2026-12-17T15:20:27.000Z",
+      "supersededAt": "2026-12-18T12:45:48.610Z"
     },
     {
       "id": "mt_1797519232259_a80e7d0227875c11",
@@ -18046,6 +18047,38 @@
       "createdAt": "2026-12-18T11:35:48.084Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-18T12:05:47.000Z"
+    },
+    {
+      "id": "mt_1797597948610_8a8353cbcffbb2b6",
+      "reference": "mt_1797597947289_6da1469887",
+      "customerName": "Precious Okore",
+      "firstName": "Precious",
+      "lastName": "Okore",
+      "fullName": "Precious Okore",
+      "name": "Precious Okore",
+      "email": "preciousokore9@gmail.com",
+      "phone": "+23407087503424",
+      "username": "Precious",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$b0c50e8326da0d4b80cd3747da7b5617$5527e054bc6c97335118f5763b96a09bfc8f6c39097a1a489ece213eee787499957b727315b3dcb912bba6635fce85b2a507eecf5dc4250c5667bef25ba5b1d0",
+      "referredBy": "anniebless",
+      "packageId": "novice",
+      "amount": 5500,
+      "amountKobo": 550000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "0015404541",
+      "accountName": "MERRY PLC",
+      "bankName": "Paga",
+      "feeKobo": 15000,
+      "netKobo": 535000,
+      "status": "pending",
+      "statusTokenHash": "4b48137fda23f20b2215b6dd658377ad90e06fd24c1da4f539c8709a809d931d",
+      "activation": true,
+      "createdAt": "2026-12-18T12:45:48.610Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-18T13:15:48.000Z"
     }
   ]
 }
