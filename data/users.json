@@ -1999,6 +1999,26 @@
       "referredBy": "jennifer",
       "createdAt": "2026-12-18T07:46:07.554Z",
       "activatedAt": "2026-12-18T07:52:51.058Z"
+    },
+    {
+      "id": "mt_user_1797583187458_ed4da0924119",
+      "firstName": "Patricia",
+      "lastName": "Akhigba",
+      "fullName": "Patricia Akhigba",
+      "name": "Patricia Akhigba",
+      "email": "akherewilliams5@gmail.com",
+      "phone": "+23407072244022",
+      "username": "williams",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$992f5c8521b73eae4d68a81e681c9bb8$1893fb0889737b9be6f7ce787c962a3436be6f51b0424533bb51f43e9293ad7742e8abe50c7ebf1e9b1cb7deae2b3a4e7444f2cff152276c0ca7230790af951d",
+      "packageId": "trial",
+      "activationAmount": 3500,
+      "status": "active",
+      "paymentId": "mt_1797583118454_129af17474281493",
+      "referredBy": "anniebless",
+      "createdAt": "2026-12-18T08:38:38.454Z",
+      "activatedAt": "2026-12-18T08:39:47.458Z"
     }
   ]
 }
