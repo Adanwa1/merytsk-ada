@@ -2099,6 +2099,26 @@
       "referredBy": "anniebless",
       "createdAt": "2026-12-18T19:22:42.628Z",
       "activatedAt": "2026-12-18T19:25:12.563Z"
+    },
+    {
+      "id": "mt_user_1797633319377_6c5bf3dfd50b",
+      "firstName": "Peace",
+      "lastName": "Omolola",
+      "fullName": "Peace Omolola",
+      "name": "Peace Omolola",
+      "email": "lawpoma@gmail.com",
+      "phone": "+23409158148621",
+      "username": "Peacebea",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$560e657c75ac4cdeb812d1c92d76b6df$034b5f2fc588f3f36e4fd7d2cc7b055602162089fc975b30cb32641e9875d5c91fd881e6f93a22299513c6e404a3d30c90808aff80077da5031935499b96bf59",
+      "packageId": "creator",
+      "activationAmount": 20500,
+      "status": "active",
+      "paymentId": "mt_1797633134059_ae6d5e391ee32cc0",
+      "referredBy": "anniebless",
+      "createdAt": "2026-12-18T22:32:14.059Z",
+      "activatedAt": "2026-12-18T22:35:19.376Z"
     }
   ]
 }
