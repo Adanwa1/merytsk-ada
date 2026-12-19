@@ -8241,10 +8241,18 @@
           "type": "upload",
           "amount": 1090,
           "createdAt": "2026-12-18T08:45:58.317Z"
+        },
+        {
+          "id": "earn_recommendation_1797663181558_qkz2htmamk",
+          "reference": "recommendation_2026-12-19_2026-12-19-product-152-92",
+          "title": "Which product would you choose?",
+          "type": "recommendation",
+          "amount": 1050,
+          "createdAt": "2026-12-19T06:53:40.013Z"
         }
       ],
-      "total": 8560,
-      "updatedAt": "2026-12-18T08:45:58.317Z"
+      "total": 9610,
+      "updatedAt": "2026-12-19T06:53:40.013Z"
     },
     "mt_user_1797519402415_148a22831083": {
       "transactions": [
