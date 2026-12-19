@@ -9129,10 +9129,18 @@
           "type": "upload",
           "amount": 1090,
           "createdAt": "2026-12-19T04:33:15.340Z"
+        },
+        {
+          "id": "earn_upload_1797654808392_jclqb2197e",
+          "reference": "upload_2026-12-19_3",
+          "title": "Upload & Earn",
+          "type": "upload",
+          "amount": 1090,
+          "createdAt": "2026-12-19T04:33:29.824Z"
         }
       ],
-      "total": 4280,
-      "updatedAt": "2026-12-19T04:33:15.340Z"
+      "total": 5370,
+      "updatedAt": "2026-12-19T04:33:29.824Z"
     }
   }
 }
