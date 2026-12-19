@@ -18304,12 +18304,13 @@
       "bankName": "Paga",
       "feeKobo": 7000,
       "netKobo": 343000,
-      "status": "pending",
+      "status": "superseded",
       "statusTokenHash": "3e3e2df0186bed30d37b9fe54899d64562b43151177bc59c87efeb326333c536",
       "activation": true,
       "createdAt": "2026-12-18T15:20:23.991Z",
       "processedAt": null,
-      "activationExpiresAt": "2026-12-18T15:50:23.000Z"
+      "activationExpiresAt": "2026-12-18T15:50:23.000Z",
+      "supersededAt": "2026-12-19T11:58:23.947Z"
     },
     {
       "id": "mt_1797607611713_367a18725a874f42",
@@ -19339,6 +19340,38 @@
       "createdAt": "2026-12-19T11:22:51.675Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-19T11:52:51.000Z"
+    },
+    {
+      "id": "mt_1797681503947_f8fa3648552780f2",
+      "reference": "mt_1797681502850_bd0e823600",
+      "customerName": "Oluwaseun Akiode",
+      "firstName": "Oluwaseun",
+      "lastName": "Akiode",
+      "fullName": "Oluwaseun Akiode",
+      "name": "Oluwaseun Akiode",
+      "email": "judebelling2029@gmail.com",
+      "phone": "+23407040316009",
+      "username": "Sama9",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$9ce47d692ce96a63b5835349d19605b8$0e3279fdfc1e540bc5daea7a04ecf20b0f1482c9155efee88937685ad9ef20df1060db50735f1a7680bb0e3a3628aff8afee3cdbae6a69e9400c31ac71b87376",
+      "referredBy": "coachnella",
+      "packageId": "trial",
+      "amount": 3500,
+      "amountKobo": 350000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "0430922372",
+      "accountName": "MERRY PLC",
+      "bankName": "Paga",
+      "feeKobo": 7000,
+      "netKobo": 343000,
+      "status": "pending",
+      "statusTokenHash": "76e35082bf8544a4fdfc9d31aabc548aea542a76f93f8f0e2822e988470a148f",
+      "activation": true,
+      "createdAt": "2026-12-19T11:58:23.947Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-19T12:28:23.000Z"
     }
   ]
 }
