@@ -8899,10 +8899,18 @@
           "type": "recommendation",
           "amount": 1050,
           "createdAt": "2026-12-19T00:08:16.193Z"
+        },
+        {
+          "id": "earn_recommendation_1797638903643_dadoi3dlmh",
+          "reference": "recommendation_2026-12-19_2026-12-19-product-54-111",
+          "title": "Which product would you choose?",
+          "type": "recommendation",
+          "amount": 1050,
+          "createdAt": "2026-12-19T00:08:24.461Z"
         }
       ],
-      "total": 7350,
-      "updatedAt": "2026-12-19T00:08:16.193Z"
+      "total": 8400,
+      "updatedAt": "2026-12-19T00:08:24.461Z"
     }
   }
 }
