@@ -2179,6 +2179,26 @@
       "referredBy": "anniebless",
       "createdAt": "2026-12-19T04:47:46.111Z",
       "activatedAt": "2026-12-19T04:49:02.515Z"
+    },
+    {
+      "id": "mt_user_1797684829422_82f52f3d93b0",
+      "firstName": "Halima Omotola",
+      "lastName": "Adeniyi",
+      "fullName": "Halima Omotola Adeniyi",
+      "name": "Halima Omotola Adeniyi",
+      "email": "halimaomotola@gmail.com",
+      "phone": "+23408079949606",
+      "username": "OmotolaAde",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$3d2517aac651de1f4d6082db9a6f7a50$9e56d747f7a090a5c4bade85f58ac5b496e6ff9be35b047e4b442fcc6ebf328719df77fb67f7830ff49b517ab2fbb5081bbca9180a0c4abde1d73e9c78c03cd8",
+      "packageId": "director",
+      "activationAmount": 10500,
+      "status": "active",
+      "paymentId": "mt_1797684649144_c31f61fb38b15729",
+      "referredBy": "anniebless",
+      "createdAt": "2026-12-19T12:50:49.144Z",
+      "activatedAt": "2026-12-19T12:53:49.422Z"
     }
   ]
 }
