@@ -2159,6 +2159,26 @@
       "referredBy": "coachnella",
       "createdAt": "2026-12-19T04:27:27.859Z",
       "activatedAt": "2026-12-19T04:28:50.576Z"
+    },
+    {
+      "id": "mt_user_1797655742515_77ebabc8bd71",
+      "firstName": "Osunlana",
+      "lastName": "Omolara",
+      "fullName": "Osunlana Omolara",
+      "name": "Osunlana Omolara",
+      "email": "ewatomy77@gmail.com",
+      "phone": "+23408101785208",
+      "username": "ewatomy77",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$6b1be9e3606c626df26652728c11731c$13f5696f63ce64001f309350c10b5c86ec41e9cc71d99c80ad99ad0e561961217f4b9821f211471cbc1dde70f3de55e31a652dab8919d2725b423fe5584b87c4",
+      "packageId": "director",
+      "activationAmount": 10500,
+      "status": "active",
+      "paymentId": "mt_1797655666111_e192a253b78da674",
+      "referredBy": "anniebless",
+      "createdAt": "2026-12-19T04:47:46.111Z",
+      "activatedAt": "2026-12-19T04:49:02.515Z"
     }
   ]
 }
