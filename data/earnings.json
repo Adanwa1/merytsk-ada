@@ -8257,10 +8257,18 @@
           "type": "recommendation",
           "amount": 1050,
           "createdAt": "2026-12-19T06:53:48.874Z"
+        },
+        {
+          "id": "earn_upload_1797663251917_8ofnfko2np",
+          "reference": "upload_2026-12-19_1",
+          "title": "Upload & Earn",
+          "type": "upload",
+          "amount": 1090,
+          "createdAt": "2026-12-19T06:54:50.847Z"
         }
       ],
-      "total": 10660,
-      "updatedAt": "2026-12-19T06:53:48.874Z"
+      "total": 11750,
+      "updatedAt": "2026-12-19T06:54:50.847Z"
     },
     "mt_user_1797519402415_148a22831083": {
       "transactions": [
