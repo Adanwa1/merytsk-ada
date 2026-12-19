@@ -2657,10 +2657,18 @@
           "type": "recommendation",
           "amount": 1050,
           "createdAt": "2026-12-18T22:22:27.937Z"
+        },
+        {
+          "id": "earn_upload_1797668893277_rslocfsia3",
+          "reference": "upload_2026-12-19_1",
+          "title": "Upload & Earn",
+          "type": "upload",
+          "amount": 1090,
+          "createdAt": "2026-12-19T08:28:14.251Z"
         }
       ],
-      "total": 36500,
-      "updatedAt": "2026-12-18T22:22:27.937Z"
+      "total": 37590,
+      "updatedAt": "2026-12-19T08:28:14.251Z"
     },
     "mt_user_1797070032743_1d52c0486ca4": {
       "transactions": [
