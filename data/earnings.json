@@ -9121,10 +9121,18 @@
           "type": "recommendation",
           "amount": 1050,
           "createdAt": "2026-12-19T04:30:56.596Z"
+        },
+        {
+          "id": "earn_upload_1797654794431_ye4f5w7m63",
+          "reference": "upload_2026-12-19_2",
+          "title": "Upload & Earn",
+          "type": "upload",
+          "amount": 1090,
+          "createdAt": "2026-12-19T04:33:15.340Z"
         }
       ],
-      "total": 3190,
-      "updatedAt": "2026-12-19T04:30:56.596Z"
+      "total": 4280,
+      "updatedAt": "2026-12-19T04:33:15.340Z"
     }
   }
 }
