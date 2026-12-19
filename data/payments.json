@@ -18799,12 +18799,13 @@
       "bankName": "Paga",
       "feeKobo": 40000,
       "netKobo": 1010000,
-      "status": "pending",
+      "status": "superseded",
       "statusTokenHash": "cc7d77eaa3ed0163eb9169d3af2b1be41747b2a27578f1757f8fd5b7b13e605a",
       "activation": true,
       "createdAt": "2026-12-18T19:38:43.007Z",
       "processedAt": null,
-      "activationExpiresAt": "2026-12-18T20:08:42.000Z"
+      "activationExpiresAt": "2026-12-18T20:08:42.000Z",
+      "supersededAt": "2026-12-19T04:27:27.859Z"
     },
     {
       "id": "mt_1797623126349_0e4364be0a3c1d1a",
@@ -19136,6 +19137,38 @@
       "createdAt": "2026-12-19T00:12:12.312Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-19T00:42:12.000Z"
+    },
+    {
+      "id": "mt_1797654447859_58cd9e45d4f050a3",
+      "reference": "mt_1797654446477_7436e1c0cb",
+      "customerName": "Henry Faith",
+      "firstName": "Henry",
+      "lastName": "Faith",
+      "fullName": "Henry Faith",
+      "name": "Henry Faith",
+      "email": "henryfaith406@gmail.com",
+      "phone": "+23408024145805",
+      "username": "faithy03",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$5d94f7be150777d7a983f971ec37f178$2c4c9c9ec395f6b9005ed03a38358a9816bacf3bc4cf7ad5c683edc7b9e7700f31762f45929820917ee6aefd544db061f86d41beb2e9083759f37625c8f793e7",
+      "referredBy": "coachnella",
+      "packageId": "director",
+      "amount": 10500,
+      "amountKobo": 1050000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "2105271237",
+      "accountName": "MERRY PLC",
+      "bankName": "Paga",
+      "feeKobo": 40000,
+      "netKobo": 1010000,
+      "status": "pending",
+      "statusTokenHash": "8ad6d689c3b693fbae36163f4c900b228be0b9ab2d919fd02e086b03ac9917ff",
+      "activation": true,
+      "createdAt": "2026-12-19T04:27:27.859Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-19T04:57:27.000Z"
     }
   ]
 }
