@@ -2139,6 +2139,26 @@
       "referredBy": "anniebless",
       "createdAt": "2026-12-18T23:37:41.678Z",
       "activatedAt": "2026-12-18T23:38:33.653Z"
+    },
+    {
+      "id": "mt_user_1797654530576_e53e37fe76b9",
+      "firstName": "Henry",
+      "lastName": "Faith",
+      "fullName": "Henry Faith",
+      "name": "Henry Faith",
+      "email": "henryfaith406@gmail.com",
+      "phone": "+23408024145805",
+      "username": "faithy03",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$5d94f7be150777d7a983f971ec37f178$2c4c9c9ec395f6b9005ed03a38358a9816bacf3bc4cf7ad5c683edc7b9e7700f31762f45929820917ee6aefd544db061f86d41beb2e9083759f37625c8f793e7",
+      "packageId": "director",
+      "activationAmount": 10500,
+      "status": "active",
+      "paymentId": "mt_1797654447859_58cd9e45d4f050a3",
+      "referredBy": "coachnella",
+      "createdAt": "2026-12-19T04:27:27.859Z",
+      "activatedAt": "2026-12-19T04:28:50.576Z"
     }
   ]
 }
