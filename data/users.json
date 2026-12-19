@@ -2199,6 +2199,26 @@
       "referredBy": "anniebless",
       "createdAt": "2026-12-19T12:50:49.144Z",
       "activatedAt": "2026-12-19T12:53:49.422Z"
+    },
+    {
+      "id": "mt_user_1797706095101_bac87a285171",
+      "firstName": "Franca",
+      "lastName": "Adesuwa",
+      "fullName": "Franca Adesuwa",
+      "name": "Franca Adesuwa",
+      "email": "francaaghedo360@gmail.com",
+      "phone": "+23408106298997",
+      "username": "Franca36",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$4ac74599c3f2af0380f6321aa76cd208$72457eed8b805b4ee84da705dd438f5ce0632ac88e8d71b06ea009f3511e18356817bf8317bc98f7c337cfad880fa3e619ca8a4d8cbe96f3df1a58246d27b0d8",
+      "packageId": "trial",
+      "activationAmount": 3500,
+      "status": "active",
+      "paymentId": "mt_1797706005772_a132bb4a8049781d",
+      "referredBy": "jennifer",
+      "createdAt": "2026-12-19T18:46:45.772Z",
+      "activatedAt": "2026-12-19T18:48:15.101Z"
     }
   ]
 }
