@@ -8009,10 +8009,18 @@
           "type": "upload",
           "amount": 1090,
           "createdAt": "2026-12-19T08:04:59.113Z"
+        },
+        {
+          "id": "earn_upload_1797667513536_nuavsgy10j",
+          "reference": "upload_2026-12-19_5",
+          "title": "Upload & Earn",
+          "type": "upload",
+          "amount": 1090,
+          "createdAt": "2026-12-19T08:05:14.163Z"
         }
       ],
-      "total": 23660,
-      "updatedAt": "2026-12-19T08:04:59.113Z"
+      "total": 24750,
+      "updatedAt": "2026-12-19T08:05:14.163Z"
     },
     "mt_user_1797504688823_802c869c65d6": {
       "transactions": [
