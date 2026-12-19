@@ -9113,10 +9113,18 @@
           "type": "recommendation",
           "amount": 1050,
           "createdAt": "2026-12-19T04:30:49.966Z"
+        },
+        {
+          "id": "earn_recommendation_1797654655177_809ql12fm1",
+          "reference": "recommendation_2026-12-19_2026-12-19-product-140-86",
+          "title": "Which product would you choose?",
+          "type": "recommendation",
+          "amount": 1050,
+          "createdAt": "2026-12-19T04:30:56.596Z"
         }
       ],
-      "total": 2140,
-      "updatedAt": "2026-12-19T04:30:49.966Z"
+      "total": 3190,
+      "updatedAt": "2026-12-19T04:30:56.596Z"
     }
   }
 }
