@@ -9159,10 +9159,18 @@
           "type": "recommendation",
           "amount": 1050,
           "createdAt": "2026-12-18T06:38:02.258Z"
+        },
+        {
+          "id": "earn_upload_1797724406817_x0su0yff7h",
+          "reference": "upload_2026-12-20_1",
+          "title": "Upload & Earn",
+          "type": "upload",
+          "amount": 1090,
+          "createdAt": "2026-12-19T23:54:20.409Z"
         }
       ],
-      "total": 16030,
-      "updatedAt": "2026-12-18T06:38:02.258Z"
+      "total": 17120,
+      "updatedAt": "2026-12-19T23:54:20.409Z"
     },
     "mt_user_1797451030257_ce10feb68f3c": {
       "transactions": [
