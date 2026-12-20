@@ -9403,10 +9403,18 @@
           "type": "upload",
           "amount": 1090,
           "createdAt": "2026-12-20T00:02:38.058Z"
+        },
+        {
+          "id": "earn_upload_1797724972973_efiftek1eu",
+          "reference": "upload_2026-12-20_3",
+          "title": "Upload & Earn",
+          "type": "upload",
+          "amount": 1090,
+          "createdAt": "2026-12-20T00:02:54.800Z"
         }
       ],
-      "total": 20390,
-      "updatedAt": "2026-12-20T00:02:38.058Z"
+      "total": 21480,
+      "updatedAt": "2026-12-20T00:02:54.800Z"
     },
     "mt_user_1797266415379_546f8670c5c8": {
       "transactions": [
