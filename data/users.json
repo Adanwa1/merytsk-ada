@@ -2259,6 +2259,26 @@
       "referredBy": "anniebless",
       "createdAt": "2026-12-20T13:31:12.053Z",
       "activatedAt": "2026-12-20T13:32:49.621Z"
+    },
+    {
+      "id": "mt_user_1797798385735_9ab36196fc73",
+      "firstName": "Isaac olukorede",
+      "lastName": "Taiwo",
+      "fullName": "Isaac olukorede Taiwo",
+      "name": "Isaac olukorede Taiwo",
+      "email": "isaacolukoredetaiwo@gmail.com",
+      "phone": "+23408156824388",
+      "username": "aaa111",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$5ab3de280e378395dc34b03f22968a10$667cc195771844c9bc21d4d3ab1e7a560ca45e57147326e1f8291474ef6488353ed93ad0e8dac345ecf4003ee1ff2e3b64f5d18bea58189cb83a04c3a672bd8f",
+      "packageId": "novice",
+      "activationAmount": 5500,
+      "status": "active",
+      "paymentId": "mt_1797798328943_c5626b31e6f8f7f9",
+      "referredBy": "anniebless",
+      "createdAt": "2026-12-20T20:25:28.943Z",
+      "activatedAt": "2026-12-20T20:26:25.735Z"
     }
   ]
 }
