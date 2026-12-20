@@ -2219,6 +2219,26 @@
       "referredBy": "jennifer",
       "createdAt": "2026-12-19T18:46:45.772Z",
       "activatedAt": "2026-12-19T18:48:15.101Z"
+    },
+    {
+      "id": "mt_user_1797769356016_966387688d07",
+      "firstName": "Ogbonna amarachi",
+      "lastName": "happiness",
+      "fullName": "Ogbonna amarachi happiness",
+      "name": "Ogbonna amarachi happiness",
+      "email": "chizzychizzy331@gmail.com",
+      "phone": "+23407077383074",
+      "username": "happiness",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$3aac244d2dc76b738a2fa49d38809042$5d5cb3955ffc5a00f7325cb34a3684f8e5559abe4ad615436e36e91fa75b9055933bfe6c05ec6435b2aacc5d7ae93a4ac7139b2398e5842036993354659ca6a5",
+      "packageId": "creator",
+      "activationAmount": 20500,
+      "status": "active",
+      "paymentId": "mt_1797768956710_305ec3be973fc54d",
+      "referredBy": "anniebless",
+      "createdAt": "2026-12-20T12:15:56.710Z",
+      "activatedAt": "2026-12-20T12:22:36.016Z"
     }
   ]
 }
