@@ -19830,12 +19830,13 @@
       "bankName": "Paga",
       "feeKobo": 7000,
       "netKobo": 343000,
-      "status": "pending",
+      "status": "superseded",
       "statusTokenHash": "a6e05c93cd83a19a104eb0ae6842f16f221fd1ccabd20edf579c414874fe0eda",
       "activation": true,
       "createdAt": "2026-12-19T20:29:52.916Z",
       "processedAt": null,
-      "activationExpiresAt": "2026-12-19T20:59:52.000Z"
+      "activationExpiresAt": "2026-12-19T20:59:52.000Z",
+      "supersededAt": "2026-12-20T11:28:51.345Z"
     },
     {
       "id": "mt_1797715708826_b528094c8acd4cf3",
@@ -19932,6 +19933,38 @@
       "createdAt": "2026-12-20T10:54:36.885Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-20T11:24:36.000Z"
+    },
+    {
+      "id": "mt_1797766131345_6b745d94f6b788d1",
+      "reference": "mt_1797766130181_aaa55d2f15",
+      "customerName": "Destiny James",
+      "firstName": "Destiny",
+      "lastName": "James",
+      "fullName": "Destiny James",
+      "name": "Destiny James",
+      "email": "chizzydestiny519@gmail.com",
+      "phone": "+23409034241680",
+      "username": "Desty",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$28f50014de884eec2e5b93fd6bc04b12$dbcb326ef8c9768fa1665ef994e92108b74e140801678c026ecdd90b1addf52d4e3bb25c9f7e30c0ea2cceb670b7e1a70cf2df621ba32e3a99a51c5074f3f9b3",
+      "referredBy": "jennifer",
+      "packageId": "creator",
+      "amount": 20500,
+      "amountKobo": 2050000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "2539407763",
+      "accountName": "MERRY PLC",
+      "bankName": "Paga",
+      "feeKobo": 40000,
+      "netKobo": 2010000,
+      "status": "pending",
+      "statusTokenHash": "e374a11259cab877dd9040559cfb9ccf2eb87d36f1450f00352ea52780fde5e0",
+      "activation": true,
+      "createdAt": "2026-12-20T11:28:51.345Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-20T11:58:51.000Z"
     }
   ]
 }
