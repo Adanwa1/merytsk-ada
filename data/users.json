@@ -2239,6 +2239,26 @@
       "referredBy": "anniebless",
       "createdAt": "2026-12-20T12:15:56.710Z",
       "activatedAt": "2026-12-20T12:22:36.016Z"
+    },
+    {
+      "id": "mt_user_1797773569621_ebeb53a340ae",
+      "firstName": "Rokib",
+      "lastName": "Kazeem",
+      "fullName": "Rokib Kazeem",
+      "name": "Rokib Kazeem",
+      "email": "bashdc58@gmail.com",
+      "phone": "+23407056915038",
+      "username": "Bashman",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$61ea65ae55278af93fef43ff79e38ea4$5402c63902fed394ea7946a592649bf73cbe7269ff8311207eacc2f05457319d2072956ba5dadc8ee27883b17e41279bf88a9c24d6a2294d5c4ebb30cc006006",
+      "packageId": "novice",
+      "activationAmount": 5500,
+      "status": "active",
+      "paymentId": "mt_1797773472053_c7cbb2374dd090a5",
+      "referredBy": "anniebless",
+      "createdAt": "2026-12-20T13:31:12.053Z",
+      "activatedAt": "2026-12-20T13:32:49.621Z"
     }
   ]
 }
