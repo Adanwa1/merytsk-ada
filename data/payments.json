@@ -10229,12 +10229,13 @@
       "bankName": "Paga",
       "feeKobo": 15000,
       "netKobo": 535000,
-      "status": "pending",
+      "status": "superseded",
       "statusTokenHash": "10e54a47219d4632d1cc3e0ade265e79ae4b2a00986902ecb6c236302190a110",
       "activation": true,
       "createdAt": "2026-12-15T16:44:27.969Z",
       "processedAt": null,
-      "activationExpiresAt": "2026-12-15T17:14:27.000Z"
+      "activationExpiresAt": "2026-12-15T17:14:27.000Z",
+      "supersededAt": "2026-12-20T17:37:50.086Z"
     },
     {
       "id": "mt_1797353199185_c059b7c159035d4e",
@@ -20173,6 +20174,38 @@
       "webhookMode": "live",
       "webhookAmountKobo": 1050000,
       "webhookCurrency": "NGN"
+    },
+    {
+      "id": "mt_1797788270086_ccc1357e941fbb7f",
+      "reference": "mt_1797788267306_809385504a",
+      "customerName": "Mary Ofoumana",
+      "firstName": "Mary",
+      "lastName": "Ofoumana",
+      "fullName": "Mary Ofoumana",
+      "name": "Mary Ofoumana",
+      "email": "maryofoumala@gmail.com",
+      "phone": "+23423481460546",
+      "username": "Maryland",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$57f01c60c477eb503f711149f8e548a6$c0bd3861b4ebe1ea76946462bd0384e2267ef3d61065fcac1d09f1243cd5fcfd9a2648820e4081699c2cd48c874ee2f35ef13305c71c5e80fc7a6c3ae06f008d",
+      "referredBy": "anniebless",
+      "packageId": "trial",
+      "amount": 3500,
+      "amountKobo": 350000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "0469838334",
+      "accountName": "MERRY PLC",
+      "bankName": "Paga",
+      "feeKobo": 7000,
+      "netKobo": 343000,
+      "status": "pending",
+      "statusTokenHash": "0f6ab8485b49df1564455f7b0c12ff764233de0437fe4ef2eeb09f90dd97e76f",
+      "activation": true,
+      "createdAt": "2026-12-20T17:37:50.086Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-20T18:07:49.000Z"
     }
   ]
 }
