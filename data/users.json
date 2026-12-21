@@ -2279,6 +2279,26 @@
       "referredBy": "anniebless",
       "createdAt": "2026-12-20T20:25:28.943Z",
       "activatedAt": "2026-12-20T20:26:25.735Z"
+    },
+    {
+      "id": "mt_user_1797873612976_7ba93d8d2a32",
+      "firstName": "Teniola",
+      "lastName": "Anjola",
+      "fullName": "Teniola Anjola",
+      "name": "Teniola Anjola",
+      "email": "eteniola76@gmail.com",
+      "phone": "+23409114599050",
+      "username": "Emmy",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$10c936964ac1908ba2478ac9488ed504$d2c6d19a318112d3a96f0b8533a2d27588e3e82c198c5d8bb938e091202cd7de486778d2ffe0c15a5679e63620ce681ab7fa6b48c2bf3aa40a9e763ecca19cd2",
+      "packageId": "trial",
+      "activationAmount": 3500,
+      "status": "active",
+      "paymentId": "mt_1797873563789_cb34518ff880e62a",
+      "referredBy": "coachnella",
+      "createdAt": "2026-12-21T17:19:23.790Z",
+      "activatedAt": "2026-12-21T17:20:12.976Z"
     }
   ]
 }
