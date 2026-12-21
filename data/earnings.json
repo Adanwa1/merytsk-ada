@@ -12589,6 +12589,20 @@
       ],
       "total": 6460,
       "updatedAt": "2026-12-21T00:10:27.870Z"
+    },
+    "mt_user_1797873612976_7ba93d8d2a32": {
+      "transactions": [
+        {
+          "id": "earn_upload_1797873654768_uvezsbpces",
+          "reference": "upload_2026-12-21_1",
+          "title": "Upload & Earn",
+          "type": "upload",
+          "amount": 1090,
+          "createdAt": "2026-12-21T17:20:55.810Z"
+        }
+      ],
+      "total": 1090,
+      "updatedAt": "2026-12-21T17:20:55.810Z"
     }
   }
 }
