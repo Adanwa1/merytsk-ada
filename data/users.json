@@ -2299,6 +2299,26 @@
       "referredBy": "coachnella",
       "createdAt": "2026-12-21T17:19:23.790Z",
       "activatedAt": "2026-12-21T17:20:12.976Z"
+    },
+    {
+      "id": "mt_user_1797977941610_9aa251fc86e9",
+      "firstName": "Mmesoma",
+      "lastName": "Umeobi",
+      "fullName": "Mmesoma Umeobi",
+      "name": "Mmesoma Umeobi",
+      "email": "fran6cammesoma@gmail.com",
+      "phone": "+23408123798664",
+      "username": "Omachukwu",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$a497d384a13c7dbf3fbc017e53d4f0cd$e34e343e9e8004d60167f61ce21479cdeb967716eb167296185d99725da87df2ee43c5972b847b58b5cc076243494229896a6528cf3a780313d8255bc9925cd9",
+      "packageId": "trial",
+      "activationAmount": 3500,
+      "status": "active",
+      "paymentId": "mt_1797977874765_7684b74fb65326a0",
+      "referredBy": "jennifer",
+      "createdAt": "2026-12-22T22:17:54.766Z",
+      "activatedAt": "2026-12-22T22:19:01.610Z"
     }
   ]
 }
