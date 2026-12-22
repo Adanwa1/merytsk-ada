@@ -8063,10 +8063,18 @@
           "type": "recommendation",
           "amount": 1050,
           "createdAt": "2026-12-22T13:13:07.830Z"
+        },
+        {
+          "id": "earn_upload_1797945324464_wyopb07k2h",
+          "reference": "upload_2026-12-22_1",
+          "title": "Upload & Earn",
+          "type": "upload",
+          "amount": 1090,
+          "createdAt": "2026-12-22T13:15:26.839Z"
         }
       ],
-      "total": 9450,
-      "updatedAt": "2026-12-22T13:13:07.830Z"
+      "total": 10540,
+      "updatedAt": "2026-12-22T13:15:26.839Z"
     },
     "mt_user_1797397789153_a22b26937a66": {
       "transactions": [
