@@ -20234,12 +20234,13 @@
       "bankName": "Paga",
       "feeKobo": 40000,
       "netKobo": 1510000,
-      "status": "pending",
+      "status": "superseded",
       "statusTokenHash": "cb46ce6eedf647138f66e9c24e56e681d2aab21511d9a0761154734f590bb3fc",
       "activation": true,
       "createdAt": "2026-12-20T18:41:32.786Z",
       "processedAt": null,
-      "activationExpiresAt": "2026-12-20T19:11:32.000Z"
+      "activationExpiresAt": "2026-12-20T19:11:32.000Z",
+      "supersededAt": "2026-12-23T09:33:39.868Z"
     },
     {
       "id": "mt_1797796016080_5a61c0c6ef8ace5c",
@@ -20673,6 +20674,38 @@
       "createdAt": "2026-12-23T08:01:54.218Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-23T08:31:53.000Z"
+    },
+    {
+      "id": "mt_1798018419868_c443d05029c45b16",
+      "reference": "mt_1798018418758_b44d4b6089",
+      "customerName": "Moses Victor",
+      "firstName": "Moses",
+      "lastName": "Victor",
+      "fullName": "Moses Victor",
+      "name": "Moses Victor",
+      "email": "mv8604475@gmail.com",
+      "phone": "+23407026410877",
+      "username": "moses",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$0f7341685369f5c8e00e95233868e9d1$775b4e31961679d17a8fb0f2da27a2daffba9ab31e0da79a344f8cc35d95105fe71c4456d8c80c72286b308443226fdc1c732b5e9b4bc627d7821fd16b66d4ab",
+      "referredBy": "anniebless",
+      "packageId": "director",
+      "amount": 10500,
+      "amountKobo": 1050000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "2935285419",
+      "accountName": "MERRY PLC",
+      "bankName": "Paga",
+      "feeKobo": 40000,
+      "netKobo": 1010000,
+      "status": "pending",
+      "statusTokenHash": "8d5bb37f1ea3051389eebc600fb68e7f342f97d05e1000bb634aa037037c3c30",
+      "activation": true,
+      "createdAt": "2026-12-23T09:33:39.868Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-23T10:03:39.000Z"
     }
   ]
 }
