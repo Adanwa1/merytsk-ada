@@ -8251,10 +8251,18 @@
           "type": "recommendation",
           "amount": 1050,
           "createdAt": "2026-12-22T00:23:05.511Z"
+        },
+        {
+          "id": "earn_upload_1798021144830_fsyx34ga1u",
+          "reference": "upload_2026-12-23_1",
+          "title": "Upload & Earn",
+          "type": "upload",
+          "amount": 1090,
+          "createdAt": "2026-12-23T10:19:05.318Z"
         }
       ],
-      "total": 22610,
-      "updatedAt": "2026-12-22T00:23:05.511Z"
+      "total": 23700,
+      "updatedAt": "2026-12-23T10:19:05.318Z"
     },
     "mt_user_1797357192162_1b67501eb548": {
       "transactions": [
