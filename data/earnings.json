@@ -15001,10 +15001,18 @@
           "type": "upload",
           "amount": 1090,
           "createdAt": "2026-12-24T10:45:06.719Z"
+        },
+        {
+          "id": "earn_recommendation_1798109170191_qblo4zcgfe",
+          "reference": "recommendation_2026-12-24_2026-12-24-product-64-107",
+          "title": "Which product would you choose?",
+          "type": "recommendation",
+          "amount": 1050,
+          "createdAt": "2026-12-24T10:46:13.128Z"
         }
       ],
-      "total": 1090,
-      "updatedAt": "2026-12-24T10:45:06.719Z"
+      "total": 2140,
+      "updatedAt": "2026-12-24T10:46:13.128Z"
     }
   }
 }
