@@ -7439,10 +7439,18 @@
           "type": "upload",
           "amount": 1090,
           "createdAt": "2026-12-24T22:01:56.010Z"
+        },
+        {
+          "id": "earn_upload_1798149719941_avyvalcncw",
+          "reference": "upload_2026-12-24_4",
+          "title": "Upload & Earn",
+          "type": "upload",
+          "amount": 1090,
+          "createdAt": "2026-12-24T22:02:02.928Z"
         }
       ],
-      "total": 89070,
-      "updatedAt": "2026-12-24T22:01:56.010Z"
+      "total": 90160,
+      "updatedAt": "2026-12-24T22:02:02.928Z"
     },
     "mt_user_1797281778994_a1a65e4a6d37": {
       "transactions": [
