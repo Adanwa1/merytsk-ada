@@ -2319,6 +2319,26 @@
       "referredBy": "jennifer",
       "createdAt": "2026-12-22T22:17:54.766Z",
       "activatedAt": "2026-12-22T22:19:01.610Z"
+    },
+    {
+      "id": "mt_user_1798108755587_9c0459e6f66e",
+      "firstName": "Victoria",
+      "lastName": "Chukwu",
+      "fullName": "Victoria Chukwu",
+      "name": "Victoria Chukwu",
+      "email": "chukwuvictoriachy@gmail.com",
+      "phone": "+23407037230133",
+      "username": "Victory",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$e2a1f2baabd781f9d0c580e3b1f4e859$ab3dafe7d5b3c7f946f55b24c91c5fcd0ee9f955737e324c97fbeb7424ac8eb7b59e15a546346b9dabcbd75b49df037317e1750e214754ce8cd42fb2845053c9",
+      "packageId": "director",
+      "activationAmount": 10500,
+      "status": "active",
+      "paymentId": "mt_1798108636273_ae84d037e5a93b23",
+      "referredBy": "coachnella",
+      "createdAt": "2026-12-24T10:37:16.273Z",
+      "activatedAt": "2026-12-24T10:39:15.587Z"
     }
   ]
 }
