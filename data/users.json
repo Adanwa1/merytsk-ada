@@ -2499,6 +2499,26 @@
       "referredBy": "anniebless",
       "createdAt": "2026-12-25T16:35:49.156Z",
       "activatedAt": "2026-12-25T16:49:29.560Z"
+    },
+    {
+      "id": "mt_user_1798218016722_902491b4ee43",
+      "firstName": "Lilian",
+      "lastName": "Vivian",
+      "fullName": "Lilian Vivian",
+      "name": "Lilian Vivian",
+      "email": "vivianigbokwe56@gmail.com",
+      "phone": "+23409041880509",
+      "username": "angel",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$27f5d26aa36c89ad1970b2ec041b1b68$64279db5ffc292b5c00bdbedf6693c23957bc71f489c0d63c605f2059d35e00f58afd60e6fc1120ad13db2f12914180a8d05996c7cb55aa96c581d840bfdcf35",
+      "packageId": "trial",
+      "activationAmount": 3500,
+      "status": "active",
+      "paymentId": "mt_1798217674292_460f101e70664700",
+      "referredBy": "anniebless",
+      "createdAt": "2026-12-25T16:54:34.292Z",
+      "activatedAt": "2026-12-25T17:00:16.722Z"
     }
   ]
 }
