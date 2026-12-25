@@ -2399,6 +2399,26 @@
       "referredBy": "anniebless",
       "createdAt": "2026-12-25T11:00:29.364Z",
       "activatedAt": "2026-12-25T11:01:44.975Z"
+    },
+    {
+      "id": "mt_user_1798198359498_6d00e9e3e926",
+      "firstName": "John",
+      "lastName": "Best",
+      "fullName": "John Best",
+      "name": "John Best",
+      "email": "isaiahblessing254@gmail.com",
+      "phone": "+23408147407246",
+      "username": "Johnbest",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$990c8ca1af5142c4e5830e49b0814550$1415e0edceb638a74f5ebdf23e73c3538c5e825af255c91f9d3ededc085f277416cc2d99b63d6b5f1dbbde927e2ee2f0af42f8857b4d25bf0b9870dbd06b1147",
+      "packageId": "trial",
+      "activationAmount": 3500,
+      "status": "active",
+      "paymentId": "mt_1798198308545_79a5338ef9428e9e",
+      "referredBy": "anniebless",
+      "createdAt": "2026-12-25T11:31:48.545Z",
+      "activatedAt": "2026-12-25T11:32:39.498Z"
     }
   ]
 }
