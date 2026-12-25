@@ -2439,6 +2439,26 @@
       "referredBy": "anniebless",
       "createdAt": "2026-12-25T11:30:19.108Z",
       "activatedAt": "2026-12-25T11:36:37.424Z"
+    },
+    {
+      "id": "mt_user_1798200924507_8b68c2798773",
+      "firstName": "Jasmine",
+      "lastName": "Natty",
+      "fullName": "Jasmine Natty",
+      "name": "Jasmine Natty",
+      "email": "edunwert@gmail.com",
+      "phone": "+23408142655101",
+      "username": "Natty12",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$cd0d06995eac12f640260e269b7debb3$a32b4f7d0c42ddf75c4d853cc658338746c0c01c35081cd0b4d9ed872f2984ed13cefc2f5ecca57a01ff4ce2c4d35d3983c5e0531460fedbb509f27ba7140cbf",
+      "packageId": "trial",
+      "activationAmount": 3500,
+      "status": "active",
+      "paymentId": "mt_1798200380894_5cf0d18b62e3f944",
+      "referredBy": "anniebless",
+      "createdAt": "2026-12-25T12:06:20.894Z",
+      "activatedAt": "2026-12-25T12:15:24.507Z"
     }
   ]
 }
