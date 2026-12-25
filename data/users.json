@@ -2579,6 +2579,26 @@
       "referredBy": "anniebless",
       "createdAt": "2026-12-25T22:13:14.947Z",
       "activatedAt": "2026-12-25T22:18:15.340Z"
+    },
+    {
+      "id": "mt_user_1798239185413_9050e8d9c0bf",
+      "firstName": "James",
+      "lastName": "Michael",
+      "fullName": "James Michael",
+      "name": "James Michael",
+      "email": "jamesmicheal014789@gmail.com",
+      "phone": "+23409028705448",
+      "username": "commander",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$11fc40ecef6efb5f8d94b5a9696fd80c$d57f6e37e0a05e424905260ac65d58b1d4baa6ccd8807a1615917ba3ec9ec59d1826dec166f08c00111c35c4b3d0b344ffcfff39c140176715f48ad6224230a5",
+      "packageId": "novice",
+      "activationAmount": 5500,
+      "status": "active",
+      "paymentId": "mt_1798239104324_d5ba9ec2738d7d54",
+      "referredBy": "cicitelle",
+      "createdAt": "2026-12-25T22:51:44.324Z",
+      "activatedAt": "2026-12-25T22:53:05.413Z"
     }
   ]
 }
