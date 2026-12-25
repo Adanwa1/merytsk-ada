@@ -18109,12 +18109,13 @@
       "bankName": "Paga",
       "feeKobo": 7000,
       "netKobo": 343000,
-      "status": "pending",
+      "status": "superseded",
       "statusTokenHash": "e314538dbee5f1f2fabd7d40fa6684ac93cfa749512509c20b8d6d22a64b1f89",
       "activation": true,
       "createdAt": "2026-12-18T12:51:50.214Z",
       "processedAt": null,
-      "activationExpiresAt": "2026-12-18T13:21:49.000Z"
+      "activationExpiresAt": "2026-12-18T13:21:49.000Z",
+      "supersededAt": "2026-12-25T11:31:48.545Z"
     },
     {
       "id": "mt_1797598544535_082edfd7d3ab1f19",
@@ -21276,6 +21277,38 @@
       "createdAt": "2026-12-25T11:30:19.108Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-25T12:00:18.000Z"
+    },
+    {
+      "id": "mt_1798198308545_79a5338ef9428e9e",
+      "reference": "mt_1798198307120_e91fbafa12",
+      "customerName": "John Best",
+      "firstName": "John",
+      "lastName": "Best",
+      "fullName": "John Best",
+      "name": "John Best",
+      "email": "isaiahblessing254@gmail.com",
+      "phone": "+23408147407246",
+      "username": "Johnbest",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$990c8ca1af5142c4e5830e49b0814550$1415e0edceb638a74f5ebdf23e73c3538c5e825af255c91f9d3ededc085f277416cc2d99b63d6b5f1dbbde927e2ee2f0af42f8857b4d25bf0b9870dbd06b1147",
+      "referredBy": "anniebless",
+      "packageId": "trial",
+      "amount": 3500,
+      "amountKobo": 350000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "0274043345",
+      "accountName": "MERRY PLC",
+      "bankName": "Paga",
+      "feeKobo": 7000,
+      "netKobo": 343000,
+      "status": "pending",
+      "statusTokenHash": "4ef975e5e37578781da99414155d17151f9a35beb74fa7229a0ef2ab22043c3b",
+      "activation": true,
+      "createdAt": "2026-12-25T11:31:48.545Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-25T12:01:48.000Z"
     }
   ]
 }
