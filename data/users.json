@@ -2339,6 +2339,26 @@
       "referredBy": "coachnella",
       "createdAt": "2026-12-24T10:37:16.273Z",
       "activatedAt": "2026-12-24T10:39:15.587Z"
+    },
+    {
+      "id": "mt_user_1798189231390_050d1189c987",
+      "firstName": "Oghenetega",
+      "lastName": "Henry",
+      "fullName": "Oghenetega Henry",
+      "name": "Oghenetega Henry",
+      "email": "hestegzy0@gmail.com",
+      "phone": "+23409074510057",
+      "username": "Hestegzy",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$69ea1f17b99923c026efb44157262f8e$6e9c4d5367cdfd0f471a047372b89416014d0d80d149f3677fb61c4bcb4041f7090a8fd50647fa7406e53dd8cc0621152c07a555f219a2e58a6c1d9281af10b4",
+      "packageId": "trial",
+      "activationAmount": 3500,
+      "status": "active",
+      "paymentId": "mt_1798189157454_5bf9602bd1c03bd6",
+      "referredBy": "anniebless",
+      "createdAt": "2026-12-25T08:59:17.454Z",
+      "activatedAt": "2026-12-25T09:00:31.390Z"
     }
   ]
 }
