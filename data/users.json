@@ -2479,6 +2479,26 @@
       "referredBy": "anniebless",
       "createdAt": "2026-12-25T12:14:24.798Z",
       "activatedAt": "2026-12-25T12:16:10.627Z"
+    },
+    {
+      "id": "mt_user_1798217369560_01bc6002a46f",
+      "firstName": "Vivian",
+      "lastName": "Oluebube",
+      "fullName": "Vivian Oluebube",
+      "name": "Vivian Oluebube",
+      "email": "ibenemeoluebube3@gmail.com",
+      "phone": "+23409167426689",
+      "username": "Okoli",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$570cafbed2635786d34794c826e12c9a$0291cf254d30486dbbf68e16b736829d6e28a3d2e63a03ec3034f828f9f5c33e80bd07374c776efadecfbadda0b9595ef69ffdbd9df586a7a0d89b3825b004db",
+      "packageId": "director",
+      "activationAmount": 10500,
+      "status": "active",
+      "paymentId": "mt_1798216549156_7bba9551f5cef7ac",
+      "referredBy": "anniebless",
+      "createdAt": "2026-12-25T16:35:49.156Z",
+      "activatedAt": "2026-12-25T16:49:29.560Z"
     }
   ]
 }
