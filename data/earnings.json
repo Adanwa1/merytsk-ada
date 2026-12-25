@@ -2003,10 +2003,18 @@
           "type": "upload",
           "amount": 1090,
           "createdAt": "2026-12-25T10:47:18.175Z"
+        },
+        {
+          "id": "earn_upload_1798164032750_avcgnql7by",
+          "reference": "upload_2026-12-25_5",
+          "title": "Upload & Earn",
+          "type": "upload",
+          "amount": 1090,
+          "createdAt": "2026-12-25T10:47:27.303Z"
         }
       ],
-      "total": 119030,
-      "updatedAt": "2026-12-25T10:47:18.175Z"
+      "total": 120120,
+      "updatedAt": "2026-12-25T10:47:27.303Z"
     },
     "mt_user_1796988740727_5b01a3705830": {
       "transactions": [
