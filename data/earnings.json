@@ -1851,10 +1851,18 @@
           "type": "upload",
           "amount": 1090,
           "createdAt": "2026-12-25T01:58:08.198Z"
+        },
+        {
+          "id": "earn_upload_1798151987715_rfysqgugli",
+          "reference": "upload_2026-12-24_4",
+          "title": "Upload & Earn",
+          "type": "upload",
+          "amount": 1090,
+          "createdAt": "2026-12-25T01:58:10.066Z"
         }
       ],
-      "total": 108290,
-      "updatedAt": "2026-12-25T01:58:08.198Z"
+      "total": 109380,
+      "updatedAt": "2026-12-25T01:58:10.066Z"
     },
     "mt_user_1796988740727_5b01a3705830": {
       "transactions": [
