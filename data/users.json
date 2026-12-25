@@ -2459,6 +2459,26 @@
       "referredBy": "anniebless",
       "createdAt": "2026-12-25T12:06:20.894Z",
       "activatedAt": "2026-12-25T12:15:24.507Z"
+    },
+    {
+      "id": "mt_user_1798200970627_95893ee793cd",
+      "firstName": "Gloria",
+      "lastName": "Gift",
+      "fullName": "Gloria Gift",
+      "name": "Gloria Gift",
+      "email": "samuelhappy720@gmail.com",
+      "phone": "+23407059630676",
+      "username": "Gift",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$579ed2f70f6206d3e124e99bb34a7aa6$dbf432083902765e3b8ade574f6d1216238c0faf9b603e28d612f810b4485a470b6c2c40c3534b2aa1e08957a261490a2f9c07d81bb4ccea4ab135a15bde381f",
+      "packageId": "novice",
+      "activationAmount": 5500,
+      "status": "active",
+      "paymentId": "mt_1798200864798_5125946a6f87e7f1",
+      "referredBy": "anniebless",
+      "createdAt": "2026-12-25T12:14:24.798Z",
+      "activatedAt": "2026-12-25T12:16:10.627Z"
     }
   ]
 }
