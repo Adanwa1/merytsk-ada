@@ -3557,12 +3557,13 @@
       "bankName": "Paga",
       "feeKobo": 7000,
       "netKobo": 343000,
-      "status": "pending",
+      "status": "superseded",
       "statusTokenHash": "0f99be2dc42313f7cfa9570aeb5eec9832bccc05c59ed7e51f748a5628419ed6",
       "activation": true,
       "createdAt": "2026-12-11T17:27:58.593Z",
       "processedAt": null,
-      "activationExpiresAt": "2026-12-11T17:57:58.000Z"
+      "activationExpiresAt": "2026-12-11T17:57:58.000Z",
+      "supersededAt": "2026-12-25T08:59:17.454Z"
     },
     {
       "id": "mt_1797010136674_eff5017d1b261a06",
@@ -20971,6 +20972,38 @@
       "createdAt": "2026-12-24T19:47:48.890Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-24T20:17:48.000Z"
+    },
+    {
+      "id": "mt_1798189157454_5bf9602bd1c03bd6",
+      "reference": "mt_1798189156035_c5d056dd57",
+      "customerName": "Oghenetega Henry",
+      "firstName": "Oghenetega",
+      "lastName": "Henry",
+      "fullName": "Oghenetega Henry",
+      "name": "Oghenetega Henry",
+      "email": "hestegzy0@gmail.com",
+      "phone": "+23409074510057",
+      "username": "Hestegzy",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$69ea1f17b99923c026efb44157262f8e$6e9c4d5367cdfd0f471a047372b89416014d0d80d149f3677fb61c4bcb4041f7090a8fd50647fa7406e53dd8cc0621152c07a555f219a2e58a6c1d9281af10b4",
+      "referredBy": "anniebless",
+      "packageId": "trial",
+      "amount": 3500,
+      "amountKobo": 350000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "1741247686",
+      "accountName": "MERRY PLC",
+      "bankName": "Paga",
+      "feeKobo": 7000,
+      "netKobo": 343000,
+      "status": "pending",
+      "statusTokenHash": "d2dadd4c7d1651b8e020f19cbc60a9867a560eaa56b3f4d53d3798a228bf09bc",
+      "activation": true,
+      "createdAt": "2026-12-25T08:59:17.454Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-25T09:29:17.000Z"
     }
   ]
 }
