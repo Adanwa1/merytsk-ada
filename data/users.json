@@ -2519,6 +2519,26 @@
       "referredBy": "anniebless",
       "createdAt": "2026-12-25T16:54:34.292Z",
       "activatedAt": "2026-12-25T17:00:16.722Z"
+    },
+    {
+      "id": "mt_user_1798235346965_a90f50915b13",
+      "firstName": "Ann",
+      "lastName": "Wealth",
+      "fullName": "Ann Wealth",
+      "name": "Ann Wealth",
+      "email": "wealthann624@gmail.com",
+      "phone": "+23408047171035",
+      "username": "wealth",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$2b4ef4ff21cef4abacf48722e63668da$d62c28536ee8e517d0614a4e189ef27222608d9c80453aa493039419bb58a1001b8ebedfefc124c7f5afe49889f8cbdcad6ffdea0b9090a34c26f8a4c1ad155e",
+      "packageId": "novice",
+      "activationAmount": 5500,
+      "status": "active",
+      "paymentId": "mt_1798234351055_22df3471f1a7d457",
+      "referredBy": "anniebless",
+      "createdAt": "2026-12-25T21:32:31.055Z",
+      "activatedAt": "2026-12-25T21:49:06.965Z"
     }
   ]
 }
