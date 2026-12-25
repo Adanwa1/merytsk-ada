@@ -2559,6 +2559,26 @@
       "referredBy": "anniebless",
       "createdAt": "2026-12-25T21:52:22.975Z",
       "activatedAt": "2026-12-25T21:59:14.435Z"
+    },
+    {
+      "id": "mt_user_1798237095340_a448de4c089d",
+      "firstName": "Raheem",
+      "lastName": "Elizabeth",
+      "fullName": "Raheem Elizabeth",
+      "name": "Raheem Elizabeth",
+      "email": "elzabeth379@gmail.com",
+      "phone": "+23409061250428",
+      "username": "Lizzy",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$6f945cde19cd42f7758bd3c842a789f4$5c76fe4fd9189b1ae9cbe7a085773f2ea6ce76a7a6463824905f77b4466b17890b9c881c90ef93f3f3a707fa13e9733536b836de9cbfb7b3760bd807ba958da9",
+      "packageId": "novice",
+      "activationAmount": 5500,
+      "status": "active",
+      "paymentId": "mt_1798236794947_4505df7d6de14e33",
+      "referredBy": "anniebless",
+      "createdAt": "2026-12-25T22:13:14.947Z",
+      "activatedAt": "2026-12-25T22:18:15.340Z"
     }
   ]
 }
