@@ -2419,6 +2419,26 @@
       "referredBy": "anniebless",
       "createdAt": "2026-12-25T11:31:48.545Z",
       "activatedAt": "2026-12-25T11:32:39.498Z"
+    },
+    {
+      "id": "mt_user_1798198597424_b1b61f1a6c5f",
+      "firstName": "Taiwo",
+      "lastName": "Tosin",
+      "fullName": "Taiwo Tosin",
+      "name": "Taiwo Tosin",
+      "email": "taiwotosin@gmail.com",
+      "phone": "+23408052134535",
+      "username": "Taiwotos12",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$6ad759385e99c6296e497cbe1b025780$bea534967b28e84e5a20b1b6d3ab3926b2efc2e941f4bd7713aeea3af9f30953dc27a8e150ee76b83ad3985b8be637a2d748b930709a4e1a6eb3c33d282d9892",
+      "packageId": "creator",
+      "activationAmount": 20500,
+      "status": "active",
+      "paymentId": "mt_1798198219108_507be5ecd4fa1f21",
+      "referredBy": "anniebless",
+      "createdAt": "2026-12-25T11:30:19.108Z",
+      "activatedAt": "2026-12-25T11:36:37.424Z"
     }
   ]
 }
