@@ -19539,12 +19539,13 @@
       "bankName": "Paga",
       "feeKobo": 40000,
       "netKobo": 2010000,
-      "status": "pending",
+      "status": "superseded",
       "statusTokenHash": "1b709c6aa5a44cb53f1350b05f771669775e3b9f0ebd5f443026f1816179c0e6",
       "activation": true,
       "createdAt": "2026-12-19T13:56:40.265Z",
       "processedAt": null,
-      "activationExpiresAt": "2026-12-19T14:26:40.000Z"
+      "activationExpiresAt": "2026-12-19T14:26:40.000Z",
+      "supersededAt": "2026-12-25T23:45:57.301Z"
     },
     {
       "id": "mt_1797688677006_3b91b65f1d86d4bb",
@@ -22105,6 +22106,38 @@
       "createdAt": "2026-12-25T22:56:58.700Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-25T23:26:58.000Z"
+    },
+    {
+      "id": "mt_1798242357301_6a40168cecfa93ee",
+      "reference": "mt_1798242355858_d92e1015a1",
+      "customerName": "Victoria orji",
+      "firstName": "Victoria",
+      "lastName": "orji",
+      "fullName": "Victoria orji",
+      "name": "Victoria orji",
+      "email": "orjivictoriaify@gmail.com",
+      "phone": "+23408032075333",
+      "username": "Vikybest",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$a1d0c0f68355b289ead1481b31b93276$eeb03d29345506bd22a5f21b3e7ab937f77538b3c9ab8db92e44596a1954ccb0ad05ec73fa4027662973adc66aef889dbd8d07e926e330f39fa67f4cac07c5b1",
+      "referredBy": "anniebless",
+      "packageId": "trial",
+      "amount": 3500,
+      "amountKobo": 350000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "1109488883",
+      "accountName": "MERRY PLC",
+      "bankName": "Paga",
+      "feeKobo": 7000,
+      "netKobo": 343000,
+      "status": "pending",
+      "statusTokenHash": "730122c3b6cd7ac6afdde0b4f09d5a887230cf16bd0c149e59819c9aa752d355",
+      "activation": true,
+      "createdAt": "2026-12-25T23:45:57.301Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-26T00:15:57.000Z"
     }
   ]
 }
