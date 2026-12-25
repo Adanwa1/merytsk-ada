@@ -2359,6 +2359,26 @@
       "referredBy": "anniebless",
       "createdAt": "2026-12-25T08:59:17.454Z",
       "activatedAt": "2026-12-25T09:00:31.390Z"
+    },
+    {
+      "id": "mt_user_1798195022353_28a335375849",
+      "firstName": "Anthonia",
+      "lastName": "Anthony",
+      "fullName": "Anthonia Anthony",
+      "name": "Anthonia Anthony",
+      "email": "anthonia224anto@gmail.com",
+      "phone": "+23407047988784",
+      "username": "anthonia27",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$9c41ab2047bba30eb12d2c27b8566fb4$f7baf5c64e3f2234b57e57a8b5da8e9469935bedaa9d1aece4199e8a465a79f681d32f3c518ea8c1314922d97cff8f128a9aac836ee8d1c5104f69761dfb3f1e",
+      "packageId": "trial",
+      "activationAmount": 3500,
+      "status": "active",
+      "paymentId": "mt_1798194850651_3bcd62a6b9c2c6bc",
+      "referredBy": "anniebless",
+      "createdAt": "2026-12-25T10:34:10.651Z",
+      "activatedAt": "2026-12-25T10:37:02.353Z"
     }
   ]
 }
