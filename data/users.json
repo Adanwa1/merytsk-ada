@@ -2539,6 +2539,26 @@
       "referredBy": "anniebless",
       "createdAt": "2026-12-25T21:32:31.055Z",
       "activatedAt": "2026-12-25T21:49:06.965Z"
+    },
+    {
+      "id": "mt_user_1798235954435_f049de988924",
+      "firstName": "okebaram",
+      "lastName": "Charles",
+      "fullName": "okebaram Charles",
+      "name": "okebaram Charles",
+      "email": "chikwadookebaram36@gmail.com",
+      "phone": "+23407037153424",
+      "username": "Charlesp",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$66d7d61f71088a0176a40ee36b5fef40$4819297cde5ee7865cb6da0cb175e56378e80d5c8647928b5733f119115677c45e71dddbad4194d867d8e5451ec90eaac6a16a7687422254f0827ddf181df5d3",
+      "packageId": "trial",
+      "activationAmount": 3500,
+      "status": "active",
+      "paymentId": "mt_1798235542975_7bc5643821a88c85",
+      "referredBy": "anniebless",
+      "createdAt": "2026-12-25T21:52:22.975Z",
+      "activatedAt": "2026-12-25T21:59:14.435Z"
     }
   ]
 }
