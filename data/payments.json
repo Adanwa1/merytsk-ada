@@ -16794,12 +16794,13 @@
       "bankName": "Paga",
       "feeKobo": 40000,
       "netKobo": 1010000,
-      "status": "pending",
+      "status": "superseded",
       "statusTokenHash": "0f06391d8c85b6ea254fdb8874b54d2c65ac76ac2f7037f49d662a6bc1ac0d1b",
       "activation": true,
       "createdAt": "2026-12-17T20:45:38.616Z",
       "processedAt": null,
-      "activationExpiresAt": "2026-12-17T21:15:38.000Z"
+      "activationExpiresAt": "2026-12-17T21:15:38.000Z",
+      "supersededAt": "2026-12-25T20:42:27.653Z"
     },
     {
       "id": "mt_1797540359790_e2cd7a27803a3753",
@@ -21628,6 +21629,38 @@
       "webhookMode": "live",
       "webhookAmountKobo": 350000,
       "webhookCurrency": "NGN"
+    },
+    {
+      "id": "mt_1798231347653_355f12d6148c41c5",
+      "reference": "mt_1798231346413_13e986545e",
+      "customerName": "Augustine Kenny",
+      "firstName": "Augustine",
+      "lastName": "Kenny",
+      "fullName": "Augustine Kenny",
+      "name": "Augustine Kenny",
+      "email": "augustinekenny190@gmail.com",
+      "phone": "+23409067885496",
+      "username": "Kenny12",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$035cb2cf6aac484dfe2a82192a45e269$c914ae2833c292fbbe24100b6ab5d9a3ee9a0f26ef6184fff19637970d8e5939f63b391ab35a95f0dd93a199afa412f49f44b65973cbeaf0a9325454ee2b81c9",
+      "referredBy": "anniebless",
+      "packageId": "trial",
+      "amount": 3500,
+      "amountKobo": 350000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "2632422254",
+      "accountName": "MERRY PLC",
+      "bankName": "Paga",
+      "feeKobo": 7000,
+      "netKobo": 343000,
+      "status": "pending",
+      "statusTokenHash": "c5e129fc874cc7981c59220bbb5a782b8272f0675a4715a0b810d81689258907",
+      "activation": true,
+      "createdAt": "2026-12-25T20:42:27.653Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-25T21:12:27.000Z"
     }
   ]
 }
