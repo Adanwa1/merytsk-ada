@@ -2379,6 +2379,26 @@
       "referredBy": "anniebless",
       "createdAt": "2026-12-25T10:34:10.651Z",
       "activatedAt": "2026-12-25T10:37:02.353Z"
+    },
+    {
+      "id": "mt_user_1798196504975_0d749e4f7854",
+      "firstName": "omere",
+      "lastName": "david",
+      "fullName": "omere david",
+      "name": "omere david",
+      "email": "omerejichidi31@gmail.com",
+      "phone": "+23409164631465",
+      "username": "david",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$0e1cc9bb02b58c90076c067d03e224ce$a8cde49bdb2648597223a8ac1a17e4d3183286fc2d58d58e9e681d83025d54ffab78d2fdb40ca1465f65c192f9b01a1b528548dd560c20e7fd37133963afe617",
+      "packageId": "trial",
+      "activationAmount": 3500,
+      "status": "active",
+      "paymentId": "mt_1798196429364_357e0cec542c2598",
+      "referredBy": "anniebless",
+      "createdAt": "2026-12-25T11:00:29.364Z",
+      "activatedAt": "2026-12-25T11:01:44.975Z"
     }
   ]
 }
