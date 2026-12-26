@@ -2659,6 +2659,26 @@
       "referredBy": "anniebless",
       "createdAt": "2026-12-26T21:51:04.668Z",
       "activatedAt": "2026-12-26T21:53:14.348Z"
+    },
+    {
+      "id": "mt_user_1798324929705_2e3de55b2b55",
+      "firstName": "Ejioke",
+      "lastName": "Sophia",
+      "fullName": "Ejioke Sophia",
+      "name": "Ejioke Sophia",
+      "email": "ejiokesophia300@gmail.com",
+      "phone": "+23408162812502",
+      "username": "Bigsoso",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$45bfd9baf86e43c4da556d90eac1b8d7$f73c97f296eb2ebedcd571de1525c42c8bf033e128e3383835dc26552e975ac5ea2d6a48540b30b861b53b101fa9dc91d8f0a8a739c6e9a71f598044998e3e54",
+      "packageId": "novice",
+      "activationAmount": 5500,
+      "status": "active",
+      "paymentId": "mt_1798323181157_43ec4b55b4d5c8cb",
+      "referredBy": "anniebless",
+      "createdAt": "2026-12-26T22:13:01.157Z",
+      "activatedAt": "2026-12-26T22:42:09.705Z"
     }
   ]
 }
