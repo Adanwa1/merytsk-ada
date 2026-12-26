@@ -2639,6 +2639,26 @@
       "referredBy": "coachnella",
       "createdAt": "2026-12-26T17:32:25.396Z",
       "activatedAt": "2026-12-26T17:33:38.152Z"
+    },
+    {
+      "id": "mt_user_1798321994348_6f5df6c2457a",
+      "firstName": "Owoidoho",
+      "lastName": "Abraham",
+      "fullName": "Owoidoho Abraham",
+      "name": "Owoidoho Abraham",
+      "email": "royaljay653@gmail.com",
+      "phone": "+23409050304835",
+      "username": "usinxgk",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$305aa410f5b5fb7f66de4389d6477cd2$a8865aa0027447e8a7a57a59e3996ece0dae4211148b662a6280676f3bdec8a83b37ccef1bf4253fdbc9da6dc3dd591cdc352e4cf245d07032b16b3795ec2544",
+      "packageId": "creator",
+      "activationAmount": 20500,
+      "status": "active",
+      "paymentId": "mt_1798321864668_63949760e8b63a73",
+      "referredBy": "anniebless",
+      "createdAt": "2026-12-26T21:51:04.668Z",
+      "activatedAt": "2026-12-26T21:53:14.348Z"
     }
   ]
 }
