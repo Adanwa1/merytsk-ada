@@ -2619,6 +2619,26 @@
       "referredBy": "anniebless",
       "createdAt": "2026-12-26T17:21:22.302Z",
       "activatedAt": "2026-12-26T17:24:37.857Z"
+    },
+    {
+      "id": "mt_user_1798306418152_78093e37f94c",
+      "firstName": "Mary",
+      "lastName": "Ebi",
+      "fullName": "Mary Ebi",
+      "name": "Mary Ebi",
+      "email": "ebimarytitilope@gmail.com",
+      "phone": "+23408028264321",
+      "username": "Ebony",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$cf70f21c260d60253230dbf40025084f$5342aa3c8369d3c798cbc9017983d5d1f347babd1f55a4d1d2123a6a9f9435485a9b514253331488a936907a4354c5ef7cd836ca9148095044073e74bd1e0bff",
+      "packageId": "director",
+      "activationAmount": 10500,
+      "status": "active",
+      "paymentId": "mt_1798306345396_f840e114810fb83c",
+      "referredBy": "coachnella",
+      "createdAt": "2026-12-26T17:32:25.396Z",
+      "activatedAt": "2026-12-26T17:33:38.152Z"
     }
   ]
 }
