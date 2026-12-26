@@ -17123,10 +17123,18 @@
           "type": "recommendation",
           "amount": 1050,
           "createdAt": "2026-12-26T17:38:26.692Z"
+        },
+        {
+          "id": "earn_recommendation_1798306734967_18bhxbkv0x",
+          "reference": "recommendation_2026-12-26_2026-12-26-product-168-34",
+          "title": "Which product would you choose?",
+          "type": "recommendation",
+          "amount": 1050,
+          "createdAt": "2026-12-26T17:38:57.707Z"
         }
       ],
-      "total": 1050,
-      "updatedAt": "2026-12-26T17:38:26.692Z"
+      "total": 2100,
+      "updatedAt": "2026-12-26T17:38:57.707Z"
     }
   }
 }
