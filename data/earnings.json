@@ -16951,10 +16951,18 @@
           "type": "upload",
           "amount": 1090,
           "createdAt": "2026-12-26T10:39:32.330Z"
+        },
+        {
+          "id": "earn_upload_1798281589620_cjr8d056kz",
+          "reference": "upload_2026-12-26_2",
+          "title": "Upload & Earn",
+          "type": "upload",
+          "amount": 1090,
+          "createdAt": "2026-12-26T10:39:51.819Z"
         }
       ],
-      "total": 1090,
-      "updatedAt": "2026-12-26T10:39:32.330Z"
+      "total": 2180,
+      "updatedAt": "2026-12-26T10:39:51.819Z"
     }
   }
 }
