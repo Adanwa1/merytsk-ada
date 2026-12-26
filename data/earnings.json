@@ -17353,10 +17353,18 @@
           "type": "recommendation",
           "amount": 1050,
           "createdAt": "2026-12-26T21:54:55.741Z"
+        },
+        {
+          "id": "earn_recommendation_1798322100546_gtefrakstt",
+          "reference": "recommendation_2026-12-26_2026-12-26-product-117-161",
+          "title": "Which product would you choose?",
+          "type": "recommendation",
+          "amount": 1050,
+          "createdAt": "2026-12-26T21:55:01.223Z"
         }
       ],
-      "total": 2100,
-      "updatedAt": "2026-12-26T21:54:55.741Z"
+      "total": 3150,
+      "updatedAt": "2026-12-26T21:55:01.223Z"
     }
   }
 }
