@@ -9259,10 +9259,18 @@
           "type": "recommendation",
           "amount": 1050,
           "createdAt": "2026-12-25T10:36:17.218Z"
+        },
+        {
+          "id": "earn_upload_1798272861138_girivmjrpk",
+          "reference": "upload_2026-12-26_1",
+          "title": "Upload & Earn",
+          "type": "upload",
+          "amount": 1090,
+          "createdAt": "2026-12-26T08:14:22.033Z"
         }
       ],
-      "total": 27980,
-      "updatedAt": "2026-12-25T10:36:17.218Z"
+      "total": 29070,
+      "updatedAt": "2026-12-26T08:14:22.033Z"
     },
     "mt_user_1797357192162_1b67501eb548": {
       "transactions": [
