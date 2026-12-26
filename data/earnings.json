@@ -16959,10 +16959,18 @@
           "type": "upload",
           "amount": 1090,
           "createdAt": "2026-12-26T10:39:51.819Z"
+        },
+        {
+          "id": "earn_recommendation_1798281604772_rxjrj5niix",
+          "reference": "recommendation_2026-12-26_2026-12-26-product-65-122",
+          "title": "Which product would you choose?",
+          "type": "recommendation",
+          "amount": 1050,
+          "createdAt": "2026-12-26T10:40:06.761Z"
         }
       ],
-      "total": 2180,
-      "updatedAt": "2026-12-26T10:39:51.819Z"
+      "total": 3230,
+      "updatedAt": "2026-12-26T10:40:06.761Z"
     }
   }
 }
