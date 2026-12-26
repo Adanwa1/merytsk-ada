@@ -2599,6 +2599,26 @@
       "referredBy": "cicitelle",
       "createdAt": "2026-12-25T22:51:44.324Z",
       "activatedAt": "2026-12-25T22:53:05.413Z"
+    },
+    {
+      "id": "mt_user_1798305877857_6f8d5ac5cdeb",
+      "firstName": "okwuegbu",
+      "lastName": "Clara",
+      "fullName": "okwuegbu Clara",
+      "name": "okwuegbu Clara",
+      "email": "claraokwuegbu0@gmail.com",
+      "phone": "+23407076065643",
+      "username": "maris",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$360c91262f453dc29d2ffd60f3114ab2$22a7273bb7ff76b3e0c317a1bb4a31f9e688d273abec08fda51c360dcc2af9ffdb4dc90154321db961d3ed78ff57126e54141d6278f2e0f6a1fa83b450632f9f",
+      "packageId": "novice",
+      "activationAmount": 5500,
+      "status": "active",
+      "paymentId": "mt_1798305682302_6092e2003a9ade5d",
+      "referredBy": "anniebless",
+      "createdAt": "2026-12-26T17:21:22.302Z",
+      "activatedAt": "2026-12-26T17:24:37.857Z"
     }
   ]
 }
