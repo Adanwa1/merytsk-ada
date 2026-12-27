@@ -2759,6 +2759,26 @@
       "referredBy": "anniebless",
       "createdAt": "2026-12-27T16:55:19.767Z",
       "activatedAt": "2026-12-27T16:57:10.327Z"
+    },
+    {
+      "id": "mt_user_1798393947125_12862c2d9af3",
+      "firstName": "odiri",
+      "lastName": "Mabel",
+      "fullName": "odiri Mabel",
+      "name": "odiri Mabel",
+      "email": "odirimabel@gmail.com",
+      "phone": "+23408132487767",
+      "username": "odiri",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$6026d94a2848cf752790e1e997fe06ed$c4a26a95297a06d903500c119375f5bcd68caf118b190722fd3cd2bf335b6022ef87159197fe70f453d3d6ee85037dd8a6ff01000e46b864c30603719c119e64",
+      "packageId": "creator",
+      "activationAmount": 20500,
+      "status": "active",
+      "paymentId": "mt_1798393764864_5aa99f8797af7cbc",
+      "referredBy": "anniebless",
+      "createdAt": "2026-12-27T17:49:24.865Z",
+      "activatedAt": "2026-12-27T17:52:27.125Z"
     }
   ]
 }
