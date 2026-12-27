@@ -18087,10 +18087,18 @@
           "type": "recommendation",
           "amount": 1050,
           "createdAt": "2026-12-27T21:13:34.871Z"
+        },
+        {
+          "id": "earn_upload_1798406059089_66ws9kv3ds",
+          "reference": "upload_2026-12-27_1",
+          "title": "Upload & Earn",
+          "type": "upload",
+          "amount": 1090,
+          "createdAt": "2026-12-27T21:14:21.159Z"
         }
       ],
-      "total": 1050,
-      "updatedAt": "2026-12-27T21:13:34.871Z"
+      "total": 2140,
+      "updatedAt": "2026-12-27T21:14:21.159Z"
     }
   }
 }
