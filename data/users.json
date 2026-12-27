@@ -2739,6 +2739,26 @@
       "referredBy": "anniebless",
       "createdAt": "2026-12-27T13:16:50.449Z",
       "activatedAt": "2026-12-27T13:20:49.767Z"
+    },
+    {
+      "id": "mt_user_1798390630327_45cbd4e1ea9f",
+      "firstName": "Nenuwa",
+      "lastName": "Oluwatosin",
+      "fullName": "Nenuwa Oluwatosin",
+      "name": "Nenuwa Oluwatosin",
+      "email": "nenuwaifeoluwatosin@gmail.com",
+      "phone": "+23408137058086",
+      "username": "Akinwu1",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$ecc256bbfc290c8c2a4fbe311a56aa22$f9c822c8d335d34b560fdffaedfba7efd471a4a528695d8336dc00efe82daf9c9d3434d723f123684c28341d16fec51ef1d4231e567ef6c9ef5f1a2629218f98",
+      "packageId": "trial",
+      "activationAmount": 3500,
+      "status": "active",
+      "paymentId": "mt_1798390519767_9d559561e3eb1d11",
+      "referredBy": "anniebless",
+      "createdAt": "2026-12-27T16:55:19.767Z",
+      "activatedAt": "2026-12-27T16:57:10.327Z"
     }
   ]
 }
