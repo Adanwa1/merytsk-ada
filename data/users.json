@@ -2799,6 +2799,26 @@
       "referredBy": "anniebless",
       "createdAt": "2026-12-27T18:10:27.710Z",
       "activatedAt": "2026-12-27T18:13:06.559Z"
+    },
+    {
+      "id": "mt_user_1798405941793_05a6d124ef25",
+      "firstName": "Hayatu",
+      "lastName": "Lawal",
+      "fullName": "Hayatu Lawal",
+      "name": "Hayatu Lawal",
+      "email": "lawalhayatu635@gmail.com",
+      "phone": "+23408154697675",
+      "username": "hayatu",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$a1f8411a22aaf831c3cd9c3ecfdfba36$ceb00f7d14eaf49973d4ec4be53b248d9659e5842acadb792b0b4e7a0c037c64b4d1426291d009e163233ead0fa5efc93f33dd2d9ba4451c93b58a4b3c4023e8",
+      "packageId": "novice",
+      "activationAmount": 5500,
+      "status": "active",
+      "paymentId": "mt_1798405733693_e302bdb76bcc16b2",
+      "referredBy": "anniebless",
+      "createdAt": "2026-12-27T21:08:53.693Z",
+      "activatedAt": "2026-12-27T21:12:21.793Z"
     }
   ]
 }
