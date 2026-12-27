@@ -18207,10 +18207,18 @@
           "type": "upload",
           "amount": 1090,
           "createdAt": "2026-12-27T21:14:33.676Z"
+        },
+        {
+          "id": "earn_upload_1798414135726_daojah20fz",
+          "reference": "upload_2026-12-28_1",
+          "title": "Upload & Earn",
+          "type": "upload",
+          "amount": 1090,
+          "createdAt": "2026-12-27T23:28:57.856Z"
         }
       ],
-      "total": 3230,
-      "updatedAt": "2026-12-27T21:14:33.676Z"
+      "total": 4320,
+      "updatedAt": "2026-12-27T23:28:57.856Z"
     }
   }
 }
