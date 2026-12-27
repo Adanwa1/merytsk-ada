@@ -2679,6 +2679,26 @@
       "referredBy": "anniebless",
       "createdAt": "2026-12-26T22:13:01.157Z",
       "activatedAt": "2026-12-26T22:42:09.705Z"
+    },
+    {
+      "id": "mt_user_1798359112181_529bfb01accc",
+      "firstName": "Keji",
+      "lastName": "Olajuwon",
+      "fullName": "Keji Olajuwon",
+      "name": "Keji Olajuwon",
+      "email": "timothyolajuwon68@gmail.com",
+      "phone": "+23409053233297",
+      "username": "keji",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$79f13d0ea99dbf1a68f6c7f51b10253e$18a55bea6a29a9af6501dd2703be291590e19e70d2a7d477b6c517104974d0a9f138e729454a2c833c29eccbfa9391f64253a65d7b20fd75cc73d42f5c151cb2",
+      "packageId": "trial",
+      "activationAmount": 3500,
+      "status": "active",
+      "paymentId": "mt_1798359007455_01e83bcacb7f7432",
+      "referredBy": "anniebless",
+      "createdAt": "2026-12-27T08:10:07.455Z",
+      "activatedAt": "2026-12-27T08:11:52.181Z"
     }
   ]
 }
