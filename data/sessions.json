@@ -2616,5 +2616,12 @@
     "createdAt": "2026-12-27T18:26:37.442Z",
     "expiresAt": "2027-01-26T18:26:37.442Z",
     "active": true
+  },
+  {
+    "tokenHash": "c0cee1b458ac71abe2fc23cafc03ce41b3dd81ede189f0f2f662441b664c7424",
+    "userId": "mt_user_1797450500288_a357bd358546",
+    "createdAt": "2026-12-27T20:06:03.194Z",
+    "expiresAt": "2027-01-26T20:06:03.193Z",
+    "active": true
   }
 ]
