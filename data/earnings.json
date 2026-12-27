@@ -9121,10 +9121,18 @@
           "type": "upload",
           "amount": 1090,
           "createdAt": "2026-12-27T23:35:37.554Z"
+        },
+        {
+          "id": "earn_upload_1798414547816_olpjaqriac",
+          "reference": "upload_2026-12-28_5",
+          "title": "Upload & Earn",
+          "type": "upload",
+          "amount": 1090,
+          "createdAt": "2026-12-27T23:35:49.115Z"
         }
       ],
-      "total": 103650,
-      "updatedAt": "2026-12-27T23:35:37.554Z"
+      "total": 104740,
+      "updatedAt": "2026-12-27T23:35:49.115Z"
     },
     "mt_user_1797294942449_0b885cafabaa": {
       "transactions": [
