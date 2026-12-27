@@ -2699,6 +2699,26 @@
       "referredBy": "anniebless",
       "createdAt": "2026-12-27T08:10:07.455Z",
       "activatedAt": "2026-12-27T08:11:52.181Z"
+    },
+    {
+      "id": "mt_user_1798360890912_d44019588a3d",
+      "firstName": "Lydia",
+      "lastName": "Aigboboh",
+      "fullName": "Lydia Aigboboh",
+      "name": "Lydia Aigboboh",
+      "email": "aigbobohlydia1@gmail.com",
+      "phone": "+23408039291476",
+      "username": "Lydia123",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$e00516622d49e3a8dd8b82a944621f1b$d81c06c0d4c50c20530020bb1cbe2d67ee74e2a6d680c79261f02d885e511811dd727e01d68232034ba727d5bbb9db1bdaeb89440e3942f109f8517af0d777a3",
+      "packageId": "trial",
+      "activationAmount": 3500,
+      "status": "active",
+      "paymentId": "mt_1798360787310_bea46343971bf103",
+      "referredBy": "coachnella",
+      "createdAt": "2026-12-27T08:39:47.310Z",
+      "activatedAt": "2026-12-27T08:41:30.912Z"
     }
   ]
 }
