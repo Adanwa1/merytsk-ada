@@ -2819,6 +2819,26 @@
       "referredBy": "anniebless",
       "createdAt": "2026-12-27T21:08:53.693Z",
       "activatedAt": "2026-12-27T21:12:21.793Z"
+    },
+    {
+      "id": "mt_user_1798407664166_f67f9fe4671f",
+      "firstName": "Medunoye",
+      "lastName": "Thank God ojo",
+      "fullName": "Medunoye Thank God ojo",
+      "name": "Medunoye Thank God ojo",
+      "email": "medunoyethankgod@gmail.com",
+      "phone": "+23408152837881",
+      "username": "medunoye",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$fd77aeea068da80990005f5ffdc729d8$27facb3a2dd75bd178498727653995ec8725485906a61df7aa77569231e326f8e006b94d0f39c1de6129a9d15393e93dc087325dd053b996d3ee808943876f49",
+      "packageId": "trial",
+      "activationAmount": 3500,
+      "status": "active",
+      "paymentId": "mt_1798407539404_309c4117d4050c49",
+      "referredBy": "anniebless",
+      "createdAt": "2026-12-27T21:38:59.404Z",
+      "activatedAt": "2026-12-27T21:41:04.166Z"
     }
   ]
 }
