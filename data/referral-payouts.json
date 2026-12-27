@@ -191,6 +191,19 @@
       "accountName": "Ibhariale Anita happiness",
       "status": "Pending",
       "createdAt": "2026-12-26T17:01:10.558Z"
+    },
+    {
+      "id": "MTP_1798355003082_9f3ee8a6",
+      "email": "coachcicidigitelle19@gmail.com",
+      "username": "Cicitelle",
+      "fullName": "CoachCici Digitelle",
+      "profileImage": "",
+      "amount": 3575,
+      "bank": "Guaranty Trust Bank",
+      "accountNumber": "0238297174",
+      "accountName": "Cindymarvis Chinonye Okafor",
+      "status": "Pending",
+      "createdAt": "2026-12-27T07:03:23.082Z"
     }
   ]
 }
