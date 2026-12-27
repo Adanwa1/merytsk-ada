@@ -23171,12 +23171,13 @@
       "bankName": "Paga",
       "feeKobo": 40000,
       "netKobo": 2010000,
-      "status": "pending",
+      "status": "superseded",
       "statusTokenHash": "901b7dce01cb12b2d641939236d3b4a4e9eb8839a47a324bb75896ddc2968eba",
       "activation": true,
       "createdAt": "2026-12-26T21:45:29.756Z",
       "processedAt": null,
-      "activationExpiresAt": "2026-12-26T22:15:29.000Z"
+      "activationExpiresAt": "2026-12-26T22:15:29.000Z",
+      "supersededAt": "2026-12-27T08:39:47.310Z"
     },
     {
       "id": "mt_1798321864668_63949760e8b63a73",
@@ -23608,6 +23609,38 @@
       "webhookMode": "live",
       "webhookAmountKobo": 350000,
       "webhookCurrency": "NGN"
+    },
+    {
+      "id": "mt_1798360787310_bea46343971bf103",
+      "reference": "mt_1798360785854_277be3643b",
+      "customerName": "Lydia Aigboboh",
+      "firstName": "Lydia",
+      "lastName": "Aigboboh",
+      "fullName": "Lydia Aigboboh",
+      "name": "Lydia Aigboboh",
+      "email": "aigbobohlydia1@gmail.com",
+      "phone": "+23408039291476",
+      "username": "Lydia123",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$e00516622d49e3a8dd8b82a944621f1b$d81c06c0d4c50c20530020bb1cbe2d67ee74e2a6d680c79261f02d885e511811dd727e01d68232034ba727d5bbb9db1bdaeb89440e3942f109f8517af0d777a3",
+      "referredBy": "coachnella",
+      "packageId": "trial",
+      "amount": 3500,
+      "amountKobo": 350000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "3071202041",
+      "accountName": "MERRY PLC",
+      "bankName": "Paga",
+      "feeKobo": 7000,
+      "netKobo": 343000,
+      "status": "pending",
+      "statusTokenHash": "ad31bb64a4aeb6e0b79236444ffbf5a66fc23b8aa1e777e2ae179ace3569810f",
+      "activation": true,
+      "createdAt": "2026-12-27T08:39:47.310Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-27T09:09:47.000Z"
     }
   ]
 }
