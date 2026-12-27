@@ -17931,10 +17931,18 @@
           "type": "upload",
           "amount": 1090,
           "createdAt": "2026-12-27T16:08:08.922Z"
+        },
+        {
+          "id": "earn_recommendation_1798387716842_oltc64aa2c",
+          "reference": "recommendation_2026-12-27_2026-12-27-product-56-149",
+          "title": "Which product would you choose?",
+          "type": "recommendation",
+          "amount": 1050,
+          "createdAt": "2026-12-27T16:08:39.694Z"
         }
       ],
-      "total": 2180,
-      "updatedAt": "2026-12-27T16:08:08.922Z"
+      "total": 3230,
+      "updatedAt": "2026-12-27T16:08:39.694Z"
     }
   }
 }
