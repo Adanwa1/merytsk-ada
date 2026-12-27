@@ -2719,6 +2719,26 @@
       "referredBy": "coachnella",
       "createdAt": "2026-12-27T08:39:47.310Z",
       "activatedAt": "2026-12-27T08:41:30.912Z"
+    },
+    {
+      "id": "mt_user_1798377649767_da118d2f303a",
+      "firstName": "Somadina",
+      "lastName": "Oradiegwu",
+      "fullName": "Somadina Oradiegwu",
+      "name": "Somadina Oradiegwu",
+      "email": "ikemsomnwa@g.mail.com",
+      "phone": "+23407056008843",
+      "username": "num",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$cab0a543391b173ae856c24b31d96990$35b7533a60aa0664430a7565b8154d8631344847e8df2673b40c38fa077f72169df5a6e6524febe3a1e6e9db9b8c8fcbe805c0627f0819d818a661809cbf1ef0",
+      "packageId": "trial",
+      "activationAmount": 3500,
+      "status": "active",
+      "paymentId": "mt_1798377410449_2d9954c8677c1102",
+      "referredBy": "anniebless",
+      "createdAt": "2026-12-27T13:16:50.449Z",
+      "activatedAt": "2026-12-27T13:20:49.767Z"
     }
   ]
 }
