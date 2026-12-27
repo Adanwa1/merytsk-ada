@@ -23345,12 +23345,13 @@
       "bankName": "Paga",
       "feeKobo": 40000,
       "netKobo": 2010000,
-      "status": "pending",
+      "status": "superseded",
       "statusTokenHash": "9e09ac33e8b500f680b472242aa90d5f6f4245a8388dfc45d8e3fe6892a1ce09",
       "activation": true,
       "createdAt": "2026-12-26T22:36:26.540Z",
       "processedAt": null,
-      "activationExpiresAt": "2026-12-26T23:06:26.000Z"
+      "activationExpiresAt": "2026-12-26T23:06:26.000Z",
+      "supersededAt": "2026-12-27T17:00:50.532Z"
     },
     {
       "id": "mt_1798324703418_f0a6eac2c7fff0c0",
@@ -24139,6 +24140,38 @@
       "webhookMode": "live",
       "webhookAmountKobo": 350000,
       "webhookCurrency": "NGN"
+    },
+    {
+      "id": "mt_1798390850532_5023a11a9ab56d4f",
+      "reference": "mt_1798390849247_a79f1366d2",
+      "customerName": "Excel Adunmchinaobi",
+      "firstName": "Excel",
+      "lastName": "Adunmchinaobi",
+      "fullName": "Excel Adunmchinaobi",
+      "name": "Excel Adunmchinaobi",
+      "email": "brightemmanuel@gmail.com",
+      "phone": "+23407049959221",
+      "username": "Excel",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$e995c62dcb0235fe28e478cbba633c61$eb82016fe12f55a6f3d03fbe1332fb4eadf45736cbb219faf029c37cdc352bd6a5625fb47c4a9582ab257b32d61323a181679f8c3ae89f87f22f4c672f392d1c",
+      "referredBy": "anniebless",
+      "packageId": "trial",
+      "amount": 3500,
+      "amountKobo": 350000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "3576218246",
+      "accountName": "MERRY PLC",
+      "bankName": "Paga",
+      "feeKobo": 7000,
+      "netKobo": 343000,
+      "status": "pending",
+      "statusTokenHash": "db06ba6e63e4a3c1196b0c7f3385d228abf8ef2907565e609cf69f04d88c46a8",
+      "activation": true,
+      "createdAt": "2026-12-27T17:00:50.532Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-27T17:30:50.000Z"
     }
   ]
 }
