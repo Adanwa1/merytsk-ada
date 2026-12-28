@@ -23278,12 +23278,13 @@
       "bankName": "Paga",
       "feeKobo": 7000,
       "netKobo": 343000,
-      "status": "pending",
+      "status": "superseded",
       "statusTokenHash": "0d2a37df0c76ec3c516da29b26f82ba22e8169753ebecac53cb472a227fd476a",
       "activation": true,
       "createdAt": "2026-12-26T21:57:45.907Z",
       "processedAt": null,
-      "activationExpiresAt": "2026-12-26T22:27:45.000Z"
+      "activationExpiresAt": "2026-12-26T22:27:45.000Z",
+      "supersededAt": "2026-12-28T09:53:48.747Z"
     },
     {
       "id": "mt_1798323181157_43ec4b55b4d5c8cb",
@@ -24755,6 +24756,38 @@
       "webhookMode": "live",
       "webhookAmountKobo": 350000,
       "webhookCurrency": "NGN"
+    },
+    {
+      "id": "mt_1798451628747_dcb73f3d38fb5bf4",
+      "reference": "mt_1798451627537_f5f6e87edf",
+      "customerName": "Maryam Nura",
+      "firstName": "Maryam",
+      "lastName": "Nura",
+      "fullName": "Maryam Nura",
+      "name": "Maryam Nura",
+      "email": "omololatajudeen577@gmail.com",
+      "phone": "+23408169996153",
+      "username": "maryluv",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$e45572224b3b834ae5a9e08ee0a60ab7$0b8c93fbbf0245461542c9d23c2bad010f76e0105f8e3336cc94f65da7658bada43dd885f157d791312fb62ac0a8648bf7104728de7dbe6c196f45c19de47e02",
+      "referredBy": "anniebless",
+      "packageId": "trial",
+      "amount": 3500,
+      "amountKobo": 350000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "3034965653",
+      "accountName": "MERRY PLC",
+      "bankName": "Paga",
+      "feeKobo": 7000,
+      "netKobo": 343000,
+      "status": "pending",
+      "statusTokenHash": "89d323219e0dc3d71e2652901ec4254ed403135cf85a09063003ad744d129324",
+      "activation": true,
+      "createdAt": "2026-12-28T09:53:48.747Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-28T10:23:48.000Z"
     }
   ]
 }
