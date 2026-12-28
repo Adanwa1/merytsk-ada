@@ -206,8 +206,9 @@
       "bank": "Guaranty Trust Bank",
       "accountNumber": "0238297174",
       "accountName": "Cindymarvis Chinonye Okafor",
-      "status": "Pending",
-      "createdAt": "2026-12-27T07:03:23.082Z"
+      "status": "Approved",
+      "createdAt": "2026-12-27T07:03:23.082Z",
+      "processedAt": "2026-12-28T10:26:18.728Z"
     },
     {
       "id": "MTP_1798453510892_beceb023",
