@@ -2919,6 +2919,26 @@
       "referredBy": "anniebless",
       "createdAt": "2026-12-28T10:03:00.350Z",
       "activatedAt": "2026-12-28T10:05:45.062Z"
+    },
+    {
+      "id": "mt_user_1798466820834_a2f344c81319",
+      "firstName": "Benita",
+      "lastName": "Ejiogu",
+      "fullName": "Benita Ejiogu",
+      "name": "Benita Ejiogu",
+      "email": "ejiogubenita@gmail.com",
+      "phone": "+23407080732096",
+      "username": "benny",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$c0863edeaa3251667c5c57dd9db652e4$6057a207ef37500c1e3b507e21ac0a8837157b713ac65db0af1dd2d9d0eb321c218273e3b985ca6c517030cd4423fe24d3b030d8e9850969c680c7e2b2c81fae",
+      "packageId": "trial",
+      "activationAmount": 3500,
+      "status": "active",
+      "paymentId": "mt_1798466634662_44343dc434af351f",
+      "referredBy": "cicitelle",
+      "createdAt": "2026-12-28T14:03:54.662Z",
+      "activatedAt": "2026-12-28T14:07:00.834Z"
     }
   ]
 }
