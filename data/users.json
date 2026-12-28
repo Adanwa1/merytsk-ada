@@ -2859,6 +2859,26 @@
       "referredBy": "anniebless",
       "createdAt": "2026-12-28T08:20:54.632Z",
       "activatedAt": "2026-12-28T08:23:38.974Z"
+    },
+    {
+      "id": "mt_user_1798447928543_d966145a2806",
+      "firstName": "Kolade",
+      "lastName": "odunayo",
+      "fullName": "Kolade odunayo",
+      "name": "Kolade odunayo",
+      "email": "onalagunodunayo1@gmail.com",
+      "phone": "+23409055632293",
+      "username": "Adebaby",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$291cf8a15c928e268822d8231552df4f$e89a0818eecc52feb2e351183c72f7b1a594f01543282c28ef9aec106c1a19d0ddafa43f78f36e2468ddb11302d980a88af808ff1e5b6b19849bc4e8cfc9ac3c",
+      "packageId": "novice",
+      "activationAmount": 5500,
+      "status": "active",
+      "paymentId": "mt_1798447741762_d085164f8218f7db",
+      "referredBy": "anniebless",
+      "createdAt": "2026-12-28T08:49:01.762Z",
+      "activatedAt": "2026-12-28T08:52:08.543Z"
     }
   ]
 }
