@@ -2899,6 +2899,26 @@
       "referredBy": "anniebless",
       "createdAt": "2026-12-28T09:33:39.591Z",
       "activatedAt": "2026-12-28T09:42:41.515Z"
+    },
+    {
+      "id": "mt_user_1798452345062_a563c43b227a",
+      "firstName": "Ogunsola",
+      "lastName": "Anuoluwapo",
+      "fullName": "Ogunsola Anuoluwapo",
+      "name": "Ogunsola Anuoluwapo",
+      "email": "anuoluwapoogunsola61@gmail.com",
+      "phone": "+23409079132515",
+      "username": "Anuoluwapo",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$4ef8bb21fb99f0fb19c8b187bba9a0fd$a6f382a0ee4deb8cbdc196d4695d2facf4e070cdb5d25ca454a676a664d1837573a804fbb00c534ef53f915c69f59079154fb710734cb74e8e14691fa02c042d",
+      "packageId": "trial",
+      "activationAmount": 3500,
+      "status": "active",
+      "paymentId": "mt_1798452180350_a9ab08cce7e9a517",
+      "referredBy": "anniebless",
+      "createdAt": "2026-12-28T10:03:00.350Z",
+      "activatedAt": "2026-12-28T10:05:45.062Z"
     }
   ]
 }
