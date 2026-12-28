@@ -2939,6 +2939,26 @@
       "referredBy": "cicitelle",
       "createdAt": "2026-12-28T14:03:54.662Z",
       "activatedAt": "2026-12-28T14:07:00.834Z"
+    },
+    {
+      "id": "mt_user_1798468141192_ccfa39bcf3be",
+      "firstName": "Jedidiah",
+      "lastName": "Nunayon",
+      "fullName": "Jedidiah Nunayon",
+      "name": "Jedidiah Nunayon",
+      "email": "jaynunay24@gmail.com",
+      "phone": "+23408163245224",
+      "username": "infinity",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$2eff956b2b68fc1e732b149c056fe205$05bb5289b4fab52aaa3c4c920708fd8630556218bf58594a9f8acd07e8e2c17cedbb8243bdf37f816eb0c45a9435d789583897528881906ddfb4ae165f6c0a91",
+      "packageId": "trial",
+      "activationAmount": 3500,
+      "status": "active",
+      "paymentId": "mt_1798468100515_ba3752980dbb26c3",
+      "referredBy": "cicitelle",
+      "createdAt": "2026-12-28T14:28:20.515Z",
+      "activatedAt": "2026-12-28T14:29:01.192Z"
     }
   ]
 }
