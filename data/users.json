@@ -2839,6 +2839,26 @@
       "referredBy": "anniebless",
       "createdAt": "2026-12-27T21:38:59.404Z",
       "activatedAt": "2026-12-27T21:41:04.166Z"
+    },
+    {
+      "id": "mt_user_1798446218974_dab3ea24b852",
+      "firstName": "Khadijat",
+      "lastName": "Makanjuola",
+      "fullName": "Khadijat Makanjuola",
+      "name": "Khadijat Makanjuola",
+      "email": "bolamk@gmail.com",
+      "phone": "+23407050868625",
+      "username": "omayeni",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$7a217acdcafe81427c624660d2e5ca0d$8d84231c9fb3e6fffa3e0c5a9763694faf7533853d47fd364b2737fdaf1fe06ea00e34c8cca8ee039e882095883f162068aca608ea222a3ee48574ecab281ee3",
+      "packageId": "trial",
+      "activationAmount": 3500,
+      "status": "active",
+      "paymentId": "mt_1798446054632_5a4c41be7a649131",
+      "referredBy": "anniebless",
+      "createdAt": "2026-12-28T08:20:54.632Z",
+      "activatedAt": "2026-12-28T08:23:38.974Z"
     }
   ]
 }
