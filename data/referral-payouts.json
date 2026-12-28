@@ -205,6 +205,19 @@
       "accountName": "Cindymarvis Chinonye Okafor",
       "status": "Pending",
       "createdAt": "2026-12-27T07:03:23.082Z"
+    },
+    {
+      "id": "MTP_1798453510892_beceb023",
+      "email": "anitaosueke9@gmail.com",
+      "username": "Anniebless",
+      "fullName": "Osueke Ada",
+      "profileImage": "",
+      "amount": 126450,
+      "bank": "Guaranty Trust Bank",
+      "accountNumber": "0229996233",
+      "accountName": "Osueke Anita Ada",
+      "status": "Pending",
+      "createdAt": "2026-12-28T10:25:10.892Z"
     }
   ]
 }
