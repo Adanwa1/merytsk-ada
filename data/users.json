@@ -2879,6 +2879,26 @@
       "referredBy": "anniebless",
       "createdAt": "2026-12-28T08:49:01.762Z",
       "activatedAt": "2026-12-28T08:52:08.543Z"
+    },
+    {
+      "id": "mt_user_1798450961515_137353cbd1a6",
+      "firstName": "Faith",
+      "lastName": "Solomon",
+      "fullName": "Faith Solomon",
+      "name": "Faith Solomon",
+      "email": "dcngy9284@gmail.com",
+      "phone": "+23407036907922",
+      "username": "Faithful",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$e6d468606dc56142e7c1bfdb26a2c3be$cbbf4095ce49016817929ba1a781c5d38b395d366e7f0e359fcc287f1684f6f78cce06ab66bf6856c10f7557f4981f7887bcef55b1d5345bc57c8aeabc775a66",
+      "packageId": "trial",
+      "activationAmount": 3500,
+      "status": "active",
+      "paymentId": "mt_1798450419591_4e479832c34f9740",
+      "referredBy": "anniebless",
+      "createdAt": "2026-12-28T09:33:39.591Z",
+      "activatedAt": "2026-12-28T09:42:41.515Z"
     }
   ]
 }
