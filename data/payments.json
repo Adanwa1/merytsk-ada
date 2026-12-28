@@ -24301,12 +24301,13 @@
       "bankName": "Paga",
       "feeKobo": 7000,
       "netKobo": 343000,
-      "status": "pending",
+      "status": "superseded",
       "statusTokenHash": "a523da9ea0093fa3737514d4bb94813468e105c4968c7955764e819afb3c7ac0",
       "activation": true,
       "createdAt": "2026-12-27T18:02:53.611Z",
       "processedAt": null,
-      "activationExpiresAt": "2026-12-27T18:32:53.000Z"
+      "activationExpiresAt": "2026-12-27T18:32:53.000Z",
+      "supersededAt": "2026-12-28T07:18:39.678Z"
     },
     {
       "id": "mt_1798395027710_3365f6a72e16f07b",
@@ -24514,6 +24515,38 @@
       "createdAt": "2026-12-28T05:17:43.946Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-28T05:47:43.000Z"
+    },
+    {
+      "id": "mt_1798442319678_512cd202f9b7bc18",
+      "reference": "mt_1798442318653_aba025e5b1",
+      "customerName": "Kolade Odunayo",
+      "firstName": "Kolade",
+      "lastName": "Odunayo",
+      "fullName": "Kolade Odunayo",
+      "name": "Kolade Odunayo",
+      "email": "onalagunodunayo@gmail.com",
+      "phone": "+23409055632299",
+      "username": "Adebaby",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$8697d5506ac237a6f47b76502d16f8d0$42db89dcb75371aa7f8a42debcde5711a1c27dbc0728cb25140e085c50e634fb0a3784cfb144f3ef1546e5a0c5a8557828547d238a3b10fa1aa5a8f28c61b6ea",
+      "referredBy": "anniebless",
+      "packageId": "trial",
+      "amount": 3500,
+      "amountKobo": 350000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "2139742141",
+      "accountName": "MERRY PLC",
+      "bankName": "Paga",
+      "feeKobo": 7000,
+      "netKobo": 343000,
+      "status": "pending",
+      "statusTokenHash": "f7b5427ba97ceadd35d6e6467c2a292851d87f6f18816bb8538311b59697c749",
+      "activation": true,
+      "createdAt": "2026-12-28T07:18:39.678Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-28T07:48:39.000Z"
     }
   ]
 }
