@@ -23677,12 +23677,13 @@
       "bankName": "Paga",
       "feeKobo": 15000,
       "netKobo": 535000,
-      "status": "pending",
+      "status": "superseded",
       "statusTokenHash": "a0186be7b9bc14e61244019ed6b80bd1456bf2554e88483fe32bda6e3bf5e3f1",
       "activation": true,
       "createdAt": "2026-12-27T09:56:05.805Z",
       "processedAt": null,
-      "activationExpiresAt": "2026-12-27T10:26:05.000Z"
+      "activationExpiresAt": "2026-12-27T10:26:05.000Z",
+      "supersededAt": "2026-12-28T05:17:43.946Z"
     },
     {
       "id": "mt_1798366959986_23ecc7064e9bd8e6",
@@ -24481,6 +24482,38 @@
       "webhookMode": "live",
       "webhookAmountKobo": 350000,
       "webhookCurrency": "NGN"
+    },
+    {
+      "id": "mt_1798435063946_3bfd5913b98cf98d",
+      "reference": "mt_1798435062504_94959ee165",
+      "customerName": "Joshua Mordecai",
+      "firstName": "Joshua",
+      "lastName": "Mordecai",
+      "fullName": "Joshua Mordecai",
+      "name": "Joshua Mordecai",
+      "email": "josexkayunisexfashion@gmail.com",
+      "phone": "+23408142082553",
+      "username": "jaystar01",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$b2bd167c695eae2edec14e7258c1dbb5$7326864a16fe84aa5c6a7a7a2f18d46b22f075327f2f679574a947f5959f866a35ce81c502424ce3746bd49ca98b54ec6fb528500e2d71643d1b3d29bd2fe236",
+      "referredBy": "anniebless",
+      "packageId": "trial",
+      "amount": 3500,
+      "amountKobo": 350000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "0423102770",
+      "accountName": "MERRY PLC",
+      "bankName": "Paga",
+      "feeKobo": 7000,
+      "netKobo": 343000,
+      "status": "pending",
+      "statusTokenHash": "14186ca823e0136919aad7b665beb9f720b7efcd5262b9d28cbf3c6fb6f41b59",
+      "activation": true,
+      "createdAt": "2026-12-28T05:17:43.946Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-28T05:47:43.000Z"
     }
   ]
 }
