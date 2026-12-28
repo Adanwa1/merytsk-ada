@@ -2959,6 +2959,26 @@
       "referredBy": "cicitelle",
       "createdAt": "2026-12-28T14:28:20.515Z",
       "activatedAt": "2026-12-28T14:29:01.192Z"
+    },
+    {
+      "id": "mt_user_1798469905092_0bb413b5c698",
+      "firstName": "Eseigbe",
+      "lastName": "Gabriel",
+      "fullName": "Eseigbe Gabriel",
+      "name": "Eseigbe Gabriel",
+      "email": "eseigbegabrielotatade@gmail.com",
+      "phone": "+23409125904301",
+      "username": "vvvv",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$69c69b005e0b3eb30df9325e3fb8a50c$21d02f2fcb9c45a8cc499ec22616bf972c9d630ecce5021176337cd9f50ebc3e310e3ff435daa0373f341b1133e54a880ee30b8061782aebdbb3cda141b68dc8",
+      "packageId": "director",
+      "activationAmount": 10500,
+      "status": "active",
+      "paymentId": "mt_1798469808197_8a59cfab0ac16102",
+      "referredBy": "anniebless",
+      "createdAt": "2026-12-28T14:56:48.197Z",
+      "activatedAt": "2026-12-28T14:58:25.091Z"
     }
   ]
 }
