@@ -18199,10 +18199,18 @@
           "type": "upload",
           "amount": 1090,
           "createdAt": "2026-12-28T07:19:16.546Z"
+        },
+        {
+          "id": "earn_recommendation_1798442373159_98auswrka3",
+          "reference": "recommendation_2026-12-28_2026-12-28-product-18-108",
+          "title": "Which product would you choose?",
+          "type": "recommendation",
+          "amount": 1050,
+          "createdAt": "2026-12-28T07:19:34.347Z"
         }
       ],
-      "total": 5410,
-      "updatedAt": "2026-12-28T07:19:16.546Z"
+      "total": 6460,
+      "updatedAt": "2026-12-28T07:19:34.347Z"
     },
     "mt_user_1798235954435_f049de988924": {
       "transactions": [
