@@ -3059,6 +3059,26 @@
       "referredBy": "anniebless",
       "createdAt": "2026-12-29T12:45:20.977Z",
       "activatedAt": "2026-12-29T12:50:36.596Z"
+    },
+    {
+      "id": "mt_user_1798579571649_078d8ee4598f",
+      "firstName": "conel",
+      "lastName": "gold",
+      "fullName": "conel gold",
+      "name": "conel gold",
+      "email": "conelesegold@gmail.com",
+      "phone": "+23409121934729",
+      "username": "gold",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$62d9999e10f0f541eceb08bc6a634222$ec6fd78f16647f04495e22c08fa0bbfe1b5d0479c7a620807d271026415056677ad0db2f27090d1994986e1fcdd0ad641544f71b94bc71d827423cb360df5958",
+      "packageId": "trial",
+      "activationAmount": 3500,
+      "status": "active",
+      "paymentId": "mt_1798578833262_7228e0cca38a8232",
+      "referredBy": "anniebless",
+      "createdAt": "2026-12-29T21:13:53.263Z",
+      "activatedAt": "2026-12-29T21:26:11.649Z"
     }
   ]
 }
