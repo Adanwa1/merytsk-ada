@@ -3019,6 +3019,26 @@
       "referredBy": "anniebless",
       "createdAt": "2026-12-29T07:13:11.715Z",
       "activatedAt": "2026-12-29T07:27:58.310Z"
+    },
+    {
+      "id": "mt_user_1798530804612_d52937e77358",
+      "firstName": "Erica",
+      "lastName": "Sochima",
+      "fullName": "Erica Sochima",
+      "name": "Erica Sochima",
+      "email": "berlinblake1@gmail.com",
+      "phone": "+23409137346169",
+      "username": "Gentle",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$06ef62292edb8c041ad1f9d295354fae$6a136c8187b09f0618be8b33ecaa9d7a9bbe6082e128e152c063730466427bbe7732af6db93eb2343b5665b9b6bb934a83a4f59658d5ede8ad1d5f1ba826cf22",
+      "packageId": "master",
+      "activationAmount": 15500,
+      "status": "active",
+      "paymentId": "mt_1798530684702_efb4d3f33b3cade5",
+      "referredBy": "anniebless",
+      "createdAt": "2026-12-29T07:51:24.702Z",
+      "activatedAt": "2026-12-29T07:53:24.612Z"
     }
   ]
 }
