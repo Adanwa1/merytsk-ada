@@ -2999,6 +2999,26 @@
       "referredBy": "anniebless",
       "createdAt": "2026-12-29T06:07:28.072Z",
       "activatedAt": "2026-12-29T06:10:34.680Z"
+    },
+    {
+      "id": "mt_user_1798529278310_b252c0591c26",
+      "firstName": "Emenike",
+      "lastName": "Benjamin",
+      "fullName": "Emenike Benjamin",
+      "name": "Emenike Benjamin",
+      "email": "emenikebenjamine707@gmail.com",
+      "phone": "+23408167068384",
+      "username": "Emenike",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$af134ace56817a4db82793f4ac2146c7$76bf6ca1c5c67e912c30eb4804efa418572820501e2783d8501eb8bfb8d68fedb1bd26d013f003715eef7f911264fed0a7bee5d2070cc7aeec75617e83d68e2e",
+      "packageId": "director",
+      "activationAmount": 10500,
+      "status": "active",
+      "paymentId": "mt_1798528391715_1a20cc8a5fb76a32",
+      "referredBy": "anniebless",
+      "createdAt": "2026-12-29T07:13:11.715Z",
+      "activatedAt": "2026-12-29T07:27:58.310Z"
     }
   ]
 }
