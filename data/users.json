@@ -2979,6 +2979,26 @@
       "referredBy": "anniebless",
       "createdAt": "2026-12-28T14:56:48.197Z",
       "activatedAt": "2026-12-28T14:58:25.091Z"
+    },
+    {
+      "id": "mt_user_1798524634680_553d82ee7826",
+      "firstName": "Glory",
+      "lastName": "Chimmy",
+      "fullName": "Glory Chimmy",
+      "name": "Glory Chimmy",
+      "email": "xenachimmy@gmail.com",
+      "phone": "+23409020200646",
+      "username": "Xena",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$dae8a97f27775f98622f35d22a423fe8$e6a47d6f34fb69715061578ab409cdef654613d15b6cca5e29c00a8c5134c4793191875d6f0bef2729b810880a4bd2ad00248236fb7be0b290337f11d69b5657",
+      "packageId": "creator",
+      "activationAmount": 20500,
+      "status": "active",
+      "paymentId": "mt_1798524448072_8ff8f8c884573a7f",
+      "referredBy": "anniebless",
+      "createdAt": "2026-12-29T06:07:28.072Z",
+      "activatedAt": "2026-12-29T06:10:34.680Z"
     }
   ]
 }
