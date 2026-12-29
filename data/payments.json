@@ -25430,12 +25430,13 @@
       "bankName": "Paga",
       "feeKobo": 40000,
       "netKobo": 2010000,
-      "status": "pending",
+      "status": "superseded",
       "statusTokenHash": "2990a053dfc97147c551c67f8ba81797fb64f754243a6e474a4a5b0fe4c369c9",
       "activation": true,
       "createdAt": "2026-12-29T09:14:04.222Z",
       "processedAt": null,
-      "activationExpiresAt": "2026-12-29T09:44:03.000Z"
+      "activationExpiresAt": "2026-12-29T09:44:03.000Z",
+      "supersededAt": "2026-12-29T13:50:31.692Z"
     },
     {
       "id": "mt_1798548320977_e1c2961dbada0083",
@@ -25473,6 +25474,38 @@
       "webhookMode": "live",
       "webhookAmountKobo": 350000,
       "webhookCurrency": "NGN"
+    },
+    {
+      "id": "mt_1798552231692_7b1e2c2dd3f2373d",
+      "reference": "mt_1798552230293_2f1dbfa337",
+      "customerName": "Emmanuel Honest",
+      "firstName": "Emmanuel",
+      "lastName": "Honest",
+      "fullName": "Emmanuel Honest",
+      "name": "Emmanuel Honest",
+      "email": "emmanuelhonest23@gmail.com",
+      "phone": "+23409047117959",
+      "username": "emmanuel",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$47ddcbb8e0bec01f9ae2e17f8426a3d7$eec04a8376bb51dddbb45718ef23cd28b826d52b1acd94b5f00bdb905c50209e965e6926ec8ce31fc1d70a59bf2454f6923e380f3142e5073701181f03bd8613",
+      "referredBy": "anniebless",
+      "packageId": "trial",
+      "amount": 3500,
+      "amountKobo": 350000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "2195883277",
+      "accountName": "MERRY PLC",
+      "bankName": "Paga",
+      "feeKobo": 7000,
+      "netKobo": 343000,
+      "status": "pending",
+      "statusTokenHash": "104f5d67a4bcd60cfca4157bf48a2928200d913909e10c6475cd94829f236fd6",
+      "activation": true,
+      "createdAt": "2026-12-29T13:50:31.692Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-29T14:20:31.000Z"
     }
   ]
 }
