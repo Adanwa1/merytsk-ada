@@ -3039,6 +3039,26 @@
       "referredBy": "anniebless",
       "createdAt": "2026-12-29T07:51:24.702Z",
       "activatedAt": "2026-12-29T07:53:24.612Z"
+    },
+    {
+      "id": "mt_user_1798548636596_486ab67a3804",
+      "firstName": "Maryam",
+      "lastName": "Aliyu",
+      "fullName": "Maryam Aliyu",
+      "name": "Maryam Aliyu",
+      "email": "maryamaliyu145@gmail.com",
+      "phone": "+23407031264852",
+      "username": "maryspun",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$18c2992ba15b15d330ca0774e6bbf76c$01d75a128832aaffff92dcf6148c7b9834c56317d1fe7e8100ade9e178b3f52974ac7c6b6315173417515ed059be488e1ffd8d5be75bc66cafee5f322029b0b8",
+      "packageId": "trial",
+      "activationAmount": 3500,
+      "status": "active",
+      "paymentId": "mt_1798548320977_e1c2961dbada0083",
+      "referredBy": "anniebless",
+      "createdAt": "2026-12-29T12:45:20.977Z",
+      "activatedAt": "2026-12-29T12:50:36.596Z"
     }
   ]
 }
