@@ -19575,10 +19575,18 @@
           "type": "recommendation",
           "amount": 1050,
           "createdAt": "2026-12-29T07:58:07.656Z"
+        },
+        {
+          "id": "earn_upload_1798534697638_ndwro2vzgi",
+          "reference": "upload_2026-12-29_1",
+          "title": "Upload & Earn",
+          "type": "upload",
+          "amount": 1090,
+          "createdAt": "2026-12-29T08:58:19.896Z"
         }
       ],
-      "total": 4200,
-      "updatedAt": "2026-12-29T07:58:07.656Z"
+      "total": 5290,
+      "updatedAt": "2026-12-29T08:58:19.896Z"
     }
   }
 }
