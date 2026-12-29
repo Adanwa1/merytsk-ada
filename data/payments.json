@@ -25251,12 +25251,13 @@
       "bankName": "Paga",
       "feeKobo": 15000,
       "netKobo": 535000,
-      "status": "pending",
+      "status": "superseded",
       "statusTokenHash": "5cedeacd1e63aaee1cecda85a905b936cf851afe9b4e79317ab987a8c18e5bc1",
       "activation": true,
       "createdAt": "2026-12-28T23:39:46.375Z",
       "processedAt": null,
-      "activationExpiresAt": "2026-12-29T00:09:46.000Z"
+      "activationExpiresAt": "2026-12-29T00:09:46.000Z",
+      "supersededAt": "2026-12-29T07:13:11.715Z"
     },
     {
       "id": "mt_1798509508875_551de2729781eac3",
@@ -25326,6 +25327,38 @@
       "webhookMode": "live",
       "webhookAmountKobo": 2050000,
       "webhookCurrency": "NGN"
+    },
+    {
+      "id": "mt_1798528391715_1a20cc8a5fb76a32",
+      "reference": "mt_1798528390557_0df909746f",
+      "customerName": "Emenike Benjamin",
+      "firstName": "Emenike",
+      "lastName": "Benjamin",
+      "fullName": "Emenike Benjamin",
+      "name": "Emenike Benjamin",
+      "email": "emenikebenjamine707@gmail.com",
+      "phone": "+23408167068384",
+      "username": "Emenike",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$af134ace56817a4db82793f4ac2146c7$76bf6ca1c5c67e912c30eb4804efa418572820501e2783d8501eb8bfb8d68fedb1bd26d013f003715eef7f911264fed0a7bee5d2070cc7aeec75617e83d68e2e",
+      "referredBy": "anniebless",
+      "packageId": "director",
+      "amount": 10500,
+      "amountKobo": 1050000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "2776635563",
+      "accountName": "MERRY PLC",
+      "bankName": "Paga",
+      "feeKobo": 40000,
+      "netKobo": 1010000,
+      "status": "pending",
+      "statusTokenHash": "e9153873bd3ccd3f9e4b00d71428c193c2ea3b306c34e801d41147aa23417095",
+      "activation": true,
+      "createdAt": "2026-12-29T07:13:11.715Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-29T07:43:11.000Z"
     }
   ]
 }
