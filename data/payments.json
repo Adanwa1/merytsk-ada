@@ -21697,12 +21697,13 @@
       "bankName": "Paga",
       "feeKobo": 7000,
       "netKobo": 343000,
-      "status": "pending",
+      "status": "superseded",
       "statusTokenHash": "d26090e32c1b5688b61e98bf356a2773e84ceea203881b891dd085f04677eab1",
       "activation": true,
       "createdAt": "2026-12-25T20:42:54.603Z",
       "processedAt": null,
-      "activationExpiresAt": "2026-12-25T21:12:54.000Z"
+      "activationExpiresAt": "2026-12-25T21:12:54.000Z",
+      "supersededAt": "2026-12-30T21:04:58.689Z"
     },
     {
       "id": "mt_1798232489090_f9b1b9e87e6eda8b",
@@ -25677,6 +25678,38 @@
       "createdAt": "2026-12-30T15:48:33.976Z",
       "processedAt": null,
       "activationExpiresAt": "2026-12-30T16:18:33.000Z"
+    },
+    {
+      "id": "mt_1798664698689_1fd85783528066d6",
+      "reference": "mt_1798664697475_b8b2b3eb55",
+      "customerName": "Hilda Donald",
+      "firstName": "Hilda",
+      "lastName": "Donald",
+      "fullName": "Hilda Donald",
+      "name": "Hilda Donald",
+      "email": "alesemihilda@gmail.com",
+      "phone": "+23409035212951",
+      "username": "hildaD",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$d8aff80883b3662a5309a9b853d909e8$9f0305f654832295cf2124fa7ca499b3ee145b03f0fede6bb16d93becfde835f491b593591f87cae0ca1f3f983e2d0393976ae4bd2b32900bcaebd1a84676c3f",
+      "referredBy": "anniebless",
+      "packageId": "trial",
+      "amount": 3500,
+      "amountKobo": 350000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "0242606121",
+      "accountName": "MERRY PLC",
+      "bankName": "Paga",
+      "feeKobo": 7000,
+      "netKobo": 343000,
+      "status": "pending",
+      "statusTokenHash": "02dd2625db77b5992ff266642da5151f5d8304289169ebea0fb01b9e2a6fd1df",
+      "activation": true,
+      "createdAt": "2026-12-30T21:04:58.689Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-30T21:34:58.000Z"
     }
   ]
 }
