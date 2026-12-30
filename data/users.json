@@ -3079,6 +3079,26 @@
       "referredBy": "anniebless",
       "createdAt": "2026-12-29T21:13:53.263Z",
       "activatedAt": "2026-12-29T21:26:11.649Z"
+    },
+    {
+      "id": "mt_user_1798635463911_d20839cbf3de",
+      "firstName": "Josephine",
+      "lastName": "Uloma",
+      "fullName": "Josephine Uloma",
+      "name": "Josephine Uloma",
+      "email": "ulomajosephine32@gmail.com",
+      "phone": "+23408130965922",
+      "username": "Josephine",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$9bb62637b3b97dd2801d5f7fbe4eb9ec$2de67cb022014c2d2f7d86f1fd42616384355d6f8ee760748515dcb9d0ddcaed80f30fbc4760a7a56fb992fb55dd4e78f94c60c7192eee068c730d2276429470",
+      "packageId": "trial",
+      "activationAmount": 3500,
+      "status": "active",
+      "paymentId": "mt_1798635182186_377285761f95a5eb",
+      "referredBy": "anniebless",
+      "createdAt": "2026-12-30T12:53:02.186Z",
+      "activatedAt": "2026-12-30T12:57:43.911Z"
     }
   ]
 }
