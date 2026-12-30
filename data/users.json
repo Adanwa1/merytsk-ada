@@ -3099,6 +3099,26 @@
       "referredBy": "anniebless",
       "createdAt": "2026-12-30T12:53:02.186Z",
       "activatedAt": "2026-12-30T12:57:43.911Z"
+    },
+    {
+      "id": "mt_user_1798674428504_ef688f3ad5fa",
+      "firstName": "Ewa",
+      "lastName": "Ola",
+      "fullName": "Ewa Ola",
+      "name": "Ewa Ola",
+      "email": "ajisefinifaridat@gmail.com",
+      "phone": "+23408142176826",
+      "username": "ewaola",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$e646005ea08bf9ba65ea94f2c1f2ec25$a1fd25bd4cf40e846ee448116fe477d3d66f1d33b91962031aadf72d642d86ac613e28ed6553a97816c1d47b8acddc8cde28173405e8f5b8d7870edc89cd10fb",
+      "packageId": "trial",
+      "activationAmount": 3500,
+      "status": "active",
+      "paymentId": "mt_1798674346963_bb76b890599cd759",
+      "referredBy": "anniebless",
+      "createdAt": "2026-12-30T23:45:46.963Z",
+      "activatedAt": "2026-12-30T23:47:08.504Z"
     }
   ]
 }
