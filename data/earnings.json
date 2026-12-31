@@ -21161,10 +21161,18 @@
           "type": "recommendation",
           "amount": 1050,
           "createdAt": "2026-12-31T19:26:09.388Z"
+        },
+        {
+          "id": "earn_recommendation_1798760795763_nuzlocoe75",
+          "reference": "recommendation_2027-01-01_2027-01-01-product-10-37",
+          "title": "Which product would you choose?",
+          "type": "recommendation",
+          "amount": 1050,
+          "createdAt": "2026-12-31T23:46:37.157Z"
         }
       ],
-      "total": 8440,
-      "updatedAt": "2026-12-31T19:26:09.388Z"
+      "total": 9490,
+      "updatedAt": "2026-12-31T23:46:37.157Z"
     }
   }
 }
