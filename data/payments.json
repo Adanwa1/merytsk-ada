@@ -2877,12 +2877,13 @@
       "bankName": "Paga",
       "feeKobo": 7000,
       "netKobo": 343000,
-      "status": "pending",
+      "status": "superseded",
       "statusTokenHash": "fe7ba37ff5a5ff40796ffdf845047d50d3421ee391c1d084d355856637cf7467",
       "activation": true,
       "createdAt": "2026-12-11T15:06:51.933Z",
       "processedAt": null,
-      "activationExpiresAt": "2026-12-11T15:36:51.000Z"
+      "activationExpiresAt": "2026-12-11T15:36:51.000Z",
+      "supersededAt": "2026-12-31T14:17:24.981Z"
     },
     {
       "id": "mt_1797001631487_68707e12dd5d870b",
@@ -25881,6 +25882,38 @@
       "webhookMode": "live",
       "webhookAmountKobo": 2050000,
       "webhookCurrency": "NGN"
+    },
+    {
+      "id": "mt_1798726644981_95783bf1a208a05b",
+      "reference": "mt_1798726643227_a8f4eabc8d",
+      "customerName": "Nwoye God's time",
+      "firstName": "Nwoye",
+      "lastName": "God's time",
+      "fullName": "Nwoye God's time",
+      "name": "Nwoye God's time",
+      "email": "chinazanwoye642@gmail.com",
+      "phone": "+23409130710375",
+      "username": "Chinaza",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$70dc05988d25ce617cc073871a3aef2e$0b6bdafb853a7b533de2aa908c551b14b32a1daa59f8ce0f6697c07264e355c0abbaf3191a639735889564133dc4f65a5c3793c666bfe5bc97875d373778dbc2",
+      "referredBy": "anniebless",
+      "packageId": "trial",
+      "amount": 3500,
+      "amountKobo": 350000,
+      "provider": "movantra",
+      "method": "dynamic_paga",
+      "accountNumber": "2622284305",
+      "accountName": "MERRY PLC",
+      "bankName": "Paga",
+      "feeKobo": 7000,
+      "netKobo": 343000,
+      "status": "pending",
+      "statusTokenHash": "32f4a57c1f8a9b774f24230e7f073d91f4ab82b6acbd9d527e3744d14418f0f4",
+      "activation": true,
+      "createdAt": "2026-12-31T14:17:24.981Z",
+      "processedAt": null,
+      "activationExpiresAt": "2026-12-31T14:47:24.000Z"
     }
   ]
 }
