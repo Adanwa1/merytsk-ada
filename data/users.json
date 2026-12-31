@@ -3139,6 +3139,26 @@
       "referredBy": "anniebless",
       "createdAt": "2026-12-31T11:56:15.392Z",
       "activatedAt": "2026-12-31T11:58:14.573Z"
+    },
+    {
+      "id": "mt_user_1798744771540_69a079ef39cf",
+      "firstName": "Wasila",
+      "lastName": "Saidu",
+      "fullName": "Wasila Saidu",
+      "name": "Wasila Saidu",
+      "email": "wasilaozigi@gmail.com",
+      "phone": "+23408051929089",
+      "username": "wasibaby",
+      "country": "Nigeria",
+      "countryCode": "+234",
+      "passwordHash": "scrypt$cb64061e93f3ea8b2b26967daf71aa27$23ae7d519be824af7b9940acc6a7218e2bcfa4b339816639cce1e43dd384d09ece48fbfb30e10abef31be050f3cd89f7b65e94d7f3a761123301373ddbebfb04",
+      "packageId": "creator",
+      "activationAmount": 20500,
+      "status": "active",
+      "paymentId": "mt_1798744527063_8f7886c440fdacff",
+      "referredBy": "anniebless",
+      "createdAt": "2026-12-31T19:15:27.063Z",
+      "activatedAt": "2026-12-31T19:19:31.540Z"
     }
   ]
 }
