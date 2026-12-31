@@ -13335,10 +13335,18 @@
           "type": "upload",
           "amount": 1090,
           "createdAt": "2026-12-31T22:40:17.052Z"
+        },
+        {
+          "id": "earn_upload_1798756826207_pcb40luquo",
+          "reference": "upload_2026-12-31_2",
+          "title": "Upload & Earn",
+          "type": "upload",
+          "amount": 1090,
+          "createdAt": "2026-12-31T22:40:29.052Z"
         }
       ],
-      "total": 44130,
-      "updatedAt": "2026-12-31T22:40:17.052Z"
+      "total": 45220,
+      "updatedAt": "2026-12-31T22:40:29.052Z"
     },
     "mt_user_1797494411615_153e373f5a49": {
       "transactions": [
